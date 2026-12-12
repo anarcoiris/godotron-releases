@@ -3,111 +3,2015 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GODOTRON — Open Beta Releases &amp; Mirror Portal</title>
-  <meta name="description" content="Official mirror for Godotron Open Beta downloads (Windows x64 & Android APK) with SHA-256 verification." />
+  <title>GODOTRON — Open Beta v0.5 · 120 Hz Kinetic Combat</title>
+  <meta name="theme-color" content="#030711" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300e5ff'/%3E%3Cstop offset='60%25' stop-color='%2300ff88'/%3E%3Cstop offset='100%25' stop-color='%23ff2e93'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23030711' stroke='%2300e5ff' stroke-width='2.5'/%3E%3Cpath d='M8 46 H56 M8 34 H56 M20 12 L10 54 M44 12 L54 54' stroke='%2300e5ff' stroke-opacity='0.22' stroke-width='1.4'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='url(%23g)' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%23030711' stroke='%2300e5ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%23030711' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="shortcut icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23030711' stroke='%2300e5ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%2300e5ff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%23030711' stroke='%2300e5ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%23030711' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <meta name="description" content="First-person 120 Hz lightcycle combat on wet PBR asphalt and non-Euclidean Riemann manifolds with real astrophotography skyboxes. Crossplay Windows & Android." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GODOTRON — Open Beta v0.5 · 120 Hz Kinetic Combat" />
+  <meta property="og:description" content="Compete online at 120 Hz across Euclidean and non-Euclidean arenas (Torus T², Saddle). Download Open Beta v0.5 for Windows & Android." />
+  <meta property="og:url" content="https://godotron.com/" />
+  <meta property="og:image" content="https://godotron.com/media/fpv_cockpit.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5 · 120 Hz Kinetic Combat" />
+  <meta name="twitter:image" content="https://godotron.com/media/fpv_cockpit.webp" />
+  <link id="gfonts-link" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" />
   <style>
     :root {
       --bg: #030711;
-      --card: rgba(8, 16, 34, 0.9);
-      --border: rgba(0, 229, 255, 0.28);
+      --bg-elev: rgba(8, 16, 34, 0.84);
+      --bg-solid: #081022;
+      --border: rgba(0, 229, 255, 0.22);
+      --border-strong: rgba(0, 229, 255, 0.62);
       --cyan: #00e5ff;
+      --cyan-soft: rgba(0, 229, 255, 0.14);
       --emerald: #00ff88;
+      --amber: #ffb300;
+      --magenta: #ff2e93;
       --text: #eef6ff;
       --muted: #93add0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(0, 229, 255, 0.14), transparent 60%), var(--bg);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding: 28px 18px 64px;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom);
     }
-    .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 26px; }
-    header {
-      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
-      border-bottom: 1px solid var(--border); padding-bottom: 16px;
+
+    /* Animated Cyber Backdrop */
+    .cyber-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(ellipse 85% 52% at 50% -5%, rgba(0, 229, 255, 0.18), transparent 65%),
+        radial-gradient(circle at 88% 78%, rgba(255, 46, 147, 0.12), transparent 45%),
+        radial-gradient(circle at 12% 72%, rgba(0, 255, 136, 0.08), transparent 40%),
+        linear-gradient(180deg, #030711 0%, #050d20 55%, #02050c 100%);
     }
-    .brand { font-size: 1.45rem; font-weight: 900; letter-spacing: 0.14em; color: #fff; text-shadow: 0 0 18px rgba(0,229,255,0.65); }
-    .chip { font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(0,255,136,0.14); border: 1px solid rgba(0,255,136,0.45); color: var(--emerald); }
-    .hero {
-      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px;
-      display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: center;
+    .cyber-backdrop::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(0, 229, 255, 0.055) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 229, 255, 0.055) 1px, transparent 1px);
+      background-size: 54px 54px;
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,0.95), transparent 92%);
     }
-    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
-    .hero img { width: 100%; border-radius: 12px; border: 1px solid var(--border); display: block; }
-    h1 { font-size: clamp(1.5rem, 3vw, 2.2rem); margin-bottom: 10px; }
-    p { color: var(--muted); margin-bottom: 14px; }
-    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .horizon-glow {
+      position: fixed;
+      left: 0; right: 0; top: 0;
+      height: 2px;
+      z-index: 70;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--magenta), var(--emerald), transparent);
+      opacity: 0.85;
+    }
+
+    /* Sticky Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      backdrop-filter: blur(20px);
+      background: rgba(3, 7, 17, 0.88);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.38);
+    }
+    .navbar-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      min-width: 0;
+    }
+    .brand {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-weight: 900;
+      font-size: 1.25rem;
+      letter-spacing: 0.16em;
+      color: #fff;
+      text-shadow: 0 0 22px rgba(0, 229, 255, 0.78);
+    }
+    .version-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(0, 255, 136, 0.14);
+      border: 1px solid rgba(0, 255, 136, 0.48);
+      color: var(--emerald);
+      white-space: nowrap;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    nav.desktop-nav {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    nav.desktop-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 6px 8px;
+      border-radius: 7px;
+      transition: color 0.18s, background 0.18s;
+      white-space: nowrap;
+    }
+    nav.desktop-nav a:hover {
+      color: #fff;
+      background: rgba(0, 229, 255, 0.1);
+    }
+    .nav-cta-btn {
+      padding: 7px 14px !important;
+      min-height: 34px !important;
+      font-size: 0.8rem !important;
+      border-radius: 8px !important;
+      white-space: nowrap;
+    }
+    @media (max-width: 640px) { .nav-cta-btn { display: none !important; } }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(9, 17, 34, 0.88);
+    }
+    .lang-btn {
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+    .lang-btn.active { background: var(--cyan); color: #03101d; }
+    .burger-btn {
+      display: none;
+      background: rgba(9, 17, 34, 0.85);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 1.05rem;
+      cursor: pointer;
+    }
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      padding: 12px 20px 18px;
+      border-top: 1px solid rgba(0, 229, 255, 0.16);
+      background: rgba(4, 9, 20, 0.98);
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 6px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-weight: 500;
+    }
+    @media (max-width: 1020px) {
+      nav.desktop-nav { display: none; }
+      .burger-btn { display: inline-flex; align-items: center; justify-content: center; }
+    }
+    @media (max-width: 560px) {
+      .navbar-inner { padding: 8px 12px; gap: 8px; }
+      .brand-wrap { gap: 6px; flex: 1 1 auto; min-width: 0; }
+      .brand { font-size: 0.96rem; letter-spacing: 0.08em; white-space: nowrap; }
+      .version-chip {
+        font-size: 0.62rem;
+        padding: 2px 6px;
+        max-width: 74px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        flex-shrink: 1;
+      }
+      .nav-right { gap: 6px; flex-shrink: 0; }
+      .lang-btn { font-size: 0.68rem; padding: 5px 8px; }
+      .burger-btn { padding: 5px 9px; font-size: 0.96rem; }
+    }
+
+    .hero-what-is {
+      margin: 14px 0 18px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(0, 229, 255, 0.28);
+      background: rgba(8, 17, 36, 0.72);
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    .hero-what-is strong {
+      color: var(--cyan);
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 4px;
+    }
+    .hero-trailer-box {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 229, 255, 0.34);
+      background: #02050d;
+      margin-bottom: 12px;
+    }
+    .hero-trailer-box video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: #000;
+      object-fit: cover;
+    }
+    .hero-trailer-cap {
+      padding: 6px 10px;
+      font-size: 0.74rem;
+      color: var(--muted);
+      border-top: 1px solid rgba(0, 229, 255, 0.16);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Hero */
+    .hero-wrap {
+      position: relative;
+      min-height: 74vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(0, 229, 255, 0.22);
+      background: url("media/fpv_cockpit.webp") center/cover no-repeat;
+    }
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.46;
+      filter: saturate(1.2) contrast(1.06);
+      z-index: 0;
+    }
+    @media (max-width: 767px) {
+      .hero-video { display: none; }
+      .hero-wrap { min-height: auto; }
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(circle at 22% 45%, rgba(0, 229, 255, 0.22), transparent 55%),
+        linear-gradient(90deg, rgba(3, 7, 17, 0.95) 0%, rgba(3, 7, 17, 0.80) 58%, rgba(3, 7, 17, 0.64) 100%),
+        linear-gradient(180deg, rgba(3, 7, 17, 0.3) 0%, rgba(3, 7, 17, 0.98) 100%);
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 1260px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 52px 20px 48px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+    @media (max-width: 920px) {
+      .hero-inner { grid-template-columns: 1fr; padding: 34px 18px 40px; }
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.45);
+      color: var(--cyan);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 12px var(--emerald);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.8); }
+    }
+    h1 {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: clamp(2.05rem, 4.7vw, 3.9rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      line-height: 1.07;
+      background: linear-gradient(115deg, #ffffff 18%, var(--cyan) 65%, #b8ffff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 28px rgba(0, 229, 255, 0.28));
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+    .hero-lead {
+      color: #d2e4f8;
+      font-size: 1.02rem;
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+    .cta-row {
+      display: flex;
+      gap: 11px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 11px 18px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.16s, box-shadow 0.2s, border-color 0.2s, background 0.2s;
     }
-    .btn-cyan { background: linear-gradient(135deg, var(--cyan), #00a8e8); color: #02101d; }
-    .btn-green { background: linear-gradient(135deg, var(--emerald), #00c471); color: #02180e; }
-    .btn-outline { border: 1px solid var(--border); color: var(--text); background: rgba(255,255,255,0.04); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px; }
-    .card h2 { font-size: 1.08rem; color: #fff; }
-    code {
-      display: block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.76rem;
-      color: var(--cyan); background: rgba(0,229,255,0.08); padding: 8px 10px; border-radius: 8px; word-break: break-all;
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan), #00a8e8);
+      color: #02101d;
+      box-shadow: 0 0 28px rgba(0, 229, 255, 0.42);
     }
-    .gal { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-    .gal img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; border: 1px solid var(--border); }
-    footer { color: var(--muted); font-size: 0.84rem; border-top: 1px solid var(--border); padding-top: 14px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+    .btn-emerald {
+      background: linear-gradient(135deg, var(--emerald), #00c471);
+      color: #02180e;
+      box-shadow: 0 0 22px rgba(0, 255, 136, 0.34);
+    }
+    .btn-secondary {
+      background: rgba(9, 20, 42, 0.88);
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.24);
+      color: var(--text);
+    }
+    .btn-sm { min-height: 36px; padding: 7px 14px; font-size: 0.82rem; border-radius: 8px; }
+
+    /* Hero telemetry panel */
+    .hero-panel {
+      position: relative;
+      background: linear-gradient(160deg, rgba(10, 22, 48, 0.94), rgba(4, 9, 22, 0.95));
+      border: 1px solid rgba(0, 229, 255, 0.42);
+      border-radius: 18px;
+      padding: 22px;
+      backdrop-filter: blur(22px);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.68), 0 0 36px rgba(0, 229, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .hero-panel::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 18px; right: 18px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), var(--emerald), transparent);
+      opacity: 0.85;
+    }
+    .panel-kicker {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      color: var(--amber);
+      text-transform: uppercase;
+    }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .stat-box {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      border-top: 2px solid rgba(0, 229, 255, 0.44);
+      border-radius: 11px;
+      padding: 12px 13px;
+      transition: border-color 0.2s, transform 0.18s, box-shadow 0.2s;
+    }
+    .stat-box:hover {
+      border-color: rgba(0, 229, 255, 0.56);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(0, 229, 255, 0.12);
+    }
+    .stat-val {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #fff;
+    }
+    .stat-lbl { font-size: 0.76rem; color: var(--muted); }
+    .endpoint-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: rgba(0, 229, 255, 0.07);
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      border-radius: 9px;
+      padding: 8px 10px;
+    }
+
+    /* Quick Access Dock */
+    .quick-dock-wrap {
+      background: linear-gradient(180deg, rgba(6, 14, 30, 0.96), rgba(4, 9, 20, 0.94));
+      border-top: 1px solid rgba(0, 229, 255, 0.22);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.24);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(14px);
+    }
+    .quick-dock {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      gap: 9px;
+      overflow-x: auto;
+      scrollbar-width: thin;
+      align-items: center;
+    }
+    .dock-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: rgba(12, 24, 48, 0.85);
+      border: 1px solid rgba(0, 229, 255, 0.24);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: transform 0.15s, border-color 0.2s, background 0.2s;
+    }
+    .dock-chip:hover {
+      transform: translateY(-1px);
+      border-color: var(--cyan);
+      background: rgba(0, 229, 255, 0.14);
+    }
+    .dock-chip-primary {
+      border-color: rgba(0, 255, 136, 0.45);
+      background: rgba(0, 255, 136, 0.11);
+      color: #ccffea;
+    }
+    .dock-count {
+      background: var(--cyan);
+      color: #02101d;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 999px;
+    }
+
+    /* Sections */
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0 20px 84px;
+    }
+    section { margin-top: 66px; scroll-margin-top: 76px; }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 24px;
+      padding: 2px 0 14px 14px;
+      border-left: 3px solid var(--cyan);
+      border-bottom: 1px solid rgba(0, 229, 255, 0.14);
+      flex-wrap: wrap;
+    }
+    .sec-kicker {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .sec-head h2 {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: clamp(1.25rem, 2.5vw, 1.82rem);
+      letter-spacing: 0.05em;
+      color: #fff;
+    }
+    .sec-sub { color: var(--muted); font-size: 0.92rem; }
+
+    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill-btn {
+      min-height: 36px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(9, 17, 34, 0.8);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill-btn.active, .pill-btn:hover {
+      border-color: var(--cyan);
+      color: #fff;
+      background: var(--cyan-soft);
+    }
+
+    /* Cards & Highlights */
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      position: relative;
+      background: linear-gradient(170deg, rgba(10, 20, 44, 0.88), rgba(6, 12, 27, 0.90));
+      border: 1px solid rgba(0, 229, 255, 0.24);
+      border-radius: 16px;
+      padding: 20px;
+      backdrop-filter: blur(14px);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-3px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.56), 0 0 24px rgba(0, 229, 255, 0.14);
+    }
+    .card-featured {
+      border-color: rgba(0, 255, 136, 0.56);
+      background: linear-gradient(155deg, rgba(0, 255, 136, 0.12), rgba(8, 17, 36, 0.94));
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 26px rgba(0, 255, 136, 0.10), inset 0 1px 0 rgba(0, 255, 136, 0.22);
+    }
+    .highlight-metric {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--cyan);
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .badge-official { background: rgba(0, 255, 136, 0.14); color: var(--emerald); border: 1px solid rgba(0, 255, 136, 0.35); }
+    .badge-community { background: rgba(0, 229, 255, 0.12); color: var(--cyan); border: 1px solid rgba(0, 229, 255, 0.3); }
+    .badge-match { background: rgba(255, 179, 0, 0.14); color: var(--amber); border: 1px solid rgba(255, 179, 0, 0.35); }
+    .badge-beta { background: rgba(255, 46, 147, 0.16); color: #ff82be; border: 1px solid rgba(255, 46, 147, 0.42); }
+
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .card-title { font-family: 'Orbitron', system-ui, sans-serif; font-size: 1.02rem; font-weight: 700; color: #fff; }
+    .meta-row { display: flex; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: 0.83rem; }
+    .bar-wrap { height: 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--emerald), var(--cyan)); transition: width 0.35s ease; }
+    .card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px; flex-wrap: wrap; }
+    .endpoint {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.77rem;
+      color: var(--cyan);
+      background: rgba(0, 229, 255, 0.08);
+      padding: 5px 8px;
+      border-radius: 6px;
+      word-break: break-all;
+    }
+    .changelog { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 0.84rem; color: #c7daf0; }
+    .changelog li::before { content: "▸ "; color: var(--cyan); }
+
+    /* Astrophotography Feature Split */
+    .astro-split {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 22px;
+      align-items: center;
+      background: linear-gradient(145deg, rgba(16, 12, 38, 0.88), rgba(6, 13, 28, 0.92));
+      border: 1px solid rgba(255, 46, 147, 0.36);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    @media (max-width: 900px) { .astro-split { grid-template-columns: 1fr; } }
+    .astro-frame {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      aspect-ratio: 4 / 3;
+      background: #02040a;
+    }
+    .astro-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* Gallery */
+    .showcase-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; }
+    @media (max-width: 900px) { .showcase-grid { grid-template-columns: 1fr; } }
+    .stage-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #040914;
+      aspect-ratio: 16 / 9;
+    }
+    .stage-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .stage-caption {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      padding: 14px 18px;
+      background: linear-gradient(transparent, rgba(3, 7, 17, 0.96));
+    }
+    .thumbs-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .thumb-btn {
+      position: relative;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #060d1c;
+      cursor: pointer;
+      padding: 0;
+      aspect-ratio: 16 / 9;
+    }
+    .thumb-btn.active, .thumb-btn:hover { border-color: var(--cyan); }
+    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-label {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 4px 8px;
+      font-size: 0.72rem; font-weight: 600; color: #fff;
+      background: rgba(3, 7, 17, 0.84); text-align: left;
+    }
+
+    /* Install details & Feedback Form */
+    details.notice-box {
+      margin-top: 16px;
+      background: rgba(255, 179, 0, 0.08);
+      border: 1px solid rgba(255, 179, 0, 0.36);
+      border-radius: 12px;
+      padding: 14px 18px;
+    }
+    details.notice-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--amber);
+      font-size: 0.92rem;
+    }
+    .fb-form { display: grid; gap: 12px; }
+    .fb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 640px) { .fb-row { grid-template-columns: 1fr; } }
+    input, select, textarea {
+      width: 100%;
+      background: rgba(4, 9, 20, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 0.92rem;
+    }
+    input:focus, select:focus, textarea:focus { outline: 1px solid var(--cyan); border-color: var(--cyan); }
+
+    /* Modals (Trailer + Legal/Privacy/Cookies) */
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(2, 5, 12, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 16px;
+    }
+    .modal.open { display: flex; }
+    .modal-inner {
+      max-width: 960px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg-solid);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .modal-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      gap: 10px;
+    }
+    .modal video { width: 100%; display: block; background: #000; }
+    .legal-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 12px 18px;
+      background: rgba(3, 8, 18, 0.9);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .legal-body {
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 0.92rem;
+      color: #d6e4f7;
+    }
+    .legal-body h3 {
+      font-family: 'Orbitron', system-ui, sans-serif;
+      font-size: 0.98rem;
+      color: var(--cyan);
+      margin-top: 6px;
+    }
+    .legal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+    .legal-table th, .legal-table td {
+      border: 1px solid rgba(0, 229, 255, 0.2);
+      padding: 8px 10px;
+      text-align: left;
+    }
+    .legal-table th { background: rgba(0, 229, 255, 0.1); color: #fff; }
+
+    /* Cookie Consent Banner */
+    .cookie-banner {
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      max-width: 720px;
+      margin: 0 auto;
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(6, 13, 30, 0.97);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(18px);
+    }
+    .cookie-banner.open { display: flex; }
+    @media (max-width: 767px) { .cookie-banner { bottom: 72px; } }
+    .cookie-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+    /* Sticky mobile bottom CTA bar & Back to top */
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 55;
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(3, 7, 17, 0.95);
+      border-top: 1px solid var(--border);
+      backdrop-filter: blur(14px);
+      gap: 10px;
+    }
+    .mobile-sticky a { flex: 1; text-align: center; }
+    @media (max-width: 767px) { .mobile-sticky { display: flex; } }
+
+    .back-top {
+      position: fixed;
+      right: 18px;
+      bottom: 22px;
+      z-index: 50;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .back-top.visible { opacity: 1; pointer-events: auto; }
+    @media (max-width: 767px) { .back-top { bottom: 72px; right: 12px; } }
+
+    /* Full Footer */
+    footer {
+      background: rgba(3, 7, 17, 0.92);
+      border-top: 1px solid rgba(0, 229, 255, 0.18);
+      padding: 34px 20px 88px;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .link-btn {
+      background: transparent;
+      border: 0;
+      color: var(--cyan);
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 4px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .link-btn:hover { color: #fff; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--cyan); }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div style="display:flex;align-items:center;gap:10px;">
-        <span class="brand">GODOTRON</span>
-        <span class="chip">OPEN BETA v0.5.2b-beta · MIRROR CDN</span>
-      </div>
-      <div class="btns">
-        <a class="btn btn-outline" href="https://godotron.com">🌐 Portal en Vivo (godotron.com)</a>
-        <a class="btn btn-outline" href="https://github.com/anarcoiris/godotron-releases/releases">📦 Releases GitHub</a>
-      </div>
-    </header>
+  <div class="horizon-glow"></div>
+  <div class="cyber-backdrop"></div>
 
-    <section class="hero">
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="brand-wrap" href="#">
+        <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0;filter:drop-shadow(0 0 8px rgba(0,229,255,0.55));">
+          <defs><linearGradient id="brand-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#00e5ff"/><stop offset="60%" stop-color="#00ff88"/><stop offset="100%" stop-color="#ff2e93"/></linearGradient></defs>
+          <rect width="64" height="64" rx="15" fill="#030711" stroke="#00e5ff" stroke-width="2.5"/>
+          <path d="M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42" fill="none" stroke="url(#brand-g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="24" cy="42" r="6" fill="#030711" stroke="#00e5ff" stroke-width="3"/>
+          <circle cx="47" cy="42" r="6" fill="#030711" stroke="#ff2e93" stroke-width="3"/>
+        </svg>
+        <span class="brand">GODOTRON</span>
+        <span class="version-chip" id="nav-version">BETA v0.5</span>
+      </a>
+      <div class="nav-right">
+        <nav class="desktop-nav">
+          <a href="#servidores" data-i18n="nav_servers">Partidas</a>
+          <a href="#novedades" data-i18n="nav_news">Novedades v0.5</a>
+          <a href="#descargas" data-i18n="nav_downloads">Descargas</a>
+          <a href="#astro" data-i18n="nav_astro">Astrofotografía</a>
+          <a href="#galeria" data-i18n="nav_gallery">Galería</a>
+          <a href="#conectar" data-i18n="nav_connect">Cómo Jugar</a>
+          <a href="#feedback" data-i18n="nav_feedback">Feedback</a>
+        </nav>
+        <a class="btn btn-primary nav-cta-btn" href="#descargas" data-i18n="nav_cta_v05">⬇ v0.5</a>
+        <div class="lang-switch" aria-label="Language">
+          <button class="lang-btn" id="btn-lang-es" onclick="setLang('es')">ES</button>
+          <button class="lang-btn" id="btn-lang-en" onclick="setLang('en')">EN</button>
+        </div>
+        <button class="burger-btn" onclick="toggleDrawer()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#servidores" onclick="closeDrawer()" data-i18n="nav_servers">Partidas</a>
+      <a href="#novedades" onclick="closeDrawer()" data-i18n="nav_news">Novedades v0.5</a>
+      <a href="#descargas" onclick="closeDrawer()" data-i18n="nav_downloads">Descargas</a>
+      <a href="#astro" onclick="closeDrawer()" data-i18n="nav_astro">Astrofotografía</a>
+      <a href="#galeria" onclick="closeDrawer()" data-i18n="nav_gallery">Galería</a>
+      <a href="#conectar" onclick="closeDrawer()" data-i18n="nav_connect">Cómo Jugar</a>
+      <a href="#feedback" onclick="closeDrawer()" data-i18n="nav_feedback">Feedback</a>
+    </div>
+  </header>
+
+  <section class="hero-wrap" style="margin-top:0;">
+    <video class="hero-video" id="hero-video" autoplay muted loop playsinline poster="media/fpv_cockpit.webp">
+      <source id="hero-video-src" src="media/hero_trailer_es.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-scrim"></div>
+    <div class="hero-inner">
       <div>
-        <h1>Descargas Oficiales · Mirror GitHub CDN</h1>
-        <p>Combate cinético con motos de luz a 120 Hz en primera persona, asfalto PBR mojado y variedades no-euclídeas bajo astrofotografía real. Crossplay Windows x64 y Android.</p>
-        <div class="btns">
-          <a class="btn btn-cyan" href="https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta_Win64.zip">⬇ Windows x64 (.zip)</a>
-          <a class="btn btn-green" href="https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta.apk">📱 Android (.apk)</a>
-          <a class="btn btn-outline" href="https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/SHA256SUMS_v0.5.2b-beta.txt">🔐 SHA256SUMS</a>
+        <div class="live-pill">
+          <span class="dot"></span>
+          <span id="hero-status">...</span>
+        </div>
+        <h1 data-i18n="hero_title">ARENA CINÉTICA 120 HZ</h1>
+        <div class="hero-what-is">
+          <strong data-i18n="hero_what_title">¿QUÉ ES GODOTRON?</strong>
+          <span data-i18n="hero_what_body">Juego arcade de carreras y combate en 3D con motos de luz (inspirado en Tron). Dibuja muros de energía para encerrar a tus rivales, haz wall-grind para acelerar y compite gratis online en Windows y Android a 120 Hz.</span>
+        </div>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Beta Abierta oficial de Godotron. Pilota en primera persona desde cabina diegética, domina variedades no-euclídeas sin bordes bajo astrofotografía real y compite en salas oficiales con auto-bots entre PC y Android.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" id="cta-pc-direct" href="https://github.com/anarcoiris/godotron-releases/releases/latest" data-i18n="cta_pc_direct">⬇ Windows x64 (.exe v0.5.2b)</a>
+          <a class="btn btn-emerald" id="cta-android-direct" href="https://github.com/anarcoiris/godotron-releases/releases/latest" data-i18n="cta_and_direct">📱 Android (.apk v0.5.2b)</a>
+          <a class="btn btn-ghost" href="https://github.com/anarcoiris/godotron-releases/releases/latest" target="_blank" rel="noopener">📦 Mirror GitHub</a>
+          <a class="btn btn-secondary" href="#servidores" data-i18n="cta_servers">🌐 Salas en Vivo</a>
         </div>
       </div>
-      <img src="media/fpv_cockpit.webp" alt="Godotron FPV Cockpit" />
-    </section>
 
-    <section class="grid">
-      <div class="card">
-        <h2>Windows x64 Portable (`v0.5.2b-beta`)</h2>
-        <p>Descomprime y ejecuta <code>Godotron_v0.5.2b-beta.exe</code>. Si aparece SmartScreen, selecciona "Más información → Ejecutar de todas formas".</p>
-        <code>SHA-256: d081b1a59bcfb706ecd50fa6bb88a66963ba150718294afe5c7125afd8578ecc</code>
-      </div>
-      <div class="card">
-        <h2>Android APK Release (`v0.5.2b-beta`)</h2>
-        <p>APK firmada V1/V2/V3 para arm64-v8a / armeabi-v7a / x86_64. Controles táctiles Split-Hands, giroscopio y crossplay ENet.</p>
-        <code>SHA-256: 92a00b0231b7e4eb931d42b1c8a15c3a6f6aa40eb52da31d0c7205e728925469</code>
-      </div>
-    </section>
+      <aside class="hero-panel">
+        <div class="hero-trailer-box">
+          <video id="hero-inline-trailer" controls playsinline preload="metadata" poster="media/fpv_cockpit.webp">
+            <source id="hero-inline-src" src="media/hero_trailer_es.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-trailer-cap">
+            <span data-i18n="hero_trailer_cap">🎬 Tráiler Oficial Gameplay (120 Hz)</span>
+            <button class="link-btn" type="button" onclick="openTrailer('hero')" style="font-size:0.74rem;" data-i18n="hero_trailer_full">Pantalla completa ↗</button>
+          </div>
+        </div>
+        <div class="panel-kicker" data-i18n="telemetry_kicker">TELEMETRÍA DE RED EN VIVO</div>
+        <div class="stat-grid">
+          <div class="stat-box">
+            <div class="stat-val" id="stat-servers">—</div>
+            <div class="stat-lbl" data-i18n="stat_servers_lbl">Servidores Activos</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="stat-pilots">—</div>
+            <div class="stat-lbl" data-i18n="stat_pilots_lbl">Pilotos Online</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">120 Hz</div>
+            <div class="stat-lbl" data-i18n="stat_tick_lbl">Simulación Autoritativa</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="stat-version">v0.5.0</div>
+            <div class="stat-lbl" data-i18n="stat_ver_lbl">Versión Beta Actual</div>
+          </div>
+        </div>
+        <div>
+          <div class="sec-sub" style="font-size:0.8rem;margin-bottom:5px;" data-i18n="master_label">Endpoint Master Server para el juego:</div>
+          <div class="endpoint-row">
+            <code id="master-url-hero">https://godotron.com</code>
+            <button class="btn btn-secondary btn-sm" id="btn-copy-master" onclick="copyEndpoint(originUrl, this)" data-i18n="copy_url">Copiar URL</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
 
-    <section class="gal">
-      <img src="media/fpv_turn.webp" alt="Giro 120 Hz" loading="lazy" />
-      <img src="media/tpv_arena.webp" alt="Arena 3P" loading="lazy" />
-      <img src="media/tpv_combat.webp" alt="Combate y Wall Grind" loading="lazy" />
-      <img src="media/astro_collage.webp" alt="Astrofotografía Real" loading="lazy" />
-    </section>
-
-    <footer>
-      <span>Miau Games (Santiago Javier Espino Heredero) · contacto@godotron.com</span>
-      <span><a href="https://godotron.com" style="color:var(--cyan);">godotron.com</a></span>
-    </footer>
+  <!-- Quick Access Bar -->
+  <div class="quick-dock-wrap">
+    <nav class="quick-dock" aria-label="Quick navigation">
+      <a class="dock-chip dock-chip-primary" href="#descargas">⬇ <span data-i18n="dock_dl">Descargas v0.5</span></a>
+      <a class="dock-chip" href="#servidores">🌐 <span data-i18n="dock_srv">Salas en Vivo</span> <span class="dock-count" id="dock-srv-count">0</span></a>
+      <a class="dock-chip" href="#novedades">⚡ <span data-i18n="dock_news">Novedades v0.5</span></a>
+      <a class="dock-chip" href="#astro">🌌 <span data-i18n="dock_astro">Astrofotografía</span></a>
+      <a class="dock-chip" href="#galeria">📸 <span data-i18n="dock_gal">Capturas</span></a>
+      <a class="dock-chip" href="#conectar">📖 <span data-i18n="dock_guide">Cómo Jugar</span></a>
+      <a class="dock-chip" href="#feedback">🐛 <span data-i18n="dock_fb">Reportar Bug</span></a>
+    </nav>
   </div>
+
+  <main class="container">
+    <section id="servidores">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="srv_kicker">MASTER SERVER + AUTO-ESCALADO + AUTO-BOTS</div>
+          <h2 data-i18n="srv_title">PARTIDAS Y SERVIDORES ACTIVOS</h2>
+          <p class="sec-sub" data-i18n="srv_sub">Actualización cada 5 s · Los servidores oficiales lanzan réplicas al llenarse y auto-pueblan con bots</p>
+        </div>
+        <div class="filter-bar">
+          <button class="pill-btn active" onclick="setServerFilter('all', this)" data-i18n="flt_all">Todos</button>
+          <button class="pill-btn" onclick="setServerFilter('official', this)" data-i18n="flt_official">Oficiales</button>
+          <button class="pill-btn" onclick="setServerFilter('community', this)" data-i18n="flt_custom">Personalizados</button>
+          <button class="btn btn-secondary btn-sm" onclick="loadServers()" data-i18n="btn_refresh">↻ Refrescar</button>
+        </div>
+      </div>
+      <div id="servers-grid" class="grid-cards"></div>
+    </section>
+
+    <section id="novedades">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="news_kicker">ACTUALIZACIÓN MAYOR · v0.5.0-BETA</div>
+          <h2 data-i18n="news_title">NOVEDADES DE LA VERSIÓN 0.5</h2>
+          <p class="sec-sub" data-i18n="news_sub">Salto técnico en rendimiento, suavizado matemático y población automática de salas</p>
+        </div>
+      </div>
+      <div class="grid-4">
+        <div class="card">
+          <div class="highlight-metric">+110% FPS</div>
+          <div class="card-title" data-i18n="news_1_t">Vulkan + Modo Low-Spec 60 Hz</div>
+          <p class="sec-sub" data-i18n="news_1_b">153.9 FPS en ULTRA y hasta 482 FPS en modo Determinista 60 Hz para equipos modestos, con ciudad MultiMesh y IA económica.</p>
+        </div>
+        <div class="card">
+          <div class="highlight-metric" style="color:var(--emerald);">C¹ / C² + RK4</div>
+          <div class="card-title" data-i18n="news_2_t">Fluidez Diferenciable</div>
+          <p class="sec-sub" data-i18n="news_2_b">Interpolación Hermite sub-tick, resortes críticos ζ=1 invariantes al FPS, envolvente quíntica smootherstep y geodésicas RK4.</p>
+        </div>
+        <div class="card">
+          <div class="highlight-metric" style="color:var(--amber);">AUTO-BOTS</div>
+          <div class="card-title" data-i18n="news_3_t">Bots como Jugador y Relleno</div>
+          <p class="sec-sub" data-i18n="news_3_b">Las salas se pueblan automáticamente al unirte y los bots ceden su asiento al llegar más humanos. Incluye modo cliente IA.</p>
+        </div>
+        <div class="card">
+          <div class="highlight-metric" style="color:#ff77b7;">PC ↔ ANDROID</div>
+          <div class="card-title" data-i18n="news_4_t">Crossplay y Rango Total</div>
+          <p class="sec-sub" data-i18n="news_4_b">Salas 4D, 8D, Toroide T² y Silla con 0–7 bots, arenas 150–700m, presets atmosféricos y controles táctiles Split-Hands.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="descargas">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="dl_kicker">CONTROL DE VERSIONES · BETA ABIERTA</div>
+          <h2 data-i18n="dl_title">DESCARGAS Y RELEASES</h2>
+          <p class="sec-sub" id="version-summary">...</p>
+        </div>
+        <div class="filter-bar">
+          <button class="pill-btn active" onclick="setDownloadFilter('all', this)" data-i18n="flt_all_dl">Todas</button>
+          <button class="pill-btn" onclick="setDownloadFilter('open-beta', this)">Windows Open Beta</button>
+          <button class="pill-btn" onclick="setDownloadFilter('android', this)">Android APK</button>
+          <button class="pill-btn" onclick="setDownloadFilter('demo', this)">Demo ZIP</button>
+        </div>
+      </div>
+      <div id="downloads-grid" class="grid-cards"></div>
+
+      <details class="notice-box">
+        <summary data-i18n="install_notice_title">ℹ Nota de instalación (Windows SmartScreen y Android APK Open Beta)</summary>
+        <p class="sec-sub" style="margin-top:8px;" data-i18n="install_notice_body">
+          Al ser una compilación independiente de Beta Abierta sin firma comercial de pago, Windows puede mostrar Defender SmartScreen ("Más información → Ejecutar de todas formas") y Android solicitará activar "Instalar aplicaciones desconocidas".
+        </p>
+      </details>
+    </section>
+
+    <section id="astro">
+      <div class="astro-split">
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div class="astro-frame">
+            <img id="astro-stage-img" src="media/astro_collage.webp" alt="Godotron Real Astrophotography Skybox" loading="lazy" />
+          </div>
+          <div class="filter-bar" id="astro-pills">
+            <button class="pill-btn active" onclick="setAstroSlide(0, this)">Collage</button>
+            <button class="pill-btn" onclick="setAstroSlide(1, this)">Eagle M16</button>
+            <button class="pill-btn" onclick="setAstroSlide(2, this)">Orion M42</button>
+            <button class="pill-btn" onclick="setAstroSlide(3, this)">Omega M17</button>
+            <button class="pill-btn" onclick="setAstroSlide(4, this)">Rosette</button>
+            <button class="pill-btn" onclick="setAstroSlide(5, this)">IC 1396</button>
+            <button class="pill-btn" onclick="setAstroSlide(6, this)">Pacman</button>
+            <button class="pill-btn" onclick="setAstroSlide(7, this)">Luna</button>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div class="sec-kicker" style="color:#ff77b7;" data-i18n="astro_kicker">CIELOS REALES · SIN TEXTURAS GENÉRICAS</div>
+          <h2 style="font-family:'Orbitron',system-ui,sans-serif;font-size:1.55rem;" data-i18n="astro_title">ASTROFOTOGRAFÍA REAL EN LA ARENA</h2>
+          <p class="sec-sub" id="astro-caption" data-i18n="astro_desc">
+            Cada bóveda celeste de Godotron nace de capturas reales de cielo profundo (Águila M16, Orión M42, Omega M17, Roseta, Trompa del Elefante IC 1396, Pacman y mosaico lunar) con fase lunar dinámica según el calendario real y estrellas en doble paralaje reflejadas en el asfalto mojado.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-secondary btn-sm" onclick="openTrailer('eagle')" data-i18n="cta_eagle_video">▶ Timelapse Nebulosa del Águila</button>
+            <button class="btn btn-secondary btn-sm" onclick="openTrailer('manifolds')" data-i18n="cta_manifolds_video">▶ 4 Variedades Geométricas (60 FPS)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="gal_kicker">VULKAN FORWARD+ · 1080P</div>
+          <h2 data-i18n="gal_title">CAPTURAS REALES Y ARTE DE CAMPAÑA</h2>
+          <p class="sec-sub" data-i18n="gal_sub">Renders directos del motor en PC y arte conceptual oficial</p>
+        </div>
+      </div>
+      <div class="showcase-grid">
+        <div class="stage-frame">
+          <img id="stage-img" src="media/fpv_cockpit.webp" alt="Godotron Gameplay" />
+          <div class="stage-caption">
+            <div class="card-title" id="stage-title"></div>
+            <div class="sec-sub" id="stage-desc"></div>
+          </div>
+        </div>
+        <div class="thumbs-col" id="gallery-thumbs"></div>
+      </div>
+    </section>
+
+    <section id="conectar">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="guide_kicker">GUÍA RÁPIDA</div>
+          <h2 data-i18n="guide_title">CÓMO JUGAR ONLINE Y PUBLICAR TU SALA</h2>
+        </div>
+      </div>
+      <div class="grid-cards">
+        <div class="card">
+          <div class="card-title" data-i18n="guide_1_t">1. Unirse a Salas Oficiales o Públicas</div>
+          <p class="sec-sub" data-i18n="guide_1_b">
+            Abre Godotron → Red Multijugador. En "Servidores Online" ya viene https://godotron.com preconfigurado. Pulsa ↻ y haz clic en UNIRSE (o RÉPLICA si está lleno).
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-title" data-i18n="guide_2_t">2. Publicar tu Sala Personalizada</div>
+          <p class="sec-sub" data-i18n="guide_2_b">
+            En Host, marca "Publicar en lista online (Master)" antes de abrir la sala (requiere UDP 7777 abierto en tu router). Tu sala aparecerá al instante en el juego y aquí.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="feedback">
+      <div class="sec-head">
+        <div>
+          <div class="sec-kicker" data-i18n="fb_kicker">BETA ABIERTA</div>
+          <h2 data-i18n="fb_title">REPORTAR BUGS O LATENCIA DE RED</h2>
+          <p class="sec-sub" data-i18n="fb_sub">Tu reporte llega directo al equipo de desarrollo (incluye consultas de privacidad GDPR)</p>
+          <p class="sec-sub" style="margin-top:6px;"><span data-i18n="fb_email_lbl">Correo directo:</span> <a href="mailto:contacto@godotron.com" style="color:var(--cyan);font-weight:600;text-decoration:none;">contacto@godotron.com</a></p>
+        </div>
+      </div>
+      <div class="card">
+        <form class="fb-form" onsubmit="submitFeedback(event)">
+          <div class="fb-row">
+            <select id="fb-cat">
+              <option value="network" data-i18n="fb_opt_net">Red / Ping / Conexión</option>
+              <option value="bug" data-i18n="fb_opt_bug">Bug visual o de físicas</option>
+              <option value="android" data-i18n="fb_opt_and">Controles Android / Táctil</option>
+              <option value="idea" data-i18n="fb_opt_idea">Sugerencia</option>
+              <option value="gdpr" data-i18n="fb_opt_gdpr">Privacidad / Datos GDPR</option>
+            </select>
+            <input id="fb-contact" type="text" maxlength="120" data-i18n-placeholder="fb_contact_ph" placeholder="Discord / Email (opcional)" />
+          </div>
+          <textarea id="fb-msg" rows="3" required minlength="4" maxlength="2000" data-i18n-placeholder="fb_msg_ph" placeholder="Describe qué ocurrió, en qué servidor o plataforma (Windows/Android)..."></textarea>
+          <div class="card-foot" style="padding-top:0;">
+            <span class="sec-sub" id="fb-status"></span>
+            <button class="btn btn-primary btn-sm" type="submit" data-i18n="fb_submit">Enviar Reporte</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong style="color:#fff;">GODOTRON</strong> · <span data-i18n="footer_owner">Miau Games (Santiago Javier Espino Heredero) · Portal Open Beta</span> · <span id="footer-host">godotron.com</span> · <a href="mailto:contacto@godotron.com" style="color:var(--cyan);text-decoration:none;">contacto@godotron.com</a>
+        <div style="margin-top:6px;font-size:0.78rem;" data-i18n="footer_gdpr_note">
+          Sin cookies de seguimiento ni publicidad de terceros. Cumplimiento GDPR / RGPD (UE).
+        </div>
+      </div>
+      <div class="footer-links">
+        <button class="link-btn" onclick="openLegalModal('legal')" data-i18n="leg_tab_legal">Aviso Legal</button>
+        <button class="link-btn" onclick="openLegalModal('privacy')" data-i18n="leg_tab_privacy">Política de Privacidad</button>
+        <button class="link-btn" onclick="openLegalModal('cookies')" data-i18n="leg_tab_cookies">Política de Cookies</button>
+        <button class="link-btn" onclick="openLegalModal('terms')" data-i18n="leg_tab_terms">Términos Open Beta</button>
+        <button class="btn btn-secondary btn-sm" onclick="openCookiePreferences()" data-i18n="cookie_prefs_btn">⚙ Cookies</button>
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-secondary btn-sm back-top" id="back-top-btn" href="#" aria-label="Back to top">↑</a>
+
+  <div class="mobile-sticky">
+    <a class="btn btn-secondary btn-sm" href="#servidores" data-i18n="nav_servers">🌐 Salas</a>
+    <a class="btn btn-primary btn-sm" href="#descargas" data-i18n="cta_download_short">⬇ Descargar v0.5</a>
+  </div>
+
+  <!-- Cookie Banner -->
+  <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Preferencias de cookies">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+      <strong style="color:#fff;font-size:0.95rem;" data-i18n="cookie_title">🍪 Transparencia de Cookies y Privacidad</strong>
+      <button class="link-btn" onclick="openLegalModal('cookies')" data-i18n="cookie_more">Leer política</button>
+    </div>
+    <p class="sec-sub" style="font-size:0.84rem;" data-i18n="cookie_desc">
+      Godotron NO utiliza cookies de analítica ni publicidad. Solo guardamos almacenamiento técnico local para recordar tu idioma (ES/EN) y esta elección, además de permitir tipografías externas (Google Fonts) si lo autorizas.
+    </p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost btn-sm" onclick="saveCookieConsent('essential')" data-i18n="cookie_essential">Solo esenciales</button>
+      <button class="btn btn-primary btn-sm" onclick="saveCookieConsent('all')" data-i18n="cookie_accept_all">Aceptar todas</button>
+    </div>
+  </aside>
+
+  <!-- Trailer Modal -->
+  <div class="modal" id="trailer-modal" onclick="if(event.target===this) closeTrailer()">
+    <div class="modal-inner">
+      <div class="modal-bar">
+        <span class="card-title" id="modal-title">GODOTRON — Trailer</span>
+        <button class="btn btn-secondary btn-sm" onclick="closeTrailer()">✕</button>
+      </div>
+      <video id="modal-video" controls playsinline></video>
+    </div>
+  </div>
+
+  <!-- Legal / Privacy / Cookies Modal -->
+  <div class="modal" id="legal-modal" onclick="if(event.target===this) closeLegalModal()">
+    <div class="modal-inner">
+      <div class="modal-bar">
+        <span class="card-title" id="legal-modal-title" data-i18n="legal_modal_hdr">INFORMACIÓN LEGAL Y PRIVACIDAD</span>
+        <button class="btn btn-secondary btn-sm" onclick="closeLegalModal()">✕</button>
+      </div>
+      <div class="legal-tabs">
+        <button class="pill-btn" id="tab-legal" onclick="renderLegalTab('legal')" data-i18n="leg_tab_legal">Aviso Legal</button>
+        <button class="pill-btn" id="tab-privacy" onclick="renderLegalTab('privacy')" data-i18n="leg_tab_privacy">Privacidad (GDPR)</button>
+        <button class="pill-btn" id="tab-cookies" onclick="renderLegalTab('cookies')" data-i18n="leg_tab_cookies">Cookies</button>
+        <button class="pill-btn" id="tab-terms" onclick="renderLegalTab('terms')" data-i18n="leg_tab_terms">Términos Open Beta</button>
+      </div>
+      <div class="legal-body" id="legal-modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    const I18N = {
+      es: {
+        nav_servers: "Partidas",
+        nav_news: "Novedades v0.5",
+        nav_downloads: "Descargas",
+        nav_astro: "Astrofotografía",
+        nav_gallery: "Galería",
+        nav_connect: "Cómo Jugar",
+        nav_feedback: "Feedback",
+        nav_cta_v05: "⬇ v0.5",
+        hero_title: "ARENA CINÉTICA 120 HZ",
+        hero_what_title: "¿QUÉ ES GODOTRON?",
+        hero_what_body: "Juego arcade de carreras y combate en 3D con motos de luz (inspirado en Tron). Dibuja muros de energía para encerrar a tus rivales, haz wall-grind para acelerar y compite gratis online en Windows y Android a 120 Hz.",
+        hero_lead: "Beta Abierta oficial de Godotron. Pilota en primera persona desde cabina diegética, domina variedades no-euclídeas sin bordes bajo astrofotografía real y compite en salas oficiales con auto-bots entre PC y Android.",
+        hero_trailer_cap: "🎬 Tráiler Oficial Gameplay (120 Hz)",
+        hero_trailer_full: "Pantalla completa ↗",
+        cta_pc_direct: "⬇ Windows x64 (.exe v0.5)",
+        cta_and_direct: "📱 Android (.apk v0.5)",
+        cta_servers: "🌐 Salas en Vivo",
+        cta_trailer: "▶ Ver Tráiler",
+        telemetry_kicker: "TELEMETRÍA DE RED EN VIVO",
+        stat_servers_lbl: "Servidores Activos",
+        stat_pilots_lbl: "Pilotos Online",
+        stat_tick_lbl: "Simulación Autoritativa",
+        stat_ver_lbl: "Versión Beta Actual",
+        master_label: "Endpoint Master Server para el juego:",
+        copy_url: "Copiar URL",
+        dock_dl: "Descargas v0.5",
+        dock_srv: "Salas en Vivo",
+        dock_news: "Novedades v0.5",
+        dock_astro: "Astrofotografía",
+        dock_gal: "Capturas",
+        dock_guide: "Cómo Jugar",
+        dock_fb: "Reportar Bug",
+        srv_kicker: "MASTER SERVER + AUTO-ESCALADO + AUTO-BOTS",
+        srv_title: "PARTIDAS Y SERVIDORES ACTIVOS",
+        srv_sub: "Actualización cada 5 s · Los servidores oficiales lanzan réplicas al llenarse y auto-pueblan con bots",
+        flt_all: "Todos",
+        flt_official: "Oficiales",
+        flt_custom: "Personalizados",
+        btn_refresh: "↻ Refrescar",
+        news_kicker: "ACTUALIZACIÓN MAYOR · v0.5.0-BETA",
+        news_title: "NOVEDADES DE LA VERSIÓN 0.5",
+        news_sub: "Salto técnico en rendimiento, suavizado matemático y población automática de salas",
+        news_1_t: "Vulkan + Modo Low-Spec 60 Hz",
+        news_1_b: "153.9 FPS en ULTRA y hasta 482 FPS en modo Determinista 60 Hz para equipos modestos, con ciudad MultiMesh y IA económica.",
+        news_2_t: "Fluidez Diferenciable",
+        news_2_b: "Interpolación Hermite sub-tick, resortes críticos ζ=1 invariantes al FPS, envolvente quíntica smootherstep y geodésicas RK4.",
+        news_3_t: "Bots como Jugador y Relleno",
+        news_3_b: "Las salas se pueblan automáticamente al unirte y los bots ceden su asiento al llegar más humanos. Incluye modo cliente IA.",
+        news_4_t: "Crossplay y Rango Total",
+        news_4_b: "Salas 4D, 8D, Toroide T² y Silla con 0–7 bots, arenas 150–700m, presets atmosféricos y controles táctiles Split-Hands.",
+        dl_kicker: "CONTROL DE VERSIONES · BETA ABIERTA",
+        dl_title: "DESCARGAS Y RELEASES",
+        flt_all_dl: "Todas",
+        install_notice_title: "ℹ Nota de instalación (Windows SmartScreen y Android APK Open Beta)",
+        install_notice_body: "Al ser una compilación independiente de Beta Abierta sin firma comercial de pago, Windows puede mostrar Defender SmartScreen (\"Más información → Ejecutar de todas formas\") y Android solicitará activar \"Instalar aplicaciones desconocidas\".",
+        astro_kicker: "CIELOS REALES · SIN TEXTURAS GENÉRICAS",
+        astro_title: "ASTROFOTOGRAFÍA REAL EN LA ARENA",
+        astro_desc: "Cada bóveda celeste de Godotron nace de capturas reales de cielo profundo (Águila M16, Orión M42, Omega M17, Roseta, Trompa del Elefante IC 1396, Pacman y mosaico lunar) con fase lunar dinámica según el calendario real y estrellas en doble paralaje reflejadas en el asfalto mojado.",
+        cta_eagle_video: "▶ Timelapse Nebulosa del Águila",
+        cta_manifolds_video: "▶ 4 Variedades Geométricas (60 FPS)",
+        gal_kicker: "VULKAN FORWARD+ · 1080P",
+        gal_title: "CAPTURAS REALES Y ARTE DE CAMPAÑA",
+        gal_sub: "Renders directos del motor en PC y arte conceptual oficial",
+        guide_kicker: "GUÍA RÁPIDA",
+        guide_title: "CÓMO JUGAR ONLINE Y PUBLICAR TU SALA",
+        guide_1_t: "1. Unirse a Salas Oficiales o Públicas",
+        guide_1_b: "Abre Godotron → Red Multijugador. En \"Servidores Online\" ya viene https://godotron.com preconfigurado. Pulsa ↻ y haz clic en UNIRSE (o RÉPLICA si está lleno).",
+        guide_2_t: "2. Publicar tu Sala Personalizada",
+        guide_2_b: "En Host, marca \"Publicar en lista online (Master)\" antes de abrir la sala (requiere UDP 7777 abierto en tu router). Tu sala aparecerá al instante en el juego y aquí.",
+        fb_kicker: "BETA ABIERTA",
+        fb_title: "REPORTAR BUGS O LATENCIA DE RED",
+        fb_sub: "Tu reporte llega directo al equipo de desarrollo (incluye consultas de privacidad GDPR)",
+        fb_email_lbl: "Correo directo:",
+        fb_opt_net: "Red / Ping / Conexión",
+        fb_opt_bug: "Bug visual o de físicas",
+        fb_opt_and: "Controles Android / Táctil",
+        fb_opt_idea: "Sugerencia",
+        fb_opt_gdpr: "Privacidad / Datos GDPR",
+        fb_contact_ph: "Discord / Email (opcional)",
+        fb_msg_ph: "Describe qué ocurrió, en qué servidor o plataforma (Windows/Android)...",
+        fb_submit: "Enviar Reporte",
+        fb_ok: "✓ Reporte enviado. ¡Gracias por ayudar en la Beta Abierta!",
+        fb_err: "No se pudo enviar el reporte ahora mismo.",
+        footer_owner: "Miau Games (Santiago Javier Espino Heredero) · Portal Open Beta",
+        footer_gdpr_note: "Sin cookies de seguimiento ni publicidad de terceros. Cumplimiento GDPR / RGPD (UE).",
+        leg_tab_legal: "Aviso Legal",
+        leg_tab_privacy: "Privacidad (GDPR)",
+        leg_tab_cookies: "Cookies",
+        leg_tab_terms: "Términos Open Beta",
+        cookie_prefs_btn: "⚙ Cookies",
+        legal_modal_hdr: "INFORMACIÓN LEGAL, PRIVACIDAD Y COOKIES",
+        cookie_title: "🍪 Transparencia de Cookies y Privacidad",
+        cookie_more: "Leer política",
+        cookie_desc: "Godotron NO utiliza cookies de analítica ni publicidad. Solo guardamos almacenamiento técnico local para recordar tu idioma (ES/EN) y esta elección, además de permitir tipografías externas (Google Fonts) si lo autorizas.",
+        cookie_essential: "Solo esenciales",
+        cookie_accept_all: "Aceptar todas",
+        cta_download_short: "⬇ Descargar v0.5",
+        status_online: (s, p) => `${s} servidor(es) en línea · ${p} piloto(s) conectados`,
+        status_offline: "Master Server sin conexión",
+        status_mirror_offline: "Réplica GitHub Pages 24/7 · Master doméstico offline (descargas CDN activas)",
+        ver_summary: (v, m) => `Versión recomendada: ${v} · Compatibilidad mínima de red: v${m}`,
+        srv_empty: "No hay servidores en esta categoría.",
+        srv_official_badge: (r) => `Oficial · Réplica #${r}`,
+        srv_custom_badge: "Personalizado",
+        srv_in_match: "En Partida",
+        srv_in_lobby: "En Sala",
+        srv_humans: "humanos",
+        srv_bots_yes: "Con bots",
+        srv_bots_no: "Sin bots",
+        copy_ip: "Copiar IP",
+        copied: "✓ Copiado",
+        dl_recommended: "Recomendada",
+        dl_btn: "⬇ Descargar",
+        manifolds: ["Euclídeo", "Silla de Caballo", "Toroide T²", "Silla de Mono"]
+      },
+      en: {
+        nav_servers: "Live Servers",
+        nav_news: "What's New v0.5",
+        nav_downloads: "Downloads",
+        nav_astro: "Astrophotography",
+        nav_gallery: "Gallery",
+        nav_connect: "How to Play",
+        nav_feedback: "Feedback",
+        nav_cta_v05: "⬇ v0.5",
+        hero_title: "120 HZ KINETIC ARENA",
+        hero_what_title: "WHAT IS GODOTRON?",
+        hero_what_body: "3D arcade light-cycle racing & combat game (Tron-inspired). Carve glowing energy walls to box in rivals, wall-grind for speed boosts, and battle free online across Windows & Android at 120 Hz.",
+        hero_lead: "Official Godotron Open Beta. Pilot in first-person from a diegetic cockpit, master borderless non-Euclidean manifolds under real deep-sky astrophotography, and battle in auto-bot populated PC & Android rooms.",
+        hero_trailer_cap: "🎬 Official Gameplay Trailer (120 Hz)",
+        hero_trailer_full: "Fullscreen ↗",
+        cta_pc_direct: "⬇ Windows x64 (.exe v0.5)",
+        cta_and_direct: "📱 Android (.apk v0.5)",
+        cta_servers: "🌐 Live Servers",
+        cta_trailer: "▶ Watch Trailer",
+        telemetry_kicker: "LIVE NETWORK TELEMETRY",
+        stat_servers_lbl: "Active Servers",
+        stat_pilots_lbl: "Pilots Online",
+        stat_tick_lbl: "Authoritative Tick",
+        stat_ver_lbl: "Current Beta Build",
+        master_label: "In-game Master Server endpoint:",
+        copy_url: "Copy URL",
+        dock_dl: "Downloads v0.5",
+        dock_srv: "Live Servers",
+        dock_news: "What's New v0.5",
+        dock_astro: "Astrophotography",
+        dock_gal: "Captures",
+        dock_guide: "How to Play",
+        dock_fb: "Report Bug",
+        srv_kicker: "MASTER SERVER + AUTO-SCALING + AUTO-BOTS",
+        srv_title: "ACTIVE MATCHES & SERVERS",
+        srv_sub: "Auto-refreshes every 5s · Official servers scale replicas when full and backfill bots",
+        flt_all: "All",
+        flt_official: "Official",
+        flt_custom: "Custom",
+        btn_refresh: "↻ Refresh",
+        news_kicker: "MAJOR RELEASE · v0.5.0-BETA",
+        news_title: "WHAT'S NEW IN v0.5",
+        news_sub: "Major leap in Vulkan FPS, C1/C2 mathematical smoothness, and smart bot population",
+        news_1_t: "Vulkan + 60 Hz Low-Spec Mode",
+        news_1_b: "153.9 FPS on ULTRA and up to 482 FPS in Deterministic 60 Hz mode for older hardware, with MultiMesh city & eco AI.",
+        news_2_t: "Differentiable Smoothness",
+        news_2_b: "Sub-tick cubic Hermite interpolation, FPS-invariant critical springs (ζ=1), quintic smootherstep, and RK4 geodesics.",
+        news_3_t: "Auto-Bots & Bot-as-Player",
+        news_3_b: "Servers auto-populate when you join and bots yield seats as real humans arrive. Includes autonomous ENet bot client.",
+        news_4_t: "PC ↔ Android Crossplay",
+        news_4_b: "4D, 8D, Torus T² and Saddle arenas with 0–7 bots, 150–700m grids, atmospheric presets, and Split-Hands touch UX.",
+        dl_kicker: "VERSION CONTROL · OPEN BETA",
+        dl_title: "DOWNLOADS & RELEASES",
+        flt_all_dl: "All",
+        install_notice_title: "ℹ Install note (Windows SmartScreen & Android Open Beta APK)",
+        install_notice_body: "Because this is an independent Open Beta build without a commercial EV code-signing certificate, Windows may show Defender SmartScreen (\"More info → Run anyway\") and Android requires enabling \"Install unknown apps\".",
+        astro_kicker: "REAL NIGHT SKIES · ZERO GENERIC SKYBOXES",
+        astro_title: "REAL ASTROPHOTOGRAPHY IN THE ARENA",
+        astro_desc: "Every celestial dome in Godotron is built from real deep-sky captures (Eagle M16, Orion M42, Omega M17, Rosette, IC 1396 Elephant's Trunk, Pacman & Lunar Mosaic) with real-calendar Moon phases and counter-drifting parallax stars mirrored on wet PBR asphalt.",
+        cta_eagle_video: "▶ Eagle Nebula Timelapse",
+        cta_manifolds_video: "▶ 4 Geometric Manifolds (60 FPS)",
+        gal_kicker: "VULKAN FORWARD+ · 1080P",
+        gal_title: "REAL CAPTURES & CONCEPT ART",
+        gal_sub: "Unedited in-engine PC captures and official concept artwork",
+        guide_kicker: "QUICK START",
+        guide_title: "HOW TO PLAY ONLINE & HOST SERVERS",
+        guide_1_t: "1. Join Official or Community Rooms",
+        guide_1_b: "Open Godotron → Multiplayer. \"Online Servers\" already defaults to https://godotron.com. Hit ↻ and click JOIN (or REPLICA if full).",
+        guide_2_t: "2. Publish Your Custom Match",
+        guide_2_b: "On Host, check \"Publish to online list (Master)\" before opening the room (requires UDP 7777 forwarded). It appears immediately in-game and here.",
+        fb_kicker: "OPEN BETA",
+        fb_title: "REPORT BUGS OR NETWORK LATENCY",
+        fb_sub: "Direct telemetry to the development team (also handles GDPR privacy requests)",
+        fb_email_lbl: "Direct email:",
+        fb_opt_net: "Network / Ping / Connection",
+        fb_opt_bug: "Visual or Physics Bug",
+        fb_opt_and: "Android / Touch Controls",
+        fb_opt_idea: "Suggestion",
+        fb_opt_gdpr: "Privacy / GDPR Request",
+        fb_contact_ph: "Discord / Email (optional)",
+        fb_msg_ph: "Describe what happened, server name, and platform (Windows/Android)...",
+        fb_submit: "Send Report",
+        fb_ok: "✓ Report received. Thanks for helping test the Open Beta!",
+        fb_err: "Could not send feedback right now.",
+        footer_owner: "Miau Games (Santiago Javier Espino Heredero) · Open Beta Portal",
+        footer_gdpr_note: "Zero tracking cookies or third-party ads. EU GDPR compliant.",
+        leg_tab_legal: "Legal Notice",
+        leg_tab_privacy: "Privacy Policy (GDPR)",
+        leg_tab_cookies: "Cookie Policy",
+        leg_tab_terms: "Open Beta Terms",
+        cookie_prefs_btn: "⚙ Cookies",
+        legal_modal_hdr: "LEGAL NOTICE, PRIVACY & COOKIES",
+        cookie_title: "🍪 Cookie & Privacy Transparency",
+        cookie_more: "Read policy",
+        cookie_desc: "Godotron uses ZERO analytics or advertising cookies. We only store strictly necessary local preference keys (language ES/EN and consent choice), plus optional external fonts (Google Fonts) if accepted.",
+        cookie_essential: "Essential only",
+        cookie_accept_all: "Accept all",
+        cta_download_short: "⬇ Get v0.5",
+        status_online: (s, p) => `${s} server(s) online · ${p} pilot(s) connected`,
+        status_offline: "Master Server unreachable",
+        status_mirror_offline: "24/7 GitHub Pages Replica · Home Master offline (CDN downloads active)",
+        ver_summary: (v, m) => `Recommended build: ${v} · Minimum network version: v${m}`,
+        srv_empty: "No active servers in this category.",
+        srv_official_badge: (r) => `Official · Replica #${r}`,
+        srv_custom_badge: "Community",
+        srv_in_match: "In Match",
+        srv_in_lobby: "In Lobby",
+        srv_humans: "humans",
+        srv_bots_yes: "With bots",
+        srv_bots_no: "No bots",
+        copy_ip: "Copy IP",
+        copied: "✓ Copied",
+        dl_recommended: "Recommended",
+        dl_btn: "⬇ Download",
+        manifolds: ["Euclidean", "Saddle", "Torus T²", "Monkey Saddle"]
+      }
+    };
+
+    const LEGAL_DOCS = {
+      es: {
+        legal: `
+          <h3>1. Titular del Portal (LSSI-CE / UE)</h3>
+          <p><strong>Responsable / Titular:</strong> Santiago Javier Espino Heredero (actividad independiente bajo la marca <strong>Miau Games</strong>).</p>
+          <p><strong>Dominio oficial:</strong> <code>https://godotron.com</code> · <strong>Repositorio oficial:</strong> <code>github.com/anarcoiris/godotron</code>.</p>
+          <p><strong>Contacto directo:</strong> A través del formulario oficial en la sección <a href="#feedback" onclick="closeLegalModal()" style="color:var(--cyan);">Feedback / Privacidad GDPR</a> del portal (indicando tu email o Discord si deseas respuesta).</p>
+          <h3>2. Objeto y Naturaleza del Servicio</h3>
+          <p>Este portal ofrece acceso gratuito a las descargas de la <strong>Beta Abierta (Open Beta)</strong> de Godotron para Windows y Android, telemetría en vivo de salas multijugador y envío de reportes técnicos. Actualmente no realiza cobros ni integra publicidad comercial.</p>
+          <h3>3. Propiedad Intelectual</h3>
+          <p>El código fuente del proyecto, diseño visual, shaders propios, pistas de audio y composiciones de astrofotografía pertenecen a su titular o se distribuyen conforme a las licencias declaradas en el repositorio. Queda prohibida la redistribución comercial no autorizada.</p>
+        `,
+        privacy: `
+          <h3>1. Principio de Minimización (RGPD / GDPR)</h3>
+          <p>En <strong>Godotron / Miau Games</strong> aplicamos una política estricta de privacidad por defecto: <strong>no realizamos analítica de comportamiento, no elaboramos perfiles ni vendemos o cedemos datos a terceros</strong>.</p>
+          <h3>2. Qué datos tratamos y para qué</h3>
+          <table class="legal-table">
+            <tr><th>Dato / Flujo</th><th>Finalidad</th><th>Conservación</th></tr>
+            <tr><td>Peticiones HTTPS / IP técnica</td><td>Servir la web, descargas y protección anti-abuso (rate limiting en RAM).</td><td>Transitoria en memoria / proxy Cloudflare.</td></tr>
+            <tr><td>Registro/Heartbeat de salas</td><td>Mostrar IP/puerto UDP y ocupación para enlazar partidas ENet.</td><td>TTL automático de 18 segundos tras apagarse la sala.</td></tr>
+            <tr><td>Formulario de Feedback (<code>Discord/Email</code> opcional)</td><td>Depurar bugs reportados o responder consultas GDPR si aportas contacto.</td><td>Solo mientras dure la Beta o hasta solicitar supresión.</td></tr>
+          </table>
+          <h3>3. Proveedores de Infraestructura</h3>
+          <p>Para mantener el servicio accesible desde infraestructura independiente utilizamos <strong>Cloudflare</strong> (túnel HTTPS y mitigación DDoS) y <strong>Playit.gg</strong> (túnel UDP para partidas multijugador).</p>
+          <h3>4. Derechos del Usuario (ARCO / GDPR)</h3>
+          <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad enviando una solicitud mediante el formulario de <a href="#feedback" onclick="closeLegalModal()" style="color:var(--cyan);">Privacidad / Datos GDPR</a>, o presentar reclamación ante la <strong>Agencia Española de Protección de Datos (AEPD)</strong>.</p>
+        `,
+        cookies: `
+          <h3>1. Política de Cookies y Almacenamiento Local</h3>
+          <p>Este portal <strong>no instala cookies de seguimiento, analítica web ni publicidad</strong>. Únicamente empleamos almacenamiento local del navegador (<code>localStorage</code>) estrictamente técnico:</p>
+          <table class="legal-table">
+            <tr><th>Clave técnica</th><th>Tipo</th><th>Finalidad</th><th>Duración</th></tr>
+            <tr><td><code>godotron_lang</code></td><td>Esencial (localStorage)</td><td>Recordar tu idioma elegido (<code>es</code> / <code>en</code>).</td><td>Persistente hasta que borres datos del sitio.</td></tr>
+            <tr><td><code>godotron_cookie_consent</code></td><td>Esencial (localStorage)</td><td>Guardar tu elección de preferencias de privacidad.</td><td>Persistente / modificable abajo.</td></tr>
+            <tr><td>Google Fonts (opcional)</td><td>Recurso externo</td><td>Cargar tipografías <em>Orbitron</em> e <em>Inter</em> (si aceptas todas; si eliges «Solo esenciales» se usan fuentes del sistema).</td><td>Según caché HTTP del navegador.</td></tr>
+          </table>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+            <button class="btn btn-ghost btn-sm" onclick="saveCookieConsent('essential');closeLegalModal();">Usar solo esenciales</button>
+            <button class="btn btn-primary btn-sm" onclick="saveCookieConsent('all');closeLegalModal();">Aceptar todas</button>
+            <button class="btn btn-secondary btn-sm" onclick="resetCookieConsent();">Restablecer elección</button>
+          </div>
+        `,
+        terms: `
+          <h3>1. Condiciones de la Beta Abierta (Open Beta)</h3>
+          <p>Las compilaciones descargables (<code>Windows x64</code> y <code>Android APK</code>) corresponden a software en desarrollo activo y se entregan <strong>«tal cual» (as-is)</strong> para pruebas técnicas y juego comunitario.</p>
+          <h3>2. Normas de Uso en Salas Públicas</h3>
+          <p>Se espera juego limpio en salas oficiales y comunitarias. Queda prohibido el uso de trampas, manipulación de paquetes de red, ataques de denegación de servicio o abuso automatizado de la API de creación de réplicas.</p>
+          <h3>3. Disponibilidad</h3>
+          <p>Al tratarse de una Beta Abierta en evolución continua, las versiones mínimas compatibles de red pueden actualizarse conforme avancen las compilaciones hacia la versión 1.0.</p>
+        `
+      },
+      en: {
+        legal: `
+          <h3>1. Site Operator (EU LSSI-CE)</h3>
+          <p><strong>Operator / Owner:</strong> Santiago Javier Espino Heredero (independent sole operator under <strong>Miau Games</strong>).</p>
+          <p><strong>Official domain:</strong> <code>https://godotron.com</code> · <strong>Source repository:</strong> <code>github.com/anarcoiris/godotron</code>.</p>
+          <p><strong>Direct contact:</strong> Via the official <a href="#feedback" onclick="closeLegalModal()" style="color:var(--cyan);">Feedback / GDPR Request</a> form on this portal.</p>
+          <h3>2. Purpose of Service</h3>
+          <p>This portal provides free access to <strong>Godotron Open Beta</strong> builds for Windows & Android, live multiplayer room telemetry, and bug reporting. No paid transactions or third-party ads run on this site.</p>
+          <h3>3. Intellectual Property</h3>
+          <p>Source code, visual design, custom shaders, audio tracks, and astrophotography composites belong to the owner or follow the licenses specified in the repository.</p>
+        `,
+        privacy: `
+          <h3>1. Data Minimization (EU GDPR)</h3>
+          <p><strong>Godotron / Miau Games</strong> follows strict privacy-by-default: <strong>we do not run behavioral analytics, do not profile users, and never sell or share data with third-party marketers</strong>.</p>
+          <h3>2. Data Processed & Retention</h3>
+          <table class="legal-table">
+            <tr><th>Data / Flow</th><th>Purpose</th><th>Retention</th></tr>
+            <tr><td>HTTPS requests / technical IP</td><td>Deliver pages, downloads, and in-memory abuse protection (rate limiting).</td><td>Transient in RAM / Cloudflare proxy.</td></tr>
+            <tr><td>Server Register / Heartbeat</td><td>Expose game host IP/UDP port and player counts for ENet connections.</td><td>18-second automatic TTL in RAM once closed.</td></tr>
+            <tr><td>Feedback Form (optional <code>Discord/Email</code>)</td><td>Debug Open Beta issues or reply to GDPR requests if contact is provided.</td><td>Held for Beta triage or erased upon request.</td></tr>
+          </table>
+          <h3>3. Technical Infrastructure Providers</h3>
+          <p>We rely solely on <strong>Cloudflare</strong> (HTTPS tunnel and DDoS protection) and <strong>Playit.gg</strong> (UDP game server tunneling behind CGNAT).</p>
+          <h3>4. Your GDPR Rights</h3>
+          <p>You may request access, rectification, erasure, restriction, or objection via the <a href="#feedback" onclick="closeLegalModal()" style="color:var(--cyan);">Privacy / GDPR Request</a> form, or lodge a complaint with your EU Data Protection Authority (AEPD in Spain).</p>
+        `,
+        cookies: `
+          <h3>1. Cookies & Local Storage Policy</h3>
+          <p>This website sets <strong>zero tracking, analytics, or advertising cookies</strong>. We only use strictly necessary browser <code>localStorage</code> keys:</p>
+          <table class="legal-table">
+            <tr><th>Key</th><th>Type</th><th>Purpose</th><th>Duration</th></tr>
+            <tr><td><code>godotron_lang</code></td><td>Essential (localStorage)</td><td>Remember your chosen language (<code>es</code> / <code>en</code>).</td><td>Persistent until site data is cleared.</td></tr>
+            <tr><td><code>godotron_cookie_consent</code></td><td>Essential (localStorage)</td><td>Store your privacy preference.</td><td>Persistent / editable below.</td></tr>
+            <tr><td>Google Fonts (optional)</td><td>External font asset</td><td>Load <em>Orbitron</em> & <em>Inter</em> web fonts (falls back to system fonts under "Essential only").</td><td>Standard browser HTTP cache.</td></tr>
+          </table>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;">
+            <button class="btn btn-ghost btn-sm" onclick="saveCookieConsent('essential');closeLegalModal();">Essential only</button>
+            <button class="btn btn-primary btn-sm" onclick="saveCookieConsent('all');closeLegalModal();">Accept all</button>
+            <button class="btn btn-secondary btn-sm" onclick="resetCookieConsent();">Reset choice</button>
+          </div>
+        `,
+        terms: `
+          <h3>1. Open Beta Terms of Use</h3>
+          <p>Downloadable builds (<code>Windows x64</code> and <code>Android APK</code>) are active pre-release software provided <strong>"as-is"</strong> for public testing and community play.</p>
+          <h3>2. Fair Play & Fair Use</h3>
+          <p>Cheating, packet tampering, denial-of-service attempts, or automated replica-provisioning abuse on official servers are prohibited.</p>
+          <h3>3. Availability</h3>
+          <p>Minimum compatible network versions may advance as builds progress toward v1.0 Gold Master.</p>
+        `
+      }
+    };
+
+    const GALLERY = [
+      { src: "media/fpv_cockpit.webp?v=0.5.0", es: ["Cabina FPV", "Cabina Diegética en Primera Persona", "Velocímetro y radar proyectados dentro del chasis sobre asfalto PBR mojado."], en: ["FPV Cockpit", "Diegetic First-Person Cockpit", "Speedometer and radar projected inside the chassis over wet PBR asphalt."] },
+      { src: "media/fpv_turn.webp?v=0.5.0", es: ["Giro 120 Hz + Luna", "Maniobra Bajo Cielo Profundo 360°", "Giros instantáneos de 45°/90° bajo la Luna en fase real y nebulosas Eagle/Orión."], en: ["120 Hz Turn + Moon", "Maneuver Under 360° Deep Sky", "Instant 45°/90° turns beneath the real-phase Moon and Eagle/Orion nebulae."] },
+      { src: "media/tpv_arena.webp?v=0.5.0", es: ["Arena 3P", "Reflejos PBR y Paralaje Interestelar", "Reflejo nítido de la bóveda celeste 360°, doble capa estelar móvil y estelas volumétricas."], en: ["3P Arena", "PBR Reflections & Star Parallax", "Crisp reflection of the 360° deep-sky dome, dual drifting star layers and volumetric trails."] },
+      { src: "media/tpv_combat.webp?v=0.5.0", es: ["Estelas PBR", "Cruce Táctico y Wall Grinding", "Aceleración al rozar muros enemigos con chispas dinámicas en tiempo real."], en: ["PBR Trails", "Tactical Crossing & Wall Grind", "Boost when skimming enemy walls with dynamic real-time sparks."] },
+      { src: "media/astro_collage.webp?v=0.5.0", es: ["Astrofotografía", "Capturas Reales de Cielo Profundo", "Águila, IC 1396, Omega, Pacman, Orión, Roseta, Laguna y Luna integradas en la bóveda 360°."], en: ["Astrophotography", "Real Deep-Sky Captures", "Eagle, IC 1396, Omega, Pacman, Orion, Rosette, Lagoon & Moon blended into the 360° dome."] },
+      { src: "media/ultra_bike.webp", es: ["Moto Ultra", "Diseño Conceptual Ultra Cycle", "Chasis aerodinámico con turbina de plasma y llantas de neón."], en: ["Ultra Cycle", "Ultra Cycle Concept Art", "Aerodynamic chassis with plasma turbine and neon rim wheels."] }
+    ];
+
+    const IS_STATIC_MIRROR = window.location.hostname.endsWith("github.io") || window.location.protocol === "file:";
+    const API_BASE = IS_STATIC_MIRROR ? "https://godotron.com" : "";
+    const MEDIA_BASE = IS_STATIC_MIRROR ? "media" : "/media";
+
+    let lang = localStorage.getItem("godotron_lang") || ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+    let allServers = [];
+    let allDownloads = [];
+    let versionData = { latest_version: "0.5.2b-beta", min_compatible_version: "0.27.0" };
+    let serverFilter = "all";
+    let downloadFilter = "all";
+    let activeSlide = 0;
+    let activeLegalTab = "privacy";
+    let serversOnline = false;
+
+    const originUrl = IS_STATIC_MIRROR ? "https://godotron.com" : window.location.origin;
+    document.getElementById("master-url-hero").textContent = originUrl;
+    document.getElementById("footer-host").textContent = window.location.host || "godotron.com";
+
+    function t(key, ...args) {
+      const val = (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
+      return typeof val === "function" ? val(...args) : val;
+    }
+
+    function applyFontConsent(choice) {
+      const link = document.getElementById("gfonts-link");
+      if (!link) return;
+      if (choice === "essential") {
+        link.disabled = true;
+      } else {
+        link.disabled = false;
+      }
+    }
+
+    function initCookieBanner() {
+      const saved = localStorage.getItem("godotron_cookie_consent");
+      if (!saved) {
+        document.getElementById("cookie-banner").classList.add("open");
+      } else {
+        applyFontConsent(saved);
+      }
+    }
+
+    function saveCookieConsent(choice) {
+      localStorage.setItem("godotron_cookie_consent", choice);
+      applyFontConsent(choice);
+      document.getElementById("cookie-banner").classList.remove("open");
+    }
+
+    function openCookiePreferences() {
+      openLegalModal("cookies");
+    }
+
+    function resetCookieConsent() {
+      localStorage.removeItem("godotron_cookie_consent");
+      closeLegalModal();
+      document.getElementById("cookie-banner").classList.add("open");
+    }
+
+    function openLegalModal(tab) {
+      activeLegalTab = tab || "privacy";
+      renderLegalTab(activeLegalTab);
+      document.getElementById("legal-modal").classList.add("open");
+    }
+
+    function closeLegalModal() {
+      document.getElementById("legal-modal").classList.remove("open");
+    }
+
+    function renderLegalTab(tab) {
+      activeLegalTab = tab;
+      ["legal", "privacy", "cookies", "terms"].forEach(k => {
+        const el = document.getElementById("tab-" + k);
+        if (el) el.classList.toggle("active", k === tab);
+      });
+      const body = document.getElementById("legal-modal-body");
+      const dict = LEGAL_DOCS[lang] || LEGAL_DOCS.es;
+      body.innerHTML = dict[tab] || dict.privacy;
+    }
+
+    function setLang(next) {
+      lang = next === "en" ? "en" : "es";
+      localStorage.setItem("godotron_lang", lang);
+      document.documentElement.lang = lang;
+      document.getElementById("btn-lang-es").classList.toggle("active", lang === "es");
+      document.getElementById("btn-lang-en").classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        el.textContent = t(el.getAttribute("data-i18n"));
+      });
+      document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+        el.placeholder = t(el.getAttribute("data-i18n-placeholder"));
+      });
+
+      const hv = document.getElementById("hero-video");
+      const hvs = document.getElementById("hero-video-src");
+      const targetSrc = `${MEDIA_BASE}/hero_trailer_${lang === "en" ? "en" : "es"}.mp4`;
+      if (hvs && !hvs.src.endsWith(targetSrc)) {
+        hvs.src = targetSrc;
+        hv.load();
+      }
+      const hitv = document.getElementById("hero-inline-trailer");
+      const hits = document.getElementById("hero-inline-src");
+      if (hits && !hits.src.endsWith(targetSrc)) {
+        hits.src = targetSrc;
+        hitv.load();
+      }
+
+      initGallery();
+      selectSlide(activeSlide);
+      renderServers();
+      renderDownloads();
+      updateHeroTelemetry();
+      if (document.getElementById("legal-modal").classList.contains("open")) {
+        renderLegalTab(activeLegalTab);
+      }
+      document.getElementById("version-summary").textContent = t("ver_summary", versionData.latest_version, versionData.min_compatible_version);
+    }
+
+    function toggleDrawer() {
+      document.getElementById("mobile-drawer").classList.toggle("open");
+    }
+    function closeDrawer() {
+      document.getElementById("mobile-drawer").classList.remove("open");
+    }
+
+    function initGallery() {
+      const box = document.getElementById("gallery-thumbs");
+      box.innerHTML = GALLERY.map((item, idx) => `
+        <button class="thumb-btn ${idx === activeSlide ? "active" : ""}" onclick="selectSlide(${idx}, this)">
+          <img src="${item.src}" alt="${escapeAttr(item[lang][0])}" loading="lazy" />
+          <span class="thumb-label">${escapeHtml(item[lang][0])}</span>
+        </button>
+      `).join("");
+    }
+
+    function selectSlide(idx) {
+      activeSlide = idx;
+      const item = GALLERY[idx];
+      if (!item) return;
+      document.getElementById("stage-img").src = item.src;
+      document.getElementById("stage-title").textContent = item[lang][1];
+      document.getElementById("stage-desc").textContent = item[lang][2];
+      document.querySelectorAll(".thumb-btn").forEach((el, i) => el.classList.toggle("active", i === idx));
+    }
+
+    const ASTRO_SLIDES = [
+      "media/astro_collage.webp?v=0.5.0",
+      "media/astro_eagle.webp?v=0.5.0",
+      "media/astro_orion.webp?v=0.5.0",
+      "media/astro_omega.webp?v=0.5.0",
+      "media/astro_rosette.webp?v=0.5.0",
+      "media/astro_elephant.webp?v=0.5.0",
+      "media/astro_pacman.webp?v=0.5.0",
+      "media/astro_moon.webp?v=0.5.0"
+    ];
+
+    function setAstroSlide(idx) {
+      const src = ASTRO_SLIDES[idx];
+      if (!src) return;
+      document.getElementById("astro-stage-img").src = src;
+      document.querySelectorAll("#astro-pills .pill-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
+    }
+
+    function openTrailer(kind) {
+      const modal = document.getElementById("trailer-modal");
+      const vid = document.getElementById("modal-video");
+      const title = document.getElementById("modal-title");
+      const suffix = lang === "en" ? "en" : "es";
+      if (kind === "manifolds") {
+        vid.src = `${MEDIA_BASE}/manifolds_${suffix}.mp4`;
+        title.textContent = lang === "en" ? "GODOTRON — 4 Geometric Manifolds (60 FPS)" : "GODOTRON — 4 Planos Geométricos (60 FPS)";
+      } else if (kind === "eagle") {
+        vid.src = `${MEDIA_BASE}/eagle_timelapse.mp4`;
+        title.textContent = lang === "en" ? "GODOTRON — Eagle Nebula (M16) Astrophotography" : "GODOTRON — Astrofotografía Nebulosa del Águila (M16)";
+      } else {
+        vid.src = `${MEDIA_BASE}/hero_trailer_${suffix}.mp4`;
+        title.textContent = lang === "en" ? "GODOTRON — Official Trailer" : "GODOTRON — Tráiler Oficial";
+      }
+      modal.classList.add("open");
+      vid.currentTime = 0;
+      vid.play().catch(() => {});
+    }
+
+    function closeTrailer() {
+      const modal = document.getElementById("trailer-modal");
+      const vid = document.getElementById("modal-video");
+      vid.pause();
+      vid.removeAttribute("src");
+      modal.classList.remove("open");
+    }
+
+    function copyEndpoint(text, btn) {
+      const orig = btn.textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        btn.textContent = t("copied");
+        setTimeout(() => { btn.textContent = orig; }, 1400);
+      });
+    }
+
+    function setServerFilter(mode, btn) {
+      serverFilter = mode;
+      btn.parentElement.querySelectorAll(".pill-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderServers();
+    }
+
+    function setDownloadFilter(mode, btn) {
+      downloadFilter = mode;
+      btn.parentElement.querySelectorAll(".pill-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderDownloads();
+    }
+
+    function fetchWithTimeout(url, opts = {}, timeoutMs = 4000) {
+      if (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") {
+        return fetch(url, { ...opts, signal: AbortSignal.timeout(timeoutMs) });
+      }
+      return fetch(url, opts);
+    }
+
+    function updateHeroTelemetry() {
+      const totalHumans = allServers.reduce((acc, s) => acc + (s.human_players || 0), 0);
+      document.getElementById("stat-servers").textContent = serversOnline ? String(allServers.length) : "—";
+      document.getElementById("stat-pilots").textContent = serversOnline ? String(totalHumans) : "—";
+      document.getElementById("dock-srv-count").textContent = String(allServers.length);
+      if (serversOnline) {
+        document.getElementById("hero-status").textContent = t("status_online", allServers.length, totalHumans);
+      } else {
+        document.getElementById("hero-status").textContent = IS_STATIC_MIRROR ? t("status_mirror_offline") : t("status_offline");
+      }
+    }
+
+    async function loadServers() {
+      try {
+        const res = await fetchWithTimeout(`${API_BASE}/api/v1/servers`, {}, 4000);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        serversOnline = true;
+        allServers = data.servers || [];
+        updateHeroTelemetry();
+        renderServers();
+      } catch (err) {
+        serversOnline = false;
+        allServers = [];
+        updateHeroTelemetry();
+        renderServers();
+      }
+    }
+
+    function renderServers() {
+      const grid = document.getElementById("servers-grid");
+      const filtered = allServers.filter(s => {
+        if (serverFilter === "official") return !!s.is_official;
+        if (serverFilter === "community") return !s.is_official;
+        return true;
+      });
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="card"><p class="sec-sub">${escapeHtml(t("srv_empty"))}</p></div>`;
+        return;
+      }
+      const mNames = I18N[lang].manifolds;
+      grid.innerHTML = filtered.map(s => {
+        const pct = Math.min(100, Math.round(((s.human_players || 0) / Math.max(1, s.max_players || 8)) * 100));
+        const manifold = mNames[s.manifold_type || 0] || mNames[0];
+        const endpoint = `${s.host}:${s.port}`;
+        return `
+          <div class="card">
+            <div class="card-top">
+              <span class="badge ${s.is_official ? "badge-official" : "badge-community"}">
+                ${escapeHtml(s.is_official ? t("srv_official_badge", s.replica_index || 1) : t("srv_custom_badge"))}
+              </span>
+              <span class="badge badge-match">${escapeHtml(s.is_in_match ? t("srv_in_match") : t("srv_in_lobby"))}</span>
+            </div>
+            <div class="card-title">${escapeHtml(s.name)}</div>
+            <div class="meta-row">
+              <span>👥 ${s.human_players}/${s.max_players} ${escapeHtml(t("srv_humans"))}</span>
+              <span>🧭 ${s.movement_axes}D</span>
+              <span>📐 ${Math.round(s.arena_size)}m</span>
+              <span>🌀 ${escapeHtml(manifold)}</span>
+              <span>🤖 ${s.bot_players ? (s.bot_players + " · ") : ""}${escapeHtml(s.fill_bots ? t("srv_bots_yes") : t("srv_bots_no"))}</span>
+            </div>
+            <div class="bar-wrap"><div class="bar-fill" style="width:${pct}%"></div></div>
+            <div class="card-foot">
+              <span class="endpoint">${escapeHtml(endpoint)}</span>
+              <button class="btn btn-secondary btn-sm js-copy-endpoint" type="button" data-endpoint="${escapeAttr(endpoint)}">${escapeHtml(t("copy_ip"))}</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function normalizeDownloads(items) {
+      return (items || []).map(d => {
+        let dlUrl = d.url || "";
+        if (IS_STATIC_MIRROR) {
+          dlUrl = d.mirror_url || (dlUrl.startsWith("/") ? API_BASE + dlUrl : dlUrl);
+        }
+        return { ...d, url: dlUrl };
+      });
+    }
+
+    function applyVersionAndDownloads(vData, dList) {
+      versionData = vData || versionData;
+      document.getElementById("nav-version").textContent = `BETA ${versionData.latest_version}`;
+      document.getElementById("stat-version").textContent = versionData.latest_version;
+      document.getElementById("version-summary").textContent = t("ver_summary", versionData.latest_version, versionData.min_compatible_version);
+      allDownloads = normalizeDownloads(dList);
+      const latestWin = allDownloads.find(d => d.channel === "open-beta" && d.is_latest) || allDownloads.find(d => d.channel === "open-beta");
+      const latestAnd = allDownloads.find(d => d.channel === "android" && d.is_latest) || allDownloads.find(d => d.channel === "android");
+      const pcCta = document.getElementById("cta-pc-direct");
+      const andCta = document.getElementById("cta-android-direct");
+      if (pcCta && latestWin && safeHref(latestWin.url)) pcCta.href = safeHref(latestWin.url);
+      if (andCta && latestAnd && safeHref(latestAnd.url)) andCta.href = safeHref(latestAnd.url);
+      renderDownloads();
+    }
+
+    async function loadVersionAndDownloads() {
+      try {
+        const [vRes, dRes] = await Promise.all([
+          fetchWithTimeout(`${API_BASE}/api/v1/version`, {}, 4000),
+          fetchWithTimeout(`${API_BASE}/api/v1/downloads`, {}, 4000)
+        ]);
+        if (!vRes.ok || !dRes.ok) throw new Error("API HTTP error");
+        const [vData, dData] = await Promise.all([vRes.json(), dRes.json()]);
+        applyVersionAndDownloads(vData, dData.downloads || []);
+      } catch (err) {
+        try {
+          const staticRes = await fetch("releases.json");
+          if (!staticRes.ok) throw new Error("Static releases.json missing");
+          const sData = await staticRes.json();
+          applyVersionAndDownloads(sData, sData.downloads || []);
+        } catch (fallbackErr) {
+          document.getElementById("downloads-grid").innerHTML = `<div class="card"><span class="sec-sub">Error loading releases.</span></div>`;
+        }
+      }
+    }
+
+    function renderDownloads() {
+      const grid = document.getElementById("downloads-grid");
+      const filtered = allDownloads.filter(d => downloadFilter === "all" || d.channel === downloadFilter);
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="card"><span class="sec-sub">—</span></div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(d => `
+        <div class="card ${d.is_latest ? "card-featured" : ""}">
+          <div class="card-top">
+            <span class="badge ${d.is_latest ? "badge-official" : "badge-community"}">${escapeHtml(d.platform)} · v${escapeHtml(d.version)}</span>
+            <span class="badge ${d.is_latest ? "badge-beta" : "badge-match"}">${escapeHtml(d.is_latest ? t("dl_recommended") : d.channel)}</span>
+          </div>
+          <div class="card-title">${escapeHtml(d.title)}</div>
+          <p class="sec-sub">${escapeHtml(d.description)}</p>
+          ${Array.isArray(d.changelog) && d.changelog.length ? `<ul class="changelog">${d.changelog.map(c => `<li>${escapeHtml(c)}</li>`).join("")}</ul>` : ""}
+          <div class="card-foot">
+            <span class="endpoint">${escapeHtml(d.filename)} · ${d.size_mb} MB${d.sha256_short ? ` · #${escapeHtml(d.sha256_short)}` : ""}</span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              ${safeHref(d.mirror_url) ? `<a class="btn btn-ghost btn-sm" href="${escapeAttr(safeHref(d.mirror_url))}" target="_blank" rel="noopener">GitHub Mirror</a>` : ""}
+              <a class="btn ${d.is_latest ? "btn-primary" : "btn-secondary"} btn-sm" href="${escapeAttr(safeHref(d.url) || '#')}">${escapeHtml(t("dl_btn"))}</a>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function submitFeedback(e) {
+      e.preventDefault();
+      const status = document.getElementById("fb-status");
+      const payload = {
+        category: document.getElementById("fb-cat").value,
+        contact: document.getElementById("fb-contact").value,
+        message: document.getElementById("fb-msg").value,
+        version: versionData.latest_version || "0.5.2b-beta"
+      };
+      try {
+        const res = await fetchWithTimeout(`${API_BASE}/api/v1/feedback`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        }, 5000);
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        status.textContent = t("fb_ok");
+        status.style.color = "var(--emerald)";
+        document.getElementById("fb-msg").value = "";
+      } catch (err) {
+        status.textContent = t("fb_err");
+        status.style.color = "var(--amber)";
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+    function escapeAttr(str) { return escapeHtml(str); }
+    function safeHref(url) {
+      const s = String(url || "").trim();
+      if (!s) return "";
+      if (s.startsWith("/") && !s.startsWith("//")) return s;
+      if (s.startsWith("https://") || s.startsWith("http://")) return s;
+      return "";
+    }
+    document.getElementById("servers-grid").addEventListener("click", (ev) => {
+      const btn = ev.target.closest(".js-copy-endpoint");
+      if (btn) copyEndpoint(btn.getAttribute("data-endpoint") || "", btn);
+    });
+
+    window.addEventListener("scroll", () => {
+      const btn = document.getElementById("back-top-btn");
+      if (btn) btn.classList.toggle("visible", window.scrollY > 380);
+    }, { passive: true });
+
+    setLang(lang);
+    initCookieBanner();
+    loadServers();
+    loadVersionAndDownloads();
+    setInterval(loadServers, 5000);
+  </script>
 </body>
 </html>
