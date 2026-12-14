@@ -1,45 +1,45 @@
 {
-  "latest_version": "0.5.2b-beta",
+  "latest_version": "0.5.3-beta",
   "min_compatible_version": "0.27.0",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.2b — Múltiples cámaras en 3ª persona (Dinámica, Acción Baja, Táctica Alta, Cenital), 7 vistas de espectador clicables en HUD, controles táctiles y firma Android V2/V3.",
-  "generated_at_utc": "2026-12-12T01:25:57Z",
+  "beta_banner": "BETA ABIERTA v0.5.2b â€” MÃºltiples cÃ¡maras en 3Âª persona (DinÃ¡mica, AcciÃ³n Baja, TÃ¡ctica Alta, Cenital), 7 vistas de espectador clicables en HUD, controles tÃ¡ctiles y firma Android V2/V3.",
+  "generated_at_utc": "2026-12-14T21:39:00Z",
   "downloads": [
     {
-      "id": "win64-v0.5.2b-beta",
-      "version": "0.5.2b-beta",
-      "title": "Godotron Open Beta (v0.5.2b-beta)",
+      "id": "win64-v0.5.3-beta",
+      "version": "0.5.3-beta",
+      "title": "Godotron Open Beta (v0.5.3-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "description": "Compilación v0.5.2b-beta con 4 cámaras en 3ª persona para jugador, 7 vistas de espectador interactivas en HUD, controles táctiles actualizados y ManifoldArena multi-cámara.",
+      "description": "CompilaciÃ³n v0.5.2b-beta con 4 cÃ¡maras en 3Âª persona para jugador, 7 vistas de espectador interactivas en HUD, controles tÃ¡ctiles actualizados y ManifoldArena multi-cÃ¡mara.",
       "changelog": [
-        "4 estilos de cámara 3ª persona para jugador ([C] / Menú Piloto / Táctil): Dinámica, Acción Baja, Táctica Alta y Cenital Grid con zoom rueda",
-        "7 modos de cámara espectador (Cinemático, Persecución, Acción Baja, Táctica Alta, Cenital, 1ª Persona y Orbital Libre) con píldoras clicables y teclas [1..7]",
-        "Cámara 3ª persona sin tirones, controles táctiles ocultos por defecto en PC, higiene AudioServer/WASAPI y HUD sin solapamientos"
+        "4 estilos de cÃ¡mara 3Âª persona para jugador ([C] / MenÃº Piloto / TÃ¡ctil): DinÃ¡mica, AcciÃ³n Baja, TÃ¡ctica Alta y Cenital Grid con zoom rueda",
+        "7 modos de cÃ¡mara espectador (CinemÃ¡tico, PersecuciÃ³n, AcciÃ³n Baja, TÃ¡ctica Alta, Cenital, 1Âª Persona y Orbital Libre) con pÃ­ldoras clicables y teclas [1..7]",
+        "CÃ¡mara 3Âª persona sin tirones, controles tÃ¡ctiles ocultos por defecto en PC, higiene AudioServer/WASAPI y HUD sin solapamientos"
       ],
-      "filename": "Godotron_v0.5.2b-beta.exe",
-      "size_mb": 291.5,
-      "sha256_short": "541fad122189",
+      "filename": "Godotron_v0.5.3-beta.exe",
+      "size_mb": 298.2,
+      "sha256_short": "b52072be4b16",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta_Win64.zip",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta_Win64.zip"
     },
     {
       "id": "android-apk",
-      "version": "0.5.2b-beta",
-      "title": "Godotron Android Crossplay (v0.5.2b-beta)",
+      "version": "0.5.3-beta",
+      "title": "Godotron Android Crossplay (v0.5.3-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "description": "APK v0.5.2b-beta firmada en modo release (V1/V2/V3) para Android con 4 modos TPV, 7 vistas de espectador táctiles, botón ESTILO/PILOTO y crossplay ENet.",
+      "description": "APK v0.5.2b-beta firmada en modo release (V1/V2/V3) para Android con 4 modos TPV, 7 vistas de espectador tÃ¡ctiles, botÃ³n ESTILO/PILOTO y crossplay ENet.",
       "changelog": [
         "APK firmada con certificado release verificable (apksigner V2/V3) y arquitectura arm64-v8a / armeabi-v7a / x86_64",
-        "Nuevas cámaras 3ª persona de jugador y espectador accesibles en TopBar (CAM / ESTILO) y barra interactiva superior",
+        "Nuevas cÃ¡maras 3Âª persona de jugador y espectador accesibles en TopBar (CAM / ESTILO) y barra interactiva superior",
         "Cuentas Kickstarter, MMR/racha/reto diario y explorador de salas oficiales en https://godotron.com"
       ],
-      "filename": "Godotron_v0.5.2b-beta.apk",
-      "size_mb": 263.6,
-      "sha256_short": "92a00b0231b7",
+      "filename": "Godotron_v0.5.3-beta.apk",
+      "size_mb": 265.1,
+      "sha256_short": "d687cea5f380",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta.apk",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta.apk"
     },
@@ -50,10 +50,10 @@
       "platform": "Windows x64",
       "channel": "archive",
       "is_latest": false,
-      "description": "Compilación anterior v0.49 para Beta Abierta con optimización Forward+ y soporte de red.",
+      "description": "CompilaciÃ³n anterior v0.49 para Beta Abierta con optimizaciÃ³n Forward+ y soporte de red.",
       "changelog": [
         "Soporte Master Server HTTPS (godotron.com) y explorador de partidas en el Lobby",
-        "Tres servidores oficiales con auto-escalado de réplicas al llenarse"
+        "Tres servidores oficiales con auto-escalado de rÃ©plicas al llenarse"
       ],
       "filename": "Godotron.exe",
       "size_mb": 372.0,
@@ -68,9 +68,9 @@
       "platform": "Windows x64 ZIP",
       "channel": "demo",
       "is_latest": false,
-      "description": "Paquete ZIP portátil con ejecutable y guía rápida de controles (README_DEMO.txt).",
+      "description": "Paquete ZIP portÃ¡til con ejecutable y guÃ­a rÃ¡pida de controles (README_DEMO.txt).",
       "changelog": [
-        "Demo jugable empaquetada con manual de controles y perfiles gráficos"
+        "Demo jugable empaquetada con manual de controles y perfiles grÃ¡ficos"
       ],
       "filename": "Godotron_Kickstarter_Demo_v0.26_Win64.zip",
       "size_mb": 239.0,
