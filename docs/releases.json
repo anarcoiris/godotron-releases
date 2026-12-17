@@ -3,7 +3,7 @@
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
   "beta_banner": "BETA ABIERTA v0.5.4-beta — Academia v2 sobre escena real, retrocompatibilidad RPC online, bots variables con nicks gamer y portal táctico 20 puntos.",
-  "generated_at_utc": "2026-12-17T19:36:21Z",
+  "generated_at_utc": "2026-12-17T20:02:54Z",
   "downloads": [
     {
       "id": "win64-v0.5.4-beta",
@@ -19,8 +19,8 @@
         "Población variable de bots (0..5 por sala, 3..10 constantes) con nicks gamer y 80% en variedad geométrica plana"
       ],
       "filename": "Godotron_v0.5.4-beta_Win64.zip",
-      "size_mb": 175.6,
-      "sha256_short": "20c2a167b921",
+      "size_mb": 176.8,
+      "sha256_short": "f9f520f1f904",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta_Win64.zip",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta_Win64.zip"
     },
@@ -33,13 +33,13 @@
       "is_latest": true,
       "description": "APK v0.5.4-beta firmada en modo release (V2/V3) para Android con sincronización de carga lenta corregida, controles táctiles y crossplay ENet.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 9)",
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 10)",
         "Alineación completa de RPCs y carga asíncrona en Arena para evitar motos estáticas o choques fantasma en móvil",
         "Cuentas Kickstarter, MMR/racha/reto diario y explorador de salas oficiales en https://godotron.com"
       ],
       "filename": "Godotron_v0.5.4-beta.apk",
       "size_mb": 251.6,
-      "sha256_short": "5b9332fb4e6a",
+      "sha256_short": "3ce5e1033b6b",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta.apk",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta.apk"
     },
