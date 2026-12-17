@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+Sitemap: https://godotron.com/sitemap.xml

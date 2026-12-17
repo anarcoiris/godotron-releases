@@ -1,0 +1,120 @@
+/* ==========================================================================
+   GODOTRON WEB DESIGN SYSTEM — Sincronizado 1:1 con scripts/ui/GodotronTheme.gd
+   Estética HUD Táctico (chaflanes, retícula técnica, tipografía self-hosted)
+   ========================================================================== */
+
+:root,
+:root[data-font="trio1"] {
+  --gt-font-display: 'Chakra Petch', system-ui, sans-serif;
+  --gt-font-body: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --gt-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root[data-font="trio2"] {
+  --gt-font-display: 'Oxanium', system-ui, sans-serif;
+  --gt-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --gt-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  /* Paleta canónica GodotronTheme.gd */
+  --gt-bg-deep: #03050a;
+  --gt-bg-card: rgba(5, 10, 20, 0.92);
+  --gt-bg-card-alt: rgba(7, 14, 28, 0.96);
+  --gt-bg-input: rgba(4, 7, 15, 0.96);
+  --gt-bg-hover: rgba(14, 33, 61, 0.96);
+
+  --gt-cyan: #0de6ff;
+  --gt-cyan-soft: rgba(13, 230, 255, 0.14);
+  --gt-mint: #33f594;
+  --gt-gold: #ffd633;
+  --gt-danger: #ff5961;
+  --gt-magenta: #ff2e93;
+
+  --gt-text: #eef6ff;
+  --gt-text-muted: #a8c7e8;
+  --gt-border: rgba(31, 107, 184, 0.52);
+  --gt-border-hi: rgba(13, 230, 255, 0.78);
+
+  /* Aliases retrocompatibles */
+  --bg: var(--gt-bg-deep);
+  --bg-elev: var(--gt-bg-card);
+  --bg-solid: #070d1b;
+  --card: var(--gt-bg-card);
+  --border: var(--gt-border);
+  --border-strong: var(--gt-border-hi);
+  --cyan: var(--gt-cyan);
+  --cyan-soft: var(--gt-cyan-soft);
+  --emerald: var(--gt-mint);
+  --mint: var(--gt-mint);
+  --amber: var(--gt-gold);
+  --gold: var(--gt-gold);
+  --pink: var(--gt-magenta);
+  --magenta: var(--gt-magenta);
+  --text: var(--gt-text);
+  --muted: var(--gt-text-muted);
+
+  --gt-radius-sm: 3px;
+  --gt-radius-md: 4px;
+  --gt-radius-lg: 6px;
+}
+
+/* Chaflán HUD Táctico para tarjetas/paneles principales */
+.gt-chamfer {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+}
+
+/* Iconografía SVG del Grid Compartido (AP-25) */
+.gt-ico {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  min-width: 1em;
+  vertical-align: -0.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  flex-shrink: 0;
+}
+.gt-ico-sm { width: 15px; height: 15px; }
+.gt-ico-md { width: 18px; height: 18px; }
+.gt-ico-lg { width: 22px; height: 22px; }
+
+.gt-inline-icon {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+/* Cuadrícula Cyberpunk compartida */
+.gt-grid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 45% at 50% -5%, rgba(13, 230, 255, 0.14), transparent 65%),
+    radial-gradient(circle at 90% 80%, rgba(255, 46, 147, 0.08), transparent 45%),
+    linear-gradient(180deg, #03050a 0%, #050d20 58%, #02050c 100%);
+}
+.gt-grid-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(13, 230, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(13, 230, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.92), transparent 90%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

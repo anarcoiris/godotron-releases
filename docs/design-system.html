@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GODOTRON | Design System y Grid de Iconos SVG</title>
+  <meta name="description" content="Tokens visuales, comparativa tipográfica y catálogo completo de iconos SVG compartidos de Godotron." />
+  <link rel="canonical" href="https://godotron.com/design-system" />
+  <link rel="icon" type="image/png" href="assets/Android_Logo.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/godotron-theme.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--gt-font-body);
+      background: var(--gt-bg-deep);
+      color: var(--gt-text);
+      padding: 28px 20px 60px;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      padding-bottom: 16px; margin-bottom: 24px; border-bottom: 1px solid var(--gt-border);
+    }
+    h1 { font-family: var(--gt-font-display); font-size: 1.35rem; letter-spacing: 0.12em; color: var(--gt-cyan); }
+    h2 { font-family: var(--gt-font-display); font-size: 1rem; letter-spacing: 0.08em; color: var(--gt-mint); margin: 26px 0 12px; text-transform: uppercase; }
+    .sub { color: var(--gt-text-muted); font-size: 0.9rem; }
+    .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+    .swatch {
+      background: var(--gt-bg-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius-md); padding: 12px;
+    }
+    .swatch-bar { height: 34px; border-radius: var(--gt-radius-sm); margin-bottom: 8px; border: 1px solid rgba(255,255,255,0.12); }
+    .swatch code { font-family: var(--gt-font-mono); font-size: 0.78rem; color: var(--gt-text-muted); }
+    .icon-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px;
+    }
+    .icon-tile {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 8px; background: var(--gt-bg-card); border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-md); transition: border-color 0.15s, transform 0.15s;
+    }
+    .icon-tile:hover { border-color: var(--gt-border-hi); transform: translateY(-2px); color: var(--gt-cyan); }
+    .icon-tile svg { width: 26px; height: 26px; }
+    .icon-tile span { font-family: var(--gt-font-mono); font-size: 0.72rem; color: var(--gt-text-muted); text-align: center; }
+    .btn-back {
+      display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; text-decoration: none;
+      color: var(--gt-cyan); border: 1px solid var(--gt-border-hi); border-radius: var(--gt-radius-sm);
+      background: var(--gt-cyan-soft); font-size: 0.85rem; font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="gt-grid-bg"></div>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>GODOTRON DESIGN SYSTEM</h1>
+        <div class="sub">Tokens 1:1 con GodotronTheme.gd y Grid de Iconos Vectoriales SVG (AP-25 / AP-36)</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <button class="btn-back" type="button" onclick="setTrio('trio1')">Trío 1: Chakra + Space</button>
+        <button class="btn-back" type="button" onclick="setTrio('trio2')">Trío 2: Oxanium + Jakarta</button>
+        <a class="btn-back" href="/">
+          <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-back"></use></svg>
+          Volver al Portal
+        </a>
+      </div>
+    </header>
+    <script>
+      function setTrio(t) {
+        document.documentElement.setAttribute("data-font", t);
+        localStorage.setItem("godotron_font_trio", t);
+      }
+      setTrio(localStorage.getItem("godotron_font_trio") || "trio1");
+    </script>
+
+    <h2>Paleta Canónica</h2>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="swatch-bar" style="background:#03050a;"></div><strong>BG Deep</strong><br><code>--gt-bg-deep #03050a</code></div>
+      <div class="swatch"><div class="swatch-bar" style="background:#0de6ff;"></div><strong>Cyan Tron</strong><br><code>--gt-cyan #0de6ff</code></div>
+      <div class="swatch"><div class="swatch-bar" style="background:#33f594;"></div><strong>Mint Online</strong><br><code>--gt-mint #33f594</code></div>
+      <div class="swatch"><div class="swatch-bar" style="background:#ffd633;"></div><strong>Gold MMR</strong><br><code>--gt-gold #ffd633</code></div>
+      <div class="swatch"><div class="swatch-bar" style="background:#ff5961;"></div><strong>Danger</strong><br><code>--gt-danger #ff5961</code></div>
+      <div class="swatch"><div class="swatch-bar" style="background:#ff2e93;"></div><strong>Magenta</strong><br><code>--gt-magenta #ff2e93</code></div>
+    </div>
+
+    <h2>Grid de Iconos SVG Compartidos (<span id="icon-count">0</span>)</h2>
+    <div id="icon-grid" class="icon-grid"></div>
+  </div>
+  <script>
+    fetch("assets/godotron-icons.svg").then(r => r.text()).then(svgText => {
+      const ids = [...svgText.matchAll(/id="ico-([^"]+)"/g)].map(m => m[1]);
+      document.getElementById("icon-count").textContent = String(ids.length);
+      document.getElementById("icon-grid").innerHTML = ids.map(id => `
+        <div class="icon-tile">
+          <svg class="gt-ico" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-${id}"></use></svg>
+          <span>${id}</span>
+        </div>
+      `).join("");
+    });
+  </script>
+</body>
+</html>
