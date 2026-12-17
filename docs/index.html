@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz</title>
+  <title>GODOTRON — Open Beta v0.5.5 · Combate Cinético 120 Hz</title>
   <meta name="theme-color" content="#03050a" />
   <link rel="canonical" href="https://godotron.com/" />
   <link rel="alternate" hreflang="es" href="https://godotron.com/" />
@@ -18,7 +18,7 @@
     content="Simulador táctico de combate con motos de luz a 120 Hz en PC y Android. Muros Dual-Mesh, wall-grind, variedades no-euclídeas y astrofotografía real." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GODOTRON" />
-  <meta property="og:title" content="GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz" />
+  <meta property="og:title" content="GODOTRON — Open Beta v0.5.5 · Combate Cinético 120 Hz" />
   <meta property="og:description"
     content="Compite online a 120 Hz en arenas euclídeas y variedades no-euclídeas bajo astrofotografía real. Beta Abierta gratuita para Windows y Android." />
   <meta property="og:url" content="https://godotron.com/" />
@@ -26,7 +26,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz" />
+  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.5 · Combate Cinético 120 Hz" />
   <meta name="twitter:image" content="https://godotron.com/media/og_godotron.jpg" />
   <link rel="stylesheet" href="assets/fonts.css" />
   <link rel="stylesheet" href="assets/godotron-theme.css" />
@@ -61,7 +61,7 @@
         "gamePlatform": ["Windows PC", "Android"],
         "operatingSystem": ["Windows 10/11 x64", "Android"],
         "playMode": ["MultiPlayer", "SinglePlayer", "CrossPlatform"],
-        "softwareVersion": "0.5.4-beta",
+        "softwareVersion": "0.5.5-beta",
         "author": { "@type": "Person", "name": "Santiago Javier Espino Heredero" },
         "offers": {
           "@type": "Offer",
@@ -95,7 +95,7 @@
             "name": "¿Es gratis jugar la Open Beta de GODOTRON?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sí, GODOTRON Open Beta v0.5.4-beta es gratuita para Windows x64 y Android APK sin anuncios ni rastreadores publicitarios."
+              "text": "Sí, GODOTRON Open Beta v0.5.5-beta es gratuita para Windows x64 y Android APK sin anuncios ni rastreadores publicitarios."
             }
           },
           {
@@ -1027,7 +1027,7 @@
           <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3" />
         </svg>
         <span class="brand">GODOTRON</span>
-        <span class="version-chip" id="nav-version">v0.5.4-beta</span>
+        <span class="version-chip" id="nav-version">v0.5.5-beta</span>
       </a>
       <div class="nav-right">
         <nav class="desktop-nav">
@@ -1054,7 +1054,7 @@
     <div class="mobile-drawer" id="mobile-drawer">
       <div class="drawer-ver-row">
         <span>BUILD OPEN BETA</span>
-        <span class="version-chip" id="drawer-version">v0.5.4-beta</span>
+        <span class="version-chip" id="drawer-version">v0.5.5-beta</span>
       </div>
       <a href="#servidores" onclick="closeDrawer()" data-i18n="nav_servers">Salas</a>
       <a href="#showcase" onclick="closeDrawer()" data-i18n="nav_showcase">Showcase</a>
@@ -1127,7 +1127,7 @@
             <div class="stat-lbl" data-i18n="stat_tick_lbl">Simulación Autoritativa</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val" id="stat-version">v0.5.4</div>
+            <div class="stat-val" id="stat-version">v0.5.5</div>
             <div class="stat-lbl" data-i18n="stat_ver_lbl">Versión Beta Actual</div>
           </div>
         </div>
@@ -1852,7 +1852,7 @@
     let activeLegalTab = "legal";
     let allServers = [];
     let allDownloads = [];
-    let versionData = { latest_version: "0.5.4-beta", min_compatible_version: "0.27.0" };
+    let versionData = { latest_version: "0.5.5-beta", min_compatible_version: "0.5.3-beta" };
 
     function t(key, ...args) {
       let s = (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
@@ -2222,7 +2222,7 @@
 
     function applyVersionAndDownloads(vData, dList) {
       versionData = vData || versionData;
-      const verStr = String(versionData.latest_version || "0.5.4-beta");
+      const verStr = String(versionData.latest_version || "0.5.5-beta");
       const chipVer = verStr.startsWith("v") ? verStr : ("v" + verStr);
       document.getElementById("nav-version").textContent = chipVer;
       const drawerVerEl = document.getElementById("drawer-version");
@@ -2326,7 +2326,7 @@
         category: document.getElementById("fb-cat").value,
         contact: document.getElementById("fb-contact").value,
         message: msgVal,
-        version: versionData.latest_version || "0.5.4-beta",
+        version: versionData.latest_version || "0.5.5-beta",
         website: document.getElementById("fb-website").value || "",
         challenge_token: document.getElementById("fb-challenge-token").value || "",
         challenge_answer: ansVal,

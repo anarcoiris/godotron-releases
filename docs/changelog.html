@@ -55,7 +55,23 @@
     <p>Registro oficial de compilaciones públicas de GODOTRON con enlaces verificados y sumas SHA-256.</p>
 
     <div class="rel-list" id="changelog-list">
-      <article class="card gt-chamfer gt-lw-frame" id="v0.5.4-beta">
+      <article class="card gt-chamfer gt-lw-frame" id="v0.5.5-beta">
+        <div class="meta">v0.5.5-beta · Windows x64 ZIP + Android APK (V2/V3) · 18 Dic 2026</div>
+        <h2>Cámaras sin Microsaltos (Plan 35) y Sincronía Online 4D/8D Sin Teleportes (Plan 36)</h2>
+        <p>Actualización crítica de fluidez visual y netcode autoritativo para partidas locales, Split-Screen y multijugador PC-Android.</p>
+        <ul>
+          <li><strong>Sincronía Cliente-Servidor (Plan 36):</strong> Reglas autoritativas de sala (`4D/8D`, `60/120 Hz`, arena) sincronizadas al conectar, rescate de giros bajo *starvation*, alineación inicial de ticks y paridad física exacta en crucero (`35 m/s`) y giros `45°`/`90°` sin rollbacks espurios.</li>
+          <li><strong>Estabilidad de Cámaras y Grids (Plan 35):</strong> Reloj remoto monotónico en red, guardas lineales Hermite en esquinas, `SpectatorCamera` sin cascada ni saltos cada 5 s en *wall-grind*, *grid* del suelo siguiendo al piloto espectado e inversión de prioridades erradicada en Split-Screen y Manifolds.</li>
+          <li><strong>Academia Bullet-Time:</strong> Pausas en cámara lenta entre pruebas con órbita cinemática en tiempo real.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.5-beta_Win64.zip</code> (SHA-256 <code>91f976ecf9d0</code>) y <code>Godotron_v0.5.5-beta.apk</code> (SHA-256 <code>1c5aa064d9ed</code>, <code>versionCode 11</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.5-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.5.4-beta">
         <div class="meta">v0.5.4-beta · Windows x64 ZIP + Android APK (V2/V3) · 17 Dic 2026</div>
         <h2>Academia de Pilotos v2, Protocolo RPC Retrocompatible y Bots Variables</h2>
         <p>Actualización más reciente de la Beta Abierta con mejoras de sincronización online móvil/PC y portal táctico.</p>
