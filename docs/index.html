@@ -1,136 +1,377 @@
 <!DOCTYPE html>
 <html lang="es" data-font="trio1">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GODOTRON — Open Beta v0.5.3 · Combate Cinético 120 Hz</title>
+  <title>GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz</title>
   <meta name="theme-color" content="#03050a" />
   <link rel="canonical" href="https://godotron.com/" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="alternate" hreflang="es" href="https://godotron.com/" />
+  <link rel="alternate" hreflang="en" href="https://godotron.com/en.html" />
+  <link rel="alternate" hreflang="x-default" href="https://godotron.com/en.html" />
+  <link rel="alternate" type="application/rss+xml" title="GODOTRON Releases RSS" href="https://godotron.com/rss.xml" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="description" content="Simulador táctico de combate con motos de luz a 120 Hz en PC y Android. Muros Dual-Mesh, wall-grind, variedades no-euclídeas y astrofotografía real." />
+  <meta name="description"
+    content="Simulador táctico de combate con motos de luz a 120 Hz en PC y Android. Muros Dual-Mesh, wall-grind, variedades no-euclídeas y astrofotografía real." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GODOTRON" />
-  <meta property="og:title" content="GODOTRON — Open Beta v0.5.3 · Combate Cinético 120 Hz" />
-  <meta property="og:description" content="Compite online a 120 Hz en arenas euclídeas y variedades no-euclídeas bajo astrofotografía real. Beta Abierta gratuita para Windows y Android." />
+  <meta property="og:title" content="GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz" />
+  <meta property="og:description"
+    content="Compite online a 120 Hz en arenas euclídeas y variedades no-euclídeas bajo astrofotografía real. Beta Abierta gratuita para Windows y Android." />
   <meta property="og:url" content="https://godotron.com/" />
-  <meta property="og:image" content="https://godotron.com/media/fpv_cockpit.webp" />
+  <meta property="og:image" content="https://godotron.com/media/og_godotron.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.3 · Combate Cinético 120 Hz" />
-  <meta name="twitter:image" content="https://godotron.com/media/fpv_cockpit.webp" />
+  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.4 · Combate Cinético 120 Hz" />
+  <meta name="twitter:image" content="https://godotron.com/media/og_godotron.jpg" />
   <link rel="stylesheet" href="assets/fonts.css" />
   <link rel="stylesheet" href="assets/godotron-theme.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "GODOTRON",
+        "url": "https://godotron.com/",
+        "email": "contacto@godotron.com",
+        "sameAs": [
+          "https://github.com/anarcoiris/godotron-releases",
+          "https://anarcoiris.github.io/godotron-releases/",
+          "https://www.kickstarter.com/projects/anarcoiris/godotron"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "GODOTRON",
+        "url": "https://godotron.com/",
+        "inLanguage": ["es", "en"]
+      },
+      {
+        "@type": "VideoGame",
+        "name": "GODOTRON",
+        "url": "https://godotron.com/",
+        "image": "https://godotron.com/media/og_godotron.jpg",
+        "description": "Simulador táctico multijugador de combate con motos de luz a 120 Hz para Windows x64 y Android con muros Dual-Mesh, wall-grind, rubber continuo C1, variedades riemannianas y astrofotografía real 360 grados.",
+        "genre": ["Arcade", "Competitive Action", "Light Cycle Combat"],
+        "gamePlatform": ["Windows PC", "Android"],
+        "operatingSystem": ["Windows 10/11 x64", "Android"],
+        "playMode": ["MultiPlayer", "SinglePlayer", "CrossPlatform"],
+        "softwareVersion": "0.5.4-beta",
+        "author": { "@type": "Person", "name": "Santiago Javier Espino Heredero" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://godotron.com/#descargas"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "GODOTRON — Tráiler Oficial Gameplay (120 Hz)",
+        "description": "Combate de motos de luz a 120 Hz en cabina FPV, wall-grind y astrofotografía real.",
+        "thumbnailUrl": "https://godotron.com/media/og_godotron.jpg",
+        "contentUrl": "https://godotron.com/media/hero_trailer_es.mp4",
+        "uploadDate": "2026-12-01T00:00:00Z"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es GODOTRON y en qué se diferencia de Armagetron Advanced?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GODOTRON es un sucesor espiritual moderno de Armagetron Advanced en Godot 4 Forward+ (Vulkan) con simulación autoritativa a 120 Hz, rollback local, muros Dual-Mesh sin GC, salto con estela flotante, 4 variedades riemannianas, cielo 360 grados de astrofotografía real y crossplay entre Windows x64 y Android."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es gratis jugar la Open Beta de GODOTRON?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, GODOTRON Open Beta v0.5.4-beta es gratuita para Windows x64 y Android APK sin anuncios ni rastreadores publicitarios."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo sincronizo mi MMR, rachas y reto diario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inicia sesión o crea tu Cuenta Piloto en la web o desde el Lobby del juego para guardar tu MMR en 4d-120, 4d-60 y 8d-60, tus rachas, insignias Kickstarter y progreso del reto diario UTC."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       font-family: var(--gt-font-body);
       background: var(--gt-bg-deep);
       color: var(--gt-text);
       line-height: 1.58;
-      overflow-x: hidden;
+      overflow-x: clip;
       padding-bottom: env(safe-area-inset-bottom);
     }
+
     .horizon-glow {
-      position: fixed; left: 0; right: 0; top: 0; height: 2px; z-index: 70;
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 2px;
+      z-index: 70;
       background: linear-gradient(90deg, transparent, var(--gt-cyan), var(--gt-mint), transparent);
       opacity: 0.9;
     }
 
     /* Navbar limpio: máx. 5 enlaces + 1 CTA */
     .navbar {
-      position: sticky; top: 0; z-index: 60;
+      position: sticky;
+      top: 0;
+      z-index: 60;
       background: rgba(3, 5, 10, 0.94);
       border-bottom: 1px solid var(--gt-border);
       backdrop-filter: blur(10px);
     }
+
     .navbar-inner {
-      max-width: 1240px; margin: 0 auto; padding: 10px 20px;
-      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
     }
+
     .brand-wrap {
-      display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow: hidden;
     }
+
     .brand {
-      font-family: var(--gt-font-display); font-weight: 700; font-size: 1.2rem;
-      letter-spacing: 0.14em; color: #fff; white-space: nowrap;
+      font-family: var(--gt-font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.14em;
+      color: #fff;
+      white-space: nowrap;
     }
+
     .version-chip {
-      font-family: var(--gt-font-mono); font-size: 0.72rem; font-weight: 700;
-      padding: 2px 8px; border-radius: 3px;
-      background: rgba(51, 245, 148, 0.12); border: 1px solid rgba(51, 245, 148, 0.45);
-      color: var(--gt-mint); white-space: nowrap;
+      font-family: var(--gt-font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: rgba(51, 245, 148, 0.12);
+      border: 1px solid rgba(51, 245, 148, 0.45);
+      color: var(--gt-mint);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-    .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-    nav.desktop-nav { display: flex; gap: 10px; align-items: center; }
+
+    .drawer-ver-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 4px 6px 10px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: var(--gt-font-mono);
+      font-size: 0.76rem;
+      color: var(--gt-text-muted);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
     nav.desktop-nav a {
-      color: var(--gt-text-muted); text-decoration: none; font-size: 0.86rem; font-weight: 600;
-      padding: 8px 10px; border-radius: 3px; white-space: nowrap;
+      color: var(--gt-text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: 3px;
+      white-space: nowrap;
       transition: color 0.16s, background 0.16s;
     }
-    nav.desktop-nav a:hover { color: #fff; background: var(--gt-cyan-soft); }
+
+    nav.desktop-nav a:hover {
+      color: #fff;
+      background: var(--gt-cyan-soft);
+    }
 
     .lang-switch {
-      display: inline-flex; border: 1px solid var(--gt-border); border-radius: 4px; overflow: hidden;
+      display: inline-flex;
+      border: 1px solid var(--gt-border);
+      border-radius: 4px;
+      overflow: hidden;
       background: var(--gt-bg-input);
     }
+
     .lang-btn {
-      background: transparent; border: 0; color: var(--gt-text-muted);
-      font-family: var(--gt-font-mono); font-size: 0.76rem; font-weight: 700;
-      min-height: 36px; min-width: 36px; padding: 6px 10px; cursor: pointer;
+      background: transparent;
+      border: 0;
+      color: var(--gt-text-muted);
+      font-family: var(--gt-font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      min-height: 36px;
+      min-width: 36px;
+      padding: 6px 10px;
+      cursor: pointer;
     }
-    .lang-btn.active { background: var(--gt-cyan); color: #02101d; }
+
+    .lang-btn.active {
+      background: var(--gt-cyan);
+      color: #02101d;
+    }
+
     .burger-btn {
-      display: none; background: var(--gt-bg-input); border: 1px solid var(--gt-border);
-      color: var(--gt-text); border-radius: 4px; min-width: 44px; min-height: 44px;
-      cursor: pointer; align-items: center; justify-content: center;
+      display: none;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      color: var(--gt-text);
+      border-radius: 4px;
+      min-width: 44px;
+      min-height: 44px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
     }
+
     .mobile-drawer {
-      display: none; flex-direction: column; gap: 4px; padding: 12px 20px 18px;
-      border-top: 1px solid var(--gt-border); background: rgba(3, 5, 10, 0.98);
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      padding: 12px 20px 18px;
+      border-top: 1px solid var(--gt-border);
+      background: rgba(3, 5, 10, 0.98);
     }
-    .mobile-drawer.open { display: flex; }
-    .mobile-drawer a, .mobile-drawer button {
-      color: var(--gt-text); text-decoration: none; background: transparent; border: 0;
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a,
+    .mobile-drawer button {
+      color: var(--gt-text);
+      text-decoration: none;
+      background: transparent;
+      border: 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-      padding: 12px 6px; font: inherit; font-weight: 600; text-align: left; cursor: pointer;
-      min-height: 44px; display: flex; align-items: center; gap: 8px;
+      padding: 12px 6px;
+      font: inherit;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
+
     @media (max-width: 960px) {
-      nav.desktop-nav { display: none; }
-      .nav-cta-btn { display: none !important; }
-      .burger-btn { display: inline-flex; }
+      nav.desktop-nav {
+        display: none;
+      }
+
+      .nav-cta-btn {
+        display: none !important;
+      }
+
+      .burger-btn {
+        display: inline-flex;
+      }
     }
-    @media (max-width: 560px) {
-      .navbar-inner { padding: 8px 14px; gap: 8px; }
-      .brand { font-size: 1rem; letter-spacing: 0.1em; }
-      .version-chip { font-size: 0.65rem; padding: 2px 6px; }
+
+    @media (max-width: 639px) {
+      .navbar-inner { padding: 8px 12px; gap: 8px; }
+      .brand { font-size: clamp(0.92rem, 3.8vw, 1.08rem); letter-spacing: 0.08em; }
+      #nav-version { display: none !important; }
+      .nav-right { gap: 8px; }
     }
 
     /* Botones HUD Táctico */
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      min-height: 44px; padding: 10px 18px; border-radius: var(--gt-radius-sm);
-      font-family: var(--gt-font-body); font-weight: 700; font-size: 0.9rem;
-      text-decoration: none; cursor: pointer; border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: var(--gt-radius-sm);
+      font-family: var(--gt-font-body);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
       transition: transform 0.15s, border-color 0.18s, background 0.18s;
     }
-    .btn:hover { transform: translateY(-1px); }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
     .btn-primary {
-      background: var(--gt-cyan); color: #02101d;
+      background: var(--gt-cyan);
+      color: #02101d;
       box-shadow: 0 0 22px rgba(13, 230, 255, 0.28);
     }
+
     .btn-secondary {
-      background: var(--gt-bg-card-alt); border-color: var(--gt-border-hi); color: var(--gt-text);
+      background: var(--gt-bg-card-alt);
+      border-color: var(--gt-border-hi);
+      color: var(--gt-text);
     }
+
     .btn-ghost {
-      background: rgba(255, 255, 255, 0.04); border-color: var(--gt-border); color: var(--gt-text);
+      background: rgba(255, 255, 255, 0.04);
+      border-color: var(--gt-border);
+      color: var(--gt-text);
     }
-    .btn-sm { min-height: 40px; padding: 8px 14px; font-size: 0.84rem; }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+    }
+
     @media (max-width: 767px) {
-      .btn, .btn-sm, .pill-btn, .lang-btn { min-height: 44px; }
+
+      .btn,
+      .btn-sm,
+      .pill-btn,
+      .lang-btn {
+        min-height: 44px;
+      }
     }
 
     /* Hero HUD Táctico (1 CTA principal + 1 reproductor único) */
@@ -141,121 +382,365 @@
         linear-gradient(90deg, rgba(3, 5, 10, 0.96) 0%, rgba(3, 5, 10, 0.86) 55%, rgba(3, 5, 10, 0.78) 100%),
         url("media/fpv_cockpit.webp") center/cover no-repeat;
     }
+
     .hero-inner {
-      max-width: 1240px; margin: 0 auto; padding: 48px 20px 52px;
-      display: grid; grid-template-columns: 1.15fr 0.95fr; gap: 30px; align-items: center;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 48px 20px 52px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 30px;
+      align-items: center;
     }
+    .hero-inner > * { min-width: 0; }
+
     @media (max-width: 920px) {
-      .hero-inner { grid-template-columns: 1fr; padding: 30px 16px 36px; gap: 22px; }
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding: 30px 16px 36px;
+        gap: 22px;
+      }
     }
+
     .live-pill {
-      display: inline-flex; align-items: center; gap: 9px; padding: 5px 12px;
-      border-radius: 3px; background: var(--gt-cyan-soft); border: 1px solid var(--gt-border-hi);
-      color: var(--gt-cyan); font-family: var(--gt-font-mono); font-size: 0.78rem; font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 12px;
+      border-radius: 3px;
+      background: var(--gt-cyan-soft);
+      border: 1px solid var(--gt-border-hi);
+      color: var(--gt-cyan);
+      font-family: var(--gt-font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
       margin-bottom: 14px;
     }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gt-mint); box-shadow: 0 0 10px var(--gt-mint); }
-    h1 {
-      font-family: var(--gt-font-display); font-size: clamp(2rem, 4.4vw, 3.6rem);
-      font-weight: 700; letter-spacing: 0.05em; line-height: 1.06; color: #fff;
-      text-transform: uppercase; margin-bottom: 14px;
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gt-mint);
+      box-shadow: 0 0 10px var(--gt-mint);
     }
-    .hero-lead { color: #d5e6f8; font-size: 1.02rem; max-width: 580px; margin-bottom: 22px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+
+    h1 {
+      font-family: var(--gt-font-display);
+      font-size: clamp(2rem, 4.4vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      line-height: 1.06;
+      color: #fff;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      color: #d5e6f8;
+      font-size: 1.02rem;
+      max-width: 580px;
+      margin-bottom: 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
 
     /* Panel Táctico Derecho */
     .hero-panel {
-      position: relative; background: var(--gt-bg-card); border: 1px solid var(--gt-border-hi);
-      padding: 18px; display: flex; flex-direction: column; gap: 12px;
+      position: relative;
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border-hi);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
     }
-    .hero-trailer-box { border: 1px solid var(--gt-border); background: #02040a; overflow: hidden; }
-    .hero-trailer-box video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; object-fit: cover; }
+
+    .hero-trailer-box {
+      border: 1px solid var(--gt-border);
+      background: #02040a;
+      overflow: hidden;
+    }
+
+    .hero-trailer-box video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: #000;
+      object-fit: cover;
+    }
+
     .hero-trailer-cap {
-      padding: 8px 10px; font-size: 0.8rem; color: var(--gt-text-muted);
-      border-top: 1px solid var(--gt-border); display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      color: var(--gt-text-muted);
+      border-top: 1px solid var(--gt-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
     }
-    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
     .stat-box {
-      background: var(--gt-bg-input); border: 1px solid var(--gt-border);
-      border-top: 2px solid var(--gt-cyan); padding: 10px 12px;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      border-top: 2px solid var(--gt-cyan);
+      padding: 10px 12px;
     }
-    .stat-val { font-family: var(--gt-font-display); font-size: 1.25rem; font-weight: 700; color: #fff; }
-    .stat-lbl { font-size: 0.76rem; color: var(--gt-text-muted); }
+
+    .stat-val {
+      font-family: var(--gt-font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .stat-lbl {
+      font-size: 0.76rem;
+      color: var(--gt-text-muted);
+    }
+
     .endpoint-row {
-      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
-      background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      padding: 8px 10px;
     }
 
     /* Secciones */
-    .container { max-width: 1240px; margin: 0 auto; padding: 0 20px 84px; }
-    section { margin-top: 64px; scroll-margin-top: 76px; }
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px 84px;
+    }
+
+    section {
+      margin-top: 64px;
+      scroll-margin-top: 76px;
+    }
+
     .sec-head {
-      display: flex; justify-content: space-between; align-items: flex-end; gap: 16px;
-      margin-bottom: 22px; padding: 2px 0 12px 14px;
-      border-left: 3px solid var(--gt-cyan); border-bottom: 1px solid var(--gt-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding: 2px 0 12px 14px;
+      border-left: 3px solid var(--gt-cyan);
+      border-bottom: 1px solid var(--gt-border);
       flex-wrap: wrap;
     }
-    .sec-kicker {
-      font-family: var(--gt-font-mono); font-size: 0.74rem; letter-spacing: 0.14em;
-      color: var(--gt-cyan); text-transform: uppercase; margin-bottom: 4px;
-    }
-    .sec-head h2 { font-family: var(--gt-font-display); font-size: clamp(1.25rem, 2.4vw, 1.75rem); color: #fff; }
-    .sec-sub { color: var(--gt-text-muted); font-size: 0.92rem; }
 
-    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-    .pill-btn {
-      min-height: 38px; padding: 6px 14px; border-radius: 3px;
-      border: 1px solid var(--gt-border); background: var(--gt-bg-input);
-      color: var(--gt-text-muted); font-size: 0.84rem; font-weight: 600; cursor: pointer;
+    .sec-kicker {
+      font-family: var(--gt-font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      color: var(--gt-cyan);
+      text-transform: uppercase;
+      margin-bottom: 4px;
     }
-    .pill-btn.active, .pill-btn:hover { border-color: var(--gt-cyan); color: #fff; background: var(--gt-cyan-soft); }
+
+    .sec-head h2 {
+      font-family: var(--gt-font-display);
+      font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+      color: #fff;
+    }
+
+    .sec-sub {
+      color: var(--gt-text-muted);
+      font-size: 0.92rem;
+    }
+
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pill-btn {
+      min-height: 38px;
+      padding: 6px 14px;
+      border-radius: 3px;
+      border: 1px solid var(--gt-border);
+      background: var(--gt-bg-input);
+      color: var(--gt-text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill-btn.active,
+    .pill-btn:hover {
+      border-color: var(--gt-cyan);
+      color: #fff;
+      background: var(--gt-cyan-soft);
+    }
 
     /* Cards Tácticas */
-    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .grid-cards > *, .grid-4 > *, section, .container { min-width: 0; max-width: 100%; }
     .card {
       position: relative; background: var(--gt-bg-card); border: 1px solid var(--gt-border);
-      border-radius: var(--gt-radius-md); padding: 18px;
+      border-radius: var(--gt-radius-md); padding: 20px 18px;
       display: flex; flex-direction: column; gap: 10px;
-      transition: border-color 0.18s;
+      transition: border-color 0.18s; min-width: 0; max-width: 100%;
     }
-    .card:hover { border-color: var(--gt-border-hi); }
-    .card-featured { border-color: rgba(51, 245, 148, 0.6); border-top: 2px solid var(--gt-mint); }
-    .highlight-metric { font-family: var(--gt-font-display); font-size: 1.45rem; font-weight: 700; color: var(--gt-cyan); }
+
+    .card:hover {
+      border-color: var(--gt-border-hi);
+    }
+
+    .card-featured {
+      border-color: rgba(51, 245, 148, 0.6);
+      border-top: 2px solid var(--gt-mint);
+    }
+
+    .highlight-metric {
+      font-family: var(--gt-font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--gt-cyan);
+    }
+
     .badge {
-      display: inline-block; padding: 3px 8px; border-radius: 3px;
-      font-family: var(--gt-font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 3px;
+      font-family: var(--gt-font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
     }
-    .badge-official { background: rgba(51, 245, 148, 0.12); color: var(--gt-mint); border: 1px solid rgba(51, 245, 148, 0.4); }
-    .badge-community { background: var(--gt-cyan-soft); color: var(--gt-cyan); border: 1px solid var(--gt-border); }
-    .badge-match { background: rgba(255, 214, 51, 0.12); color: var(--gt-gold); border: 1px solid rgba(255, 214, 51, 0.38); }
-    .badge-beta { background: rgba(255, 46, 147, 0.14); color: #ff8bc2; border: 1px solid rgba(255, 46, 147, 0.42); }
-    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .card-title { font-family: var(--gt-font-display); font-size: 1rem; font-weight: 700; color: #fff; }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 10px; color: var(--gt-text-muted); font-size: 0.84rem; }
-    .bar-wrap { height: 6px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
-    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--gt-mint), var(--gt-cyan)); }
-    .card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px; flex-wrap: wrap; }
+
+    .badge-official {
+      background: rgba(51, 245, 148, 0.12);
+      color: var(--gt-mint);
+      border: 1px solid rgba(51, 245, 148, 0.4);
+    }
+
+    .badge-community {
+      background: var(--gt-cyan-soft);
+      color: var(--gt-cyan);
+      border: 1px solid var(--gt-border);
+    }
+
+    .badge-match {
+      background: rgba(255, 214, 51, 0.12);
+      color: var(--gt-gold);
+      border: 1px solid rgba(255, 214, 51, 0.38);
+    }
+
+    .badge-beta {
+      background: rgba(255, 46, 147, 0.14);
+      color: #ff8bc2;
+      border: 1px solid rgba(255, 46, 147, 0.42);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-title {
+      font-family: var(--gt-font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--gt-text-muted);
+      font-size: 0.84rem;
+    }
+
+    .bar-wrap {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gt-mint), var(--gt-cyan));
+    }
+
+    .card-foot {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 8px;
+      flex-wrap: wrap;
+    }
+
     .endpoint {
       font-family: var(--gt-font-mono); font-size: 0.78rem; color: var(--gt-cyan);
-      background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 4px 8px; word-break: break-all;
+      background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 4px 8px;
+      word-break: break-word; overflow-wrap: anywhere; max-width: 100%;
     }
-    .changelog { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 0.86rem; color: #cde0f5; }
-    .changelog li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 8px; vertical-align: 1px; background: var(--gt-cyan); }
+
+    .changelog {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.86rem;
+      color: #cde0f5;
+    }
+
+    .changelog li::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      margin-right: 8px;
+      vertical-align: 1px;
+      background: var(--gt-cyan);
+    }
 
     /* Showcase & Galería */
     .astro-split {
       display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; align-items: center;
-      background: var(--gt-bg-card); border: 1px solid var(--gt-border); padding: 20px;
+      background: var(--gt-bg-card); border: 1px solid var(--gt-border); padding: 20px; max-width: 100%;
     }
-    @media (max-width: 900px) { .astro-split { grid-template-columns: 1fr; } }
-    .astro-frame { border: 1px solid var(--gt-border); aspect-ratio: 4 / 3; background: #02040a; overflow: hidden; }
+    .astro-split > *, .showcase-grid > * { min-width: 0; max-width: 100%; }
+    @media (max-width: 900px) { .astro-split { grid-template-columns: 1fr; padding: 14px; } }
+    .astro-frame { border: 1px solid var(--gt-border); aspect-ratio: 4 / 3; background: #02040a; overflow: hidden; width: 100%; }
     .astro-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .showcase-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; }
+    .showcase-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; max-width: 100%; }
     @media (max-width: 900px) { .showcase-grid { grid-template-columns: 1fr; } }
-    .stage-frame { position: relative; border: 1px solid var(--gt-border); background: #040914; aspect-ratio: 16 / 9; overflow: hidden; }
+    .stage-frame { position: relative; border: 1px solid var(--gt-border); background: #040914; aspect-ratio: 16 / 9; overflow: hidden; width: 100%; }
     .stage-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .stage-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px; background: linear-gradient(transparent, rgba(3, 5, 10, 0.96)); }
+    @media (max-width: 639px) {
+      .stage-frame { aspect-ratio: auto; }
+      .stage-frame img { aspect-ratio: 16 / 9; height: auto; }
+      .stage-caption { position: static; background: var(--gt-bg-input); border-top: 1px solid var(--gt-border); padding: 12px; }
+    }
     .thumbs-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .thumb-btn { position: relative; border: 1px solid var(--gt-border); background: #060d1c; cursor: pointer; padding: 0; aspect-ratio: 16 / 9; overflow: hidden; }
     .thumb-btn.active, .thumb-btn:hover { border-color: var(--gt-cyan); }
@@ -263,69 +748,270 @@
     .thumb-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 8px; font-size: 0.74rem; font-weight: 600; color: #fff; background: rgba(3, 5, 10, 0.88); text-align: left; }
 
     /* Formularios + Errores por campo + Honeypot */
-    details.notice-box { margin-top: 16px; background: rgba(255, 214, 51, 0.06); border: 1px solid rgba(255, 214, 51, 0.35); padding: 14px 18px; }
-    details.notice-box summary { cursor: pointer; font-weight: 700; color: var(--gt-gold); font-size: 0.92rem; }
-    .fb-form { display: grid; gap: 12px; }
-    .fb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    @media (max-width: 640px) { .fb-row { grid-template-columns: 1fr; } }
-    .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
-    .field-err { color: var(--gt-danger); font-size: 0.82rem; min-height: 1.1em; margin-top: 4px; }
-    input, select, textarea {
-      width: 100%; background: var(--gt-bg-input); border: 1px solid var(--gt-border);
-      border-radius: var(--gt-radius-sm); color: var(--gt-text); padding: 10px 12px; font: inherit; font-size: 0.92rem; min-height: 44px;
+    details.notice-box {
+      margin-top: 16px;
+      background: rgba(255, 214, 51, 0.06);
+      border: 1px solid rgba(255, 214, 51, 0.35);
+      padding: 14px 18px;
     }
-    input:focus, select:focus, textarea:focus { outline: 1px solid var(--gt-cyan); border-color: var(--gt-cyan); }
+
+    details.notice-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--gt-gold);
+      font-size: 0.92rem;
+    }
+
+    .fb-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .fb-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .fb-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .field-err {
+      color: var(--gt-danger);
+      font-size: 0.82rem;
+      min-height: 1.1em;
+      margin-top: 4px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-sm);
+      color: var(--gt-text);
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 0.92rem;
+      min-height: 44px;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 1px solid var(--gt-cyan);
+      border-color: var(--gt-cyan);
+    }
 
     /* Modales */
-    .modal { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 12, 0.92); padding: 16px; }
-    .modal.open { display: flex; }
-    .modal-inner { max-width: 960px; width: 100%; max-height: 90vh; display: flex; flex-direction: column; background: var(--gt-bg-card-alt); border: 1px solid var(--gt-border-hi); overflow: hidden; }
-    .modal-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--gt-border); gap: 10px; }
-    .modal video { width: 100%; display: block; background: #000; }
-    .legal-tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 12px 18px; background: var(--gt-bg-input); border-bottom: 1px solid var(--gt-border); }
-    .legal-body { padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; font-size: 0.92rem; color: #d6e4f7; }
-    .legal-body h3 { font-family: var(--gt-font-display); font-size: 0.98rem; color: var(--gt-cyan); margin-top: 6px; }
-    .legal-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
-    .legal-table th, .legal-table td { border: 1px solid var(--gt-border); padding: 8px 10px; text-align: left; }
-    .legal-table th { background: var(--gt-cyan-soft); color: #fff; }
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(2, 5, 12, 0.92);
+      padding: 16px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-inner {
+      max-width: 960px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--gt-bg-card-alt);
+      border: 1px solid var(--gt-border-hi);
+      overflow: hidden;
+    }
+
+    .modal-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--gt-border);
+      gap: 10px;
+    }
+
+    .modal video {
+      width: 100%;
+      display: block;
+      background: #000;
+    }
+
+    .legal-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 12px 18px;
+      background: var(--gt-bg-input);
+      border-bottom: 1px solid var(--gt-border);
+    }
+
+    .legal-body {
+      padding: 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: #d6e4f7;
+    }
+
+    .legal-body h3 {
+      font-family: var(--gt-font-display);
+      font-size: 0.98rem;
+      color: var(--gt-cyan);
+      margin-top: 6px;
+    }
+
+    .legal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+
+    .legal-table th,
+    .legal-table td {
+      border: 1px solid var(--gt-border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+
+    .legal-table th {
+      background: var(--gt-cyan-soft);
+      color: #fff;
+    }
 
     /* Zona inferior sin colisiones */
     .cookie-banner {
-      position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 720px; margin: 0 auto; z-index: 95;
+      position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 560px; margin: 0 auto; z-index: 95;
       display: none; flex-direction: column; gap: 10px; padding: 16px 18px;
       background: rgba(5, 10, 20, 0.98); border: 1px solid var(--gt-border-hi);
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78);
     }
     .cookie-banner.open { display: flex; }
+    @media (min-width: 921px) { .cookie-banner { left: 20px; right: auto; bottom: 18px; margin: 0; max-width: 480px; } }
     @media (max-width: 767px) { .cookie-banner { bottom: 76px; } }
     .cookie-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 
     .mobile-sticky {
-      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 55;
       padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
-      background: rgba(3, 5, 10, 0.96); border-top: 1px solid var(--gt-border); gap: 10px;
+      background: rgba(3, 5, 10, 0.96);
+      border-top: 1px solid var(--gt-border);
+      gap: 10px;
     }
-    .mobile-sticky a { flex: 1; text-align: center; }
-    @media (max-width: 767px) { .mobile-sticky { display: flex; } }
+
+    .mobile-sticky a {
+      flex: 1;
+      text-align: center;
+    }
+
+    @media (max-width: 767px) {
+      .mobile-sticky {
+        display: flex;
+      }
+    }
 
     .back-top {
-      position: fixed; right: 18px; bottom: 20px; z-index: 50;
-      opacity: 0; pointer-events: none; transition: opacity 0.2s; min-width: 44px; min-height: 44px;
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      z-index: 50;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      min-width: 44px;
+      min-height: 44px;
     }
-    .back-top.visible { opacity: 1; pointer-events: auto; }
-    @media (max-width: 767px) { .back-top { bottom: 76px; right: 12px; } }
-    body.has-cookie-banner .back-top { display: none !important; }
+
+    .back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    @media (max-width: 767px) {
+      .back-top {
+        bottom: 76px;
+        right: 12px;
+      }
+    }
+
+    body.has-cookie-banner .back-top {
+      display: none !important;
+    }
 
     footer {
-      background: rgba(3, 5, 10, 0.95); border-top: 1px solid var(--gt-border);
-      padding: 32px 20px 88px; color: var(--gt-text-muted); font-size: 0.85rem;
+      background: rgba(3, 5, 10, 0.95);
+      border-top: 1px solid var(--gt-border);
+      padding: 32px 20px 88px;
+      color: var(--gt-text-muted);
+      font-size: 0.85rem;
     }
-    .footer-inner { max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
-    .footer-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-    .link-btn { background: transparent; border: 0; color: var(--gt-cyan); font: inherit; font-weight: 600; cursor: pointer; padding: 4px; text-decoration: underline; text-underline-offset: 3px; }
-    code { font-family: var(--gt-font-mono); color: var(--gt-cyan); }
+    @media (max-width: 767px) { footer { padding-bottom: 136px; } }
+    .table-scroll { width: 100%; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--gt-border-hi) transparent; }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .link-btn {
+      background: transparent;
+      border: 0;
+      color: var(--gt-cyan);
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    code {
+      font-family: var(--gt-font-mono);
+      color: var(--gt-cyan);
+    }
   </style>
 </head>
+
 <body>
   <div class="horizon-glow"></div>
   <div class="gt-grid-bg"></div>
@@ -334,13 +1020,14 @@
     <div class="navbar-inner">
       <a class="brand-wrap" href="#">
         <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0;">
-          <rect width="64" height="64" rx="6" fill="#03050a" stroke="#0de6ff" stroke-width="2.5"/>
-          <path d="M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42" fill="none" stroke="#0de6ff" stroke-width="4" stroke-linecap="square"/>
-          <circle cx="24" cy="42" r="6" fill="#03050a" stroke="#0de6ff" stroke-width="3"/>
-          <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3"/>
+          <rect width="64" height="64" rx="6" fill="#03050a" stroke="#0de6ff" stroke-width="2.5" />
+          <path d="M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42" fill="none" stroke="#0de6ff" stroke-width="4"
+            stroke-linecap="square" />
+          <circle cx="24" cy="42" r="6" fill="#03050a" stroke="#0de6ff" stroke-width="3" />
+          <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3" />
         </svg>
         <span class="brand">GODOTRON</span>
-        <span class="version-chip" id="nav-version">BETA v0.5.3</span>
+        <span class="version-chip" id="nav-version">v0.5.4-beta</span>
       </a>
       <div class="nav-right">
         <nav class="desktop-nav">
@@ -350,21 +1037,33 @@
           <a href="#conectar" data-i18n="nav_connect">Jugar</a>
           <a href="#feedback" data-i18n="nav_feedback">Feedback</a>
         </nav>
-        <a class="btn btn-primary btn-sm nav-cta-btn" href="#descargas"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg> <span id="nav-cta-ver" data-i18n="nav_cta_v05">Descargar</span></a>
+        <a class="btn btn-primary btn-sm nav-cta-btn" href="#descargas"><svg class="gt-ico gt-ico-sm"
+            aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-download"></use>
+          </svg> <span id="nav-cta-ver" data-i18n="nav_cta_v05">Descargar</span></a>
         <div class="lang-switch" aria-label="Language">
           <button class="lang-btn" id="btn-lang-es" onclick="setLang('es')">ES</button>
           <button class="lang-btn" id="btn-lang-en" onclick="setLang('en')">EN</button>
         </div>
-        <button class="burger-btn" onclick="toggleDrawer()" aria-label="Menu"><svg class="gt-ico gt-ico-md" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-menu"></use></svg></button>
+        <button class="burger-btn" onclick="toggleDrawer()" aria-label="Menu"><svg class="gt-ico gt-ico-md"
+            aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-menu"></use>
+          </svg></button>
       </div>
     </div>
     <div class="mobile-drawer" id="mobile-drawer">
+      <div class="drawer-ver-row">
+        <span>BUILD OPEN BETA</span>
+        <span class="version-chip" id="drawer-version">v0.5.4-beta</span>
+      </div>
       <a href="#servidores" onclick="closeDrawer()" data-i18n="nav_servers">Salas</a>
       <a href="#showcase" onclick="closeDrawer()" data-i18n="nav_showcase">Showcase</a>
       <a href="#descargas" onclick="closeDrawer()" data-i18n="nav_downloads">Descargas</a>
       <a href="#conectar" onclick="closeDrawer()" data-i18n="nav_connect">Jugar</a>
       <a href="#feedback" onclick="closeDrawer()" data-i18n="nav_feedback">Feedback</a>
-      <button type="button" onclick="closeDrawer();openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> <span data-i18n="nav_account">Cuenta Piloto</span></button>
+      <button type="button" onclick="closeDrawer();openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+          <use href="assets/godotron-icons.svg#ico-user_key"></use>
+        </svg> <span data-i18n="nav_account">Cuenta Piloto</span></button>
     </div>
   </header>
 
@@ -377,28 +1076,41 @@
         </div>
         <h1 data-i18n="hero_title">ARENA CINÉTICA 120 HZ</h1>
         <p class="hero-lead" data-i18n="hero_lead">
-          Combate táctico de motos de luz en primera persona sobre asfalto PBR mojado y variedades sin bordes. Dibuja muros de energía, ejecuta wall-grind y compite gratis entre Windows y Android.
+          Combate táctico de motos de luz en primera persona sobre asfalto PBR mojado y variedades sin bordes. Dibuja
+          muros de energía, ejecuta wall-grind y compite gratis entre Windows y Android.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" id="cta-primary-download" href="#descargas" onclick="trackWebEvent('cta_download_click', {source: 'hero'})">
-            <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg>
+          <a class="btn btn-primary" id="cta-primary-download" href="#descargas"
+            onclick="trackWebEvent('cta_download_click', {source: 'hero'})">
+            <svg class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-download"></use>
+            </svg>
             <span id="cta-primary-label" data-i18n="cta_primary">Descargar Open Beta</span>
           </a>
           <a class="btn btn-secondary" href="#servidores">
-            <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-globe"></use></svg>
+            <svg class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-globe"></use>
+            </svg>
             <span data-i18n="cta_servers">Ver salas en vivo</span>
           </a>
         </div>
       </div>
 
-      <aside class="hero-panel gt-chamfer">
+      <aside class="hero-panel gt-chamfer gt-lw-frame">
         <div class="hero-trailer-box">
-          <video id="hero-inline-trailer" controls playsinline preload="metadata" poster="media/fpv_cockpit.webp" onplay="trackWebEvent('hero_trailer_play', {})">
+          <video id="hero-inline-trailer" controls playsinline preload="metadata" poster="media/fpv_cockpit.webp"
+            onplay="trackWebEvent('hero_trailer_play', {})">
             <source id="hero-inline-src" src="media/hero_trailer_es.mp4" type="video/mp4" />
           </video>
           <div class="hero-trailer-cap">
-            <span class="gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-play"></use></svg> <span data-i18n="hero_trailer_cap">Tráiler Oficial Gameplay (120 Hz)</span></span>
-            <button class="link-btn gt-inline-icon" type="button" onclick="openTrailer('hero')" style="font-size:0.78rem;"><span data-i18n="hero_trailer_full">Pantalla completa</span> <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-external"></use></svg></button>
+            <span class="gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+                <use href="assets/godotron-icons.svg#ico-play"></use>
+              </svg> <span data-i18n="hero_trailer_cap">Tráiler Oficial Gameplay (120 Hz)</span></span>
+            <button class="link-btn gt-inline-icon" type="button" onclick="openTrailer('hero')"
+              style="font-size:0.78rem;"><span data-i18n="hero_trailer_full">Pantalla completa</span> <svg
+                class="gt-ico gt-ico-sm" aria-hidden="true">
+                <use href="assets/godotron-icons.svg#ico-external"></use>
+              </svg></button>
           </div>
         </div>
         <div class="stat-grid">
@@ -415,13 +1127,14 @@
             <div class="stat-lbl" data-i18n="stat_tick_lbl">Simulación Autoritativa</div>
           </div>
           <div class="stat-box">
-            <div class="stat-val" id="stat-version">v0.5.3</div>
+            <div class="stat-val" id="stat-version">v0.5.4</div>
             <div class="stat-lbl" data-i18n="stat_ver_lbl">Versión Beta Actual</div>
           </div>
         </div>
         <div class="endpoint-row">
           <code id="master-endpoint-display">https://godotron.com</code>
-          <button class="btn btn-secondary btn-sm" type="button" onclick="copyMasterUrl(this)" data-i18n="copy_url">Copiar URL</button>
+          <button class="btn btn-secondary btn-sm" type="button" onclick="copyMasterUrl(this)"
+            data-i18n="copy_url">Copiar URL</button>
         </div>
       </aside>
     </div>
@@ -434,25 +1147,38 @@
         <div>
           <div class="sec-kicker" data-i18n="srv_kicker">MASTER SERVER · AUTO-BOTS · LEADERBOARD MMR</div>
           <h2 data-i18n="srv_title">SALAS EN VIVO Y CLASIFICACIÓN</h2>
-          <p class="sec-sub" data-i18n="srv_sub">Actualización cada 5 s | Salas oficiales con auto-escalado y ranking persistente</p>
+          <p class="sec-sub" data-i18n="srv_sub">Actualización cada 5 s | Salas oficiales con auto-escalado y ranking
+            persistente</p>
         </div>
         <div class="filter-bar">
-          <button class="pill-btn active" id="tab-btn-rooms" onclick="switchArenaTab('rooms')" data-i18n="tab_rooms">Salas en Vivo</button>
-          <button class="pill-btn" id="tab-btn-rank" onclick="switchArenaTab('ranking')" data-i18n="tab_ranking">Ranking MMR</button>
-          <button class="btn btn-secondary btn-sm" type="button" onclick="openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> <span id="nav-account-label" data-i18n="nav_account">Cuenta</span></button>
+          <button class="pill-btn active" id="tab-btn-rooms" onclick="switchArenaTab('rooms')"
+            data-i18n="tab_rooms">Salas en Vivo</button>
+          <button class="pill-btn" id="tab-btn-rank" onclick="switchArenaTab('ranking')" data-i18n="tab_ranking">Ranking
+            MMR</button>
+          <button class="btn btn-secondary btn-sm" type="button" onclick="openAccountModal()"><svg
+              class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-user_key"></use>
+            </svg> <span id="nav-account-label" data-i18n="nav_account">Cuenta</span></button>
         </div>
       </div>
 
       <div id="panel-rooms">
         <div class="filter-bar" style="margin-bottom:14px;">
           <button class="pill-btn active" onclick="setServerFilter('all', this)" data-i18n="flt_all">Todos</button>
-          <button class="pill-btn" onclick="setServerFilter('official', this)" data-i18n="flt_official">Oficiales</button>
-          <button class="pill-btn" onclick="setServerFilter('community', this)" data-i18n="flt_custom">Personalizados</button>
-          <button class="btn btn-secondary btn-sm" onclick="loadServers()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-refresh"></use></svg> <span data-i18n="btn_refresh">Refrescar</span></button>
+          <button class="pill-btn" onclick="setServerFilter('official', this)"
+            data-i18n="flt_official">Oficiales</button>
+          <button class="pill-btn" onclick="setServerFilter('community', this)"
+            data-i18n="flt_custom">Personalizados</button>
+          <button class="btn btn-secondary btn-sm" onclick="loadServers()"><svg class="gt-ico gt-ico-sm"
+              aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-refresh"></use>
+            </svg> <span data-i18n="btn_refresh">Refrescar</span></button>
         </div>
+        <div id="shared-room-banner" class="card card-featured gt-chamfer" style="display:none;margin-bottom:14px;"></div>
         <div id="servers-grid" class="grid-cards"></div>
         <div id="servers-more-wrap" style="margin-top:14px;display:none;">
-          <button class="btn btn-secondary btn-sm" type="button" onclick="toggleShowAllServers()" id="btn-servers-more" data-i18n="srv_show_all">Ver todas las salas</button>
+          <button class="btn btn-secondary btn-sm" type="button" onclick="toggleShowAllServers()" id="btn-servers-more"
+            data-i18n="srv_show_all">Ver todas las salas</button>
         </div>
       </div>
 
@@ -461,9 +1187,15 @@
           <button class="pill-btn active" onclick="setLeaderboardMode('4d-120', this)">4D · 120Hz</button>
           <button class="pill-btn" onclick="setLeaderboardMode('4d-60', this)">4D · 60Hz</button>
           <button class="pill-btn" onclick="setLeaderboardMode('8d-60', this)">8D · 60Hz</button>
-          <button class="btn btn-secondary btn-sm" onclick="loadLeaderboard()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-refresh"></use></svg> <span data-i18n="btn_refresh">Actualizar</span></button>
+          <button class="btn btn-secondary btn-sm" onclick="loadLeaderboard()"><svg class="gt-ico gt-ico-sm"
+              aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-refresh"></use>
+            </svg> <span data-i18n="btn_refresh">Actualizar</span></button>
         </div>
-        <div class="card" style="overflow-x:auto;">
+        <div class="card gt-lw-frame gt-slide-fx">
+          <div class="gt-vapor-layer" aria-hidden="true"></div>
+          <div class="gt-spark-layer" aria-hidden="true"></div>
+          <div class="table-scroll">
           <table style="width:100%;border-collapse:collapse;font-size:13px;">
             <thead>
               <tr style="text-align:left;color:var(--gt-cyan);border-bottom:1px solid var(--gt-border);">
@@ -477,9 +1209,13 @@
               </tr>
             </thead>
             <tbody id="leaderboard-body">
-              <tr><td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);" data-i18n="rank_loading">Cargando clasificación...</td></tr>
+              <tr>
+                <td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);" data-i18n="rank_loading">Cargando
+                  clasificación...</td>
+              </tr>
             </tbody>
           </table>
+          </div>
         </div>
       </div>
     </section>
@@ -490,22 +1226,30 @@
         <div>
           <div class="sec-kicker" data-i18n="sc_kicker">VULKAN FORWARD+ · ASTROFOTOGRAFÍA · NOVEDADES</div>
           <h2 data-i18n="sc_title">SHOWCASE VISUAL Y TECNOLOGÍA</h2>
-          <p class="sec-sub" data-i18n="sc_sub">Renders directos del motor, bóveda celeste 360° real y mejoras clave de la Beta</p>
+          <p class="sec-sub" data-i18n="sc_sub">Renders directos del motor, bóveda celeste 360° real y mejoras clave de
+            la Beta</p>
         </div>
         <div class="filter-bar">
-          <button class="pill-btn active" id="tab-sc-gallery" onclick="switchShowcaseTab('gallery')" data-i18n="tab_gallery">Capturas</button>
-          <button class="pill-btn" id="tab-sc-astro" onclick="switchShowcaseTab('astro')" data-i18n="tab_astro">Astrofotografía</button>
-          <button class="pill-btn" id="tab-sc-news" onclick="switchShowcaseTab('news')" data-i18n="tab_news">Novedades</button>
+          <button class="pill-btn active" id="tab-sc-gallery" onclick="switchShowcaseTab('gallery')"
+            data-i18n="tab_gallery">Capturas</button>
+          <button class="pill-btn" id="tab-sc-astro" onclick="switchShowcaseTab('astro')"
+            data-i18n="tab_astro">Astrofotografía</button>
+          <button class="pill-btn" id="tab-sc-news" onclick="switchShowcaseTab('news')"
+            data-i18n="tab_news">Novedades</button>
         </div>
       </div>
 
       <div id="sc-panel-gallery">
         <div class="showcase-grid">
-          <div class="stage-frame">
-            <img id="stage-img" src="media/fpv_cockpit.webp" width="1280" height="720" alt="Cabina en primera persona de Godotron sobre asfalto PBR" />
+          <div class="stage-frame gt-lw-frame gt-slide-fx" id="gallery-stage-frame">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
+            <img id="stage-img" src="media/fpv_cockpit.webp" width="1280" height="720"
+              alt="Cabina en primera persona de Godotron sobre asfalto PBR" />
             <div class="stage-caption">
               <div class="card-title" id="stage-title">Cabina Diegética en Primera Persona</div>
-              <div class="sec-sub" id="stage-desc">Velocímetro y radar proyectados dentro del chasis sobre asfalto PBR mojado.</div>
+              <div class="sec-sub" id="stage-desc">Velocímetro y radar proyectados dentro del chasis sobre asfalto PBR
+                mojado.</div>
             </div>
           </div>
           <div class="thumbs-col" id="gallery-thumbs"></div>
@@ -513,12 +1257,16 @@
       </div>
 
       <div id="sc-panel-astro" style="display:none;">
-        <div class="astro-split">
-          <div class="astro-frame">
-            <img id="astro-stage-img" src="media/astro_collage.webp" width="1200" height="900" alt="Mosaico de astrofotografía real integrada en la bóveda 360 de Godotron" loading="lazy" />
+        <div class="astro-split gt-lw-frame">
+          <div class="astro-frame gt-lw-frame gt-slide-fx" id="astro-stage-frame">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
+            <img id="astro-stage-img" src="media/astro_collage.webp" width="1200" height="900"
+              alt="Mosaico de astrofotografía real integrada en la bóveda 360 de Godotron" loading="lazy" />
           </div>
           <div style="display:flex;flex-direction:column;gap:12px;">
-            <p class="sec-sub" data-i18n="astro_desc">Nebulosas reales (Águila M16, Orión M42, Omega M17, Roseta, Pacman) proyectadas en 360° con paralaje estelar e iluminación lunar sincronizada.</p>
+            <p class="sec-sub" data-i18n="astro_desc">Nebulosas reales (Águila M16, Orión M42, Omega M17, Roseta,
+              Pacman) proyectadas en 360° con paralaje estelar e iluminación lunar sincronizada.</p>
             <div class="filter-bar" id="astro-pills">
               <button class="pill-btn active" onclick="setAstroSlide(0)">Collage</button>
               <button class="pill-btn" onclick="setAstroSlide(1)">Eagle M16</button>
@@ -528,8 +1276,14 @@
               <button class="pill-btn" onclick="setAstroSlide(7)">Luna</button>
             </div>
             <div class="cta-row">
-              <button class="btn btn-secondary btn-sm" onclick="openTrailer('eagle')"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-play"></use></svg> <span data-i18n="cta_eagle_video">Timelapse Nebulosa del Águila</span></button>
-              <button class="btn btn-secondary btn-sm" onclick="openTrailer('manifolds')"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-play"></use></svg> <span data-i18n="cta_manifolds_video">4 Variedades Geométricas (60 FPS)</span></button>
+              <button class="btn btn-secondary btn-sm" onclick="openTrailer('eagle')"><svg class="gt-ico gt-ico-sm"
+                  aria-hidden="true">
+                  <use href="assets/godotron-icons.svg#ico-play"></use>
+                </svg> <span data-i18n="cta_eagle_video">Timelapse Nebulosa del Águila</span></button>
+              <button class="btn btn-secondary btn-sm" onclick="openTrailer('manifolds')"><svg class="gt-ico gt-ico-sm"
+                  aria-hidden="true">
+                  <use href="assets/godotron-icons.svg#ico-play"></use>
+                </svg> <span data-i18n="cta_manifolds_video">4 Variedades Geométricas (60 FPS)</span></button>
             </div>
           </div>
         </div>
@@ -537,25 +1291,37 @@
 
       <div id="sc-panel-news" style="display:none;">
         <div class="grid-4">
-          <div class="card gt-chamfer">
+          <div class="card gt-chamfer gt-lw-frame gt-slide-fx" style="--gt-stagger:0;">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
             <div class="highlight-metric">120 HZ</div>
             <div class="card-title" data-i18n="hl_1_t">Netcode Autoritativo y Rollback</div>
-            <p class="sec-sub" data-i18n="hl_1_b">Entradas redundantes, reconciliación local y simetría temporal servidor/bots.</p>
+            <p class="sec-sub" data-i18n="hl_1_b">Entradas redundantes, reconciliación local y simetría temporal
+              servidor/bots.</p>
           </div>
-          <div class="card gt-chamfer">
+          <div class="card gt-chamfer gt-lw-frame gt-slide-fx" style="--gt-stagger:1;">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
             <div class="highlight-metric" style="color:var(--gt-mint);">0.008 ms</div>
             <div class="card-title" data-i18n="hl_2_t">Muros Dual-Mesh &amp; Rubber C1</div>
-            <p class="sec-sub" data-i18n="hl_2_b">WallSegmentPool sin GC, salto con muro flotante y frenado continuo Armagetron.</p>
+            <p class="sec-sub" data-i18n="hl_2_b">WallSegmentPool sin GC, salto con muro flotante y frenado continuo
+              Armagetron.</p>
           </div>
-          <div class="card gt-chamfer">
+          <div class="card gt-chamfer gt-lw-frame gt-slide-fx" style="--gt-stagger:2;">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
             <div class="highlight-metric" style="color:var(--gt-gold);">PC / ANDROID</div>
             <div class="card-title" data-i18n="hl_3_t">Crossplay &amp; Controles Táctiles</div>
-            <p class="sec-sub" data-i18n="hl_3_b">Interfaz Bento responsive, 66 iconos SVG propios y APK firmada V2/V3.</p>
+            <p class="sec-sub" data-i18n="hl_3_b">Interfaz Bento responsive, 66 iconos SVG propios y APK firmada V2/V3.
+            </p>
           </div>
-          <div class="card gt-chamfer">
+          <div class="card gt-chamfer gt-lw-frame gt-slide-fx" style="--gt-stagger:3;">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
             <div class="highlight-metric" style="color:var(--gt-magenta);">4 PLANOS</div>
             <div class="card-title" data-i18n="hl_4_t">Variedades Riemannianas</div>
-            <p class="sec-sub" data-i18n="hl_4_b">Euclídeo, Toroide T², Silla Hiperbólica y Silla de Mono con transporte paralelo.</p>
+            <p class="sec-sub" data-i18n="hl_4_b">Euclídeo, Toroide T², Silla Hiperbólica y Silla de Mono con transporte
+              paralelo.</p>
           </div>
         </div>
       </div>
@@ -579,7 +1345,9 @@
       <details class="notice-box">
         <summary data-i18n="smartscreen_title">Aviso sobre Windows SmartScreen / Android orígenes desconocidos</summary>
         <p class="sec-sub" style="margin-top:8px;" data-i18n="smartscreen_body">
-          Al ser una compilación comunitaria de Beta Abierta sin certificado comercial de pago, Windows puede mostrar Defender SmartScreen ("Más información -> Ejecutar de todas formas") y Android solicitar permiso de instalación. Puedes verificar siempre el hash SHA-256 indicado en cada tarjeta.
+          Al ser una compilación comunitaria de Beta Abierta sin certificado comercial de pago, Windows puede mostrar
+          Defender SmartScreen ("Más información -> Ejecutar de todas formas") y Android solicitar permiso de
+          instalación. Puedes verificar siempre el hash SHA-256 indicado en cada tarjeta.
         </p>
       </details>
     </section>
@@ -593,15 +1361,50 @@
         </div>
       </div>
       <div class="grid-cards">
-        <div class="card">
+        <div class="card gt-lw-frame gt-slide-fx" style="--gt-stagger:0;">
+          <div class="gt-vapor-layer" aria-hidden="true"></div>
+          <div class="gt-spark-layer" aria-hidden="true"></div>
           <div class="card-title" data-i18n="guide_1_t">1. Unirse a Salas Oficiales</div>
-          <p class="sec-sub" data-i18n="guide_1_b">Abre Godotron -> Red Multijugador. En "Servidores Online" ya viene https://godotron.com preconfigurado. Pulsa Actualizar y haz clic en UNIRSE.</p>
+          <p class="sec-sub" data-i18n="guide_1_b">Abre Godotron -> Red Multijugador. En "Servidores Online" ya viene
+            https://godotron.com preconfigurado. Pulsa Actualizar y haz clic en UNIRSE.</p>
         </div>
-        <div class="card">
+        <div class="card gt-lw-frame gt-slide-fx" style="--gt-stagger:1;">
+          <div class="gt-vapor-layer" aria-hidden="true"></div>
+          <div class="gt-spark-layer" aria-hidden="true"></div>
           <div class="card-title" data-i18n="guide_2_t">2. Publicar tu Sala Personalizada</div>
-          <p class="sec-sub" data-i18n="guide_2_b">En Host, marca "Publicar en lista online (Master)" antes de abrir la sala (requiere UDP 7777 abierto en tu router).</p>
+          <p class="sec-sub" data-i18n="guide_2_b">En Host, marca "Publicar en lista online (Master)" antes de abrir la
+            sala (requiere UDP 7777 abierto en tu router).</p>
         </div>
       </div>
+
+      <div class="card gt-lw-frame" style="margin-top:16px;">
+        <div class="card-top">
+          <div>
+            <div class="card-title" data-i18n="comm_title">Guía Táctica, Changelog y Comunidad</div>
+            <p class="sec-sub" data-i18n="comm_sub">Consulta mecánicas (wall-grind, rubber C1, variedades riemannianas), notas de versión y canales oficiales.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a class="btn btn-secondary btn-sm" href="guide.html" onclick="trackWebEvent('guide_read', {source: 'connect_card'})" data-i18n="comm_btn_guide">Guía Táctica y FAQ</a>
+            <a class="btn btn-secondary btn-sm" href="changelog.html" data-i18n="comm_btn_changelog">Changelog</a>
+            <a class="btn btn-ghost btn-sm" href="en.html" data-i18n="comm_btn_en">English Page</a>
+          </div>
+        </div>
+        <div id="community-links-strip" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;"></div>
+      </div>
+
+      <details class="notice-box" style="border-color:var(--gt-border);background:var(--gt-bg-card);">
+        <summary style="color:var(--gt-cyan);" data-i18n="faq_summary_title">Preguntas Frecuentes (Armagetron, Crossplay, 120 Hz y MMR)</summary>
+        <div class="grid-cards" style="margin-top:12px;">
+          <div>
+            <strong style="color:#fff;" data-i18n="faq_1_q">¿Qué diferencia a GODOTRON de Armagetron Advanced?</strong>
+            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_1_a">Motor Godot 4 Vulkan con asfalto PBR y astrofotografía 360 grados real, simulación autoritativa a 120 Hz con rollback, salto con estela flotante, 4 variedades riemannianas y crossplay PC + Android.</p>
+          </div>
+          <div>
+            <strong style="color:#fff;" data-i18n="faq_2_q">¿Cómo funcionan el Reto Diario y el MMR?</strong>
+            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_2_a">Crea tu Cuenta Piloto en la web o en el Lobby (CUENTA / KS) para sincronizar tu MMR en 4d-120, 4d-60 y 8d-60, rachas de victorias y progreso del reto diario UTC.</p>
+          </div>
+        </div>
+      </details>
     </section>
 
     <!-- Feedback con Honeypot + Reto Matemático + Errores por campo -->
@@ -610,10 +1413,13 @@
         <div>
           <div class="sec-kicker" data-i18n="fb_kicker">BETA ABIERTA</div>
           <h2 data-i18n="fb_title">REPORTAR BUGS O LATENCIA DE RED</h2>
-          <p class="sec-sub" data-i18n="fb_sub">Tu reporte llega directo al equipo de desarrollo (incluye consultas de privacidad GDPR)</p>
+          <p class="sec-sub" data-i18n="fb_sub">Tu reporte llega directo al equipo de desarrollo (incluye consultas de
+            privacidad GDPR)</p>
         </div>
       </div>
-      <div class="card">
+      <div class="card gt-lw-frame gt-slide-fx">
+        <div class="gt-vapor-layer" aria-hidden="true"></div>
+        <div class="gt-spark-layer" aria-hidden="true"></div>
         <form class="fb-form" id="fb-form" onsubmit="submitFeedback(event)" novalidate>
           <div class="hp-field" aria-hidden="true">
             <label for="fb-website">Website</label>
@@ -630,18 +1436,21 @@
               </select>
             </div>
             <div>
-              <input id="fb-contact" type="text" maxlength="120" data-i18n-placeholder="fb_contact_ph" placeholder="Discord / Email (opcional)" />
+              <input id="fb-contact" type="text" maxlength="120" data-i18n-placeholder="fb_contact_ph"
+                placeholder="Discord / Email (opcional)" />
               <div class="field-err" id="fb-err-contact"></div>
             </div>
           </div>
           <div>
-            <textarea id="fb-msg" rows="3" required minlength="4" maxlength="2000" data-i18n-placeholder="fb_msg_ph" placeholder="Describe qué ocurrió, en qué servidor o plataforma (Windows/Android)..."></textarea>
+            <textarea id="fb-msg" rows="3" required minlength="4" maxlength="2000" data-i18n-placeholder="fb_msg_ph"
+              placeholder="Describe qué ocurrió, en qué servidor o plataforma (Windows/Android)..."></textarea>
             <div class="field-err" id="fb-err-msg"></div>
           </div>
           <div class="fb-row" style="align-items:start;">
             <div>
               <input id="fb-challenge-token" type="hidden" value="" />
-              <input id="fb-challenge-ans" type="text" inputmode="numeric" maxlength="12" data-i18n-placeholder="fb_challenge_ph" placeholder="Verificación: ¿cuánto es ...?" />
+              <input id="fb-challenge-ans" type="text" inputmode="numeric" maxlength="12"
+                data-i18n-placeholder="fb_challenge_ph" placeholder="Verificación: ¿cuánto es ...?" />
               <div class="field-err" id="fb-err-challenge"></div>
             </div>
             <div class="card-foot" style="padding-top:0;width:100%;">
@@ -657,41 +1466,70 @@
   <footer>
     <div class="footer-inner">
       <div>
-        <strong style="color:#fff;">GODOTRON</strong> · <span data-i18n="footer_owner">Proyecto comunitario sin actividad económica (Santiago Javier Espino Heredero)</span> · <span id="footer-host">godotron.com</span> · <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);text-decoration:none;">contacto@godotron.com</a>
+        <strong style="color:#fff;">GODOTRON</strong> · <span data-i18n="footer_owner">Proyecto comunitario sin
+          actividad económica (Santiago Javier Espino Heredero)</span> · <span id="footer-host">godotron.com</span> · <a
+          href="mailto:contacto@godotron.com"
+          style="color:var(--gt-cyan);text-decoration:none;">contacto@godotron.com</a>
         <div style="margin-top:6px;font-size:0.78rem;" data-i18n="footer_gdpr_note">
           Tipografía local self-hosted. Sin cookies publicitarias ni rastreadores de terceros. Cumplimiento RGPD (UE).
         </div>
       </div>
       <div class="footer-links">
         <button class="link-btn" onclick="openLegalModal('legal')" data-i18n="leg_tab_legal">Aviso Legal</button>
-        <button class="link-btn" onclick="openLegalModal('privacy')" data-i18n="leg_tab_privacy">Política de Privacidad</button>
-        <button class="link-btn" onclick="openLegalModal('cookies')" data-i18n="leg_tab_cookies">Política de Cookies</button>
+        <button class="link-btn" onclick="openLegalModal('privacy')" data-i18n="leg_tab_privacy">Política de
+          Privacidad</button>
+        <button class="link-btn" onclick="openLegalModal('cookies')" data-i18n="leg_tab_cookies">Política de
+          Cookies</button>
         <button class="link-btn" onclick="openLegalModal('terms')" data-i18n="leg_tab_terms">Términos Open Beta</button>
-        <button class="link-btn" onclick="toggleFontTrio()" id="btn-font-trio" title="Comparar tipografía">Tipografía: Trío 1</button>
-        <button class="btn btn-secondary btn-sm" onclick="openCookiePreferences()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-settings"></use></svg> <span data-i18n="cookie_prefs_btn">Cookies</span></button>
+        <a class="link-btn" href="guide.html" data-i18n="comm_btn_guide">Guía Táctica y FAQ</a>
+        <a class="link-btn" href="changelog.html" data-i18n="comm_btn_changelog">Changelog</a>
+        <a class="link-btn" href="en.html" data-i18n="comm_btn_en">English Page</a>
+        <a class="link-btn" href="llms.txt">llms.txt</a>
+        <a class="link-btn" href="rss.xml">RSS</a>
+        <button class="link-btn" onclick="toggleFontTrio()" id="btn-font-trio" title="Comparar tipografía">Tipografía:
+          Trío 1</button>
+        <button class="btn btn-secondary btn-sm" onclick="openCookiePreferences()"><svg class="gt-ico gt-ico-sm"
+            aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-settings"></use>
+          </svg> <span data-i18n="cookie_prefs_btn">Cookies</span></button>
       </div>
     </div>
   </footer>
 
-  <a class="btn btn-secondary btn-sm back-top" id="back-top-btn" href="#" aria-label="Back to top"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-arrow_up"></use></svg></a>
+  <a class="btn btn-secondary btn-sm back-top" id="back-top-btn" href="#" aria-label="Back to top"><svg
+      class="gt-ico gt-ico-sm" aria-hidden="true">
+      <use href="assets/godotron-icons.svg#ico-arrow_up"></use>
+    </svg></a>
 
   <div class="mobile-sticky">
-    <a class="btn btn-secondary btn-sm" href="#servidores"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-globe"></use></svg> <span data-i18n="nav_servers">Salas</span></a>
-    <a class="btn btn-primary btn-sm" id="mobile-cta-dl" href="#descargas" onclick="trackWebEvent('cta_download_click', {source: 'mobile_sticky'})"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg> <span data-i18n="cta_download_short">Descargar</span></a>
+    <a class="btn btn-secondary btn-sm" href="#servidores"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+        <use href="assets/godotron-icons.svg#ico-globe"></use>
+      </svg> <span data-i18n="nav_servers">Salas</span></a>
+    <a class="btn btn-primary btn-sm" id="mobile-cta-dl" href="#descargas"
+      onclick="trackWebEvent('cta_download_click', {source: 'mobile_sticky'})"><svg class="gt-ico gt-ico-sm"
+        aria-hidden="true">
+        <use href="assets/godotron-icons.svg#ico-download"></use>
+      </svg> <span data-i18n="cta_download_short">Descargar</span></a>
   </div>
 
   <!-- Cookie Banner -->
   <aside class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Preferencias de cookies">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
-      <strong style="color:#fff;font-size:0.95rem;" class="gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-cookie_shield"></use></svg> <span data-i18n="cookie_title">Transparencia de Cookies y Privacidad</span></strong>
+      <strong style="color:#fff;font-size:0.95rem;" class="gt-inline-icon"><svg class="gt-ico gt-ico-sm"
+          aria-hidden="true">
+          <use href="assets/godotron-icons.svg#ico-cookie_shield"></use>
+        </svg> <span data-i18n="cookie_title">Transparencia de Cookies y Privacidad</span></strong>
       <button class="link-btn" onclick="openLegalModal('cookies')" data-i18n="cookie_more">Leer política</button>
     </div>
     <p class="sec-sub" style="font-size:0.84rem;" data-i18n="cookie_desc">
-      Godotron no usa cookies de terceros ni publicidad. Solo guardamos tu idioma/preferencias localmente y, si aceptas, enviamos métricas anónimas propias de clic de descarga al servidor.
+      Godotron no usa cookies de terceros ni publicidad. Solo guardamos tu idioma/preferencias localmente y, si aceptas,
+      enviamos métricas anónimas propias de clic de descarga al servidor.
     </p>
     <div class="cookie-actions">
-      <button class="btn btn-ghost btn-sm" onclick="saveCookieConsent('essential')" data-i18n="cookie_essential">Solo esenciales</button>
-      <button class="btn btn-primary btn-sm" onclick="saveCookieConsent('all')" data-i18n="cookie_accept_all">Aceptar todas</button>
+      <button class="btn btn-ghost btn-sm" onclick="saveCookieConsent('essential')" data-i18n="cookie_essential">Solo
+        esenciales</button>
+      <button class="btn btn-primary btn-sm" onclick="saveCookieConsent('all')" data-i18n="cookie_accept_all">Aceptar
+        todas</button>
     </div>
   </aside>
 
@@ -700,7 +1538,10 @@
     <div class="modal-inner">
       <div class="modal-bar">
         <span class="card-title" id="modal-title" data-i18n="modal_trailer_title">GODOTRON — Trailer</span>
-        <button class="btn btn-secondary btn-sm" onclick="closeTrailer()" aria-label="Close"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-close"></use></svg></button>
+        <button class="btn btn-secondary btn-sm" onclick="closeTrailer()" aria-label="Close"><svg
+            class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-close"></use>
+          </svg></button>
       </div>
       <video id="modal-video" controls playsinline></video>
     </div>
@@ -710,14 +1551,22 @@
   <div class="modal" id="legal-modal" onclick="if(event.target===this) closeLegalModal()">
     <div class="modal-inner">
       <div class="modal-bar">
-        <span class="card-title" id="legal-modal-title" data-i18n="legal_modal_hdr">INFORMACIÓN LEGAL Y PRIVACIDAD</span>
-        <button class="btn btn-secondary btn-sm" onclick="closeLegalModal()" aria-label="Close"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-close"></use></svg></button>
+        <span class="card-title" id="legal-modal-title" data-i18n="legal_modal_hdr">INFORMACIÓN LEGAL Y
+          PRIVACIDAD</span>
+        <button class="btn btn-secondary btn-sm" onclick="closeLegalModal()" aria-label="Close"><svg
+            class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-close"></use>
+          </svg></button>
       </div>
       <div class="legal-tabs">
-        <button class="pill-btn" id="tab-legal" onclick="renderLegalTab('legal')" data-i18n="leg_tab_legal">Aviso Legal</button>
-        <button class="pill-btn" id="tab-privacy" onclick="renderLegalTab('privacy')" data-i18n="leg_tab_privacy">Privacidad (GDPR)</button>
-        <button class="pill-btn" id="tab-cookies" onclick="renderLegalTab('cookies')" data-i18n="leg_tab_cookies">Cookies</button>
-        <button class="pill-btn" id="tab-terms" onclick="renderLegalTab('terms')" data-i18n="leg_tab_terms">Términos Open Beta</button>
+        <button class="pill-btn" id="tab-legal" onclick="renderLegalTab('legal')" data-i18n="leg_tab_legal">Aviso
+          Legal</button>
+        <button class="pill-btn" id="tab-privacy" onclick="renderLegalTab('privacy')"
+          data-i18n="leg_tab_privacy">Privacidad (GDPR)</button>
+        <button class="pill-btn" id="tab-cookies" onclick="renderLegalTab('cookies')"
+          data-i18n="leg_tab_cookies">Cookies</button>
+        <button class="pill-btn" id="tab-terms" onclick="renderLegalTab('terms')" data-i18n="leg_tab_terms">Términos
+          Open Beta</button>
       </div>
       <div class="legal-body" id="legal-modal-body"></div>
     </div>
@@ -727,28 +1576,37 @@
   <div class="modal" id="account-modal" onclick="if(event.target===this) closeAccountModal()">
     <div class="modal-inner" style="max-width:540px;">
       <div class="modal-bar">
-        <span class="card-title gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> <span data-i18n="acc_modal_title">CUENTA PILOTO Y KICKSTARTER</span></span>
-        <button class="btn btn-secondary btn-sm" onclick="closeAccountModal()" aria-label="Close"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-close"></use></svg></button>
+        <span class="card-title gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-user_key"></use>
+          </svg> <span data-i18n="acc_modal_title">CUENTA PILOTO Y KICKSTARTER</span></span>
+        <button class="btn btn-secondary btn-sm" onclick="closeAccountModal()" aria-label="Close"><svg
+            class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-close"></use>
+          </svg></button>
       </div>
       <div style="padding:18px 20px;display:flex;flex-direction:column;gap:12px;">
-        <div id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;">
+        <form id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;" onsubmit="event.preventDefault(); webAccountAuth('/api/v1/accounts/login')">
           <p class="sec-sub" style="font-size:0.86rem;" data-i18n="acc_intro">Vincula tu perfil entre la Web y el Lobby de Godotron para guardar MMR, rachas y recompensas Kickstarter.</p>
-          <input id="acc-user" type="text" minlength="3" maxlength="32" data-i18n-placeholder="acc_user_ph" placeholder="Usuario (>= 3 chars)" />
-          <input id="acc-pass" type="password" minlength="8" maxlength="64" data-i18n-placeholder="acc_pass_ph" placeholder="Contraseña (>= 8 chars)" />
+          <input id="acc-user" type="text" minlength="3" maxlength="32" autocomplete="username" data-i18n-placeholder="acc_user_ph" placeholder="Usuario (>= 3 chars)" />
+          <input id="acc-pass" type="password" minlength="8" maxlength="64" autocomplete="current-password" data-i18n-placeholder="acc_pass_ph" placeholder="Contraseña (>= 8 chars)" />
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <button class="btn btn-primary btn-sm" type="button" onclick="webAccountAuth('/api/v1/accounts/login')" data-i18n="acc_btn_login">Iniciar sesión</button>
+            <button class="btn btn-primary btn-sm" type="submit" data-i18n="acc_btn_login">Iniciar sesión</button>
             <button class="btn btn-secondary btn-sm" type="button" onclick="webAccountAuth('/api/v1/accounts/register')" data-i18n="acc_btn_register">Crear cuenta</button>
           </div>
-        </div>
+        </form>
         <div id="acc-logged-in" style="display:none;flex-direction:column;gap:10px;">
           <div id="acc-profile-box" class="card" style="padding:12px;font-size:0.88rem;"></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <input id="acc-ks-code" type="text" maxlength="40" data-i18n-placeholder="acc_ks_ph" placeholder="Código Kickstarter (KS-...)" style="flex:1;min-width:180px;" />
-            <button class="btn btn-primary btn-sm" type="button" onclick="webRedeemKickstarter()" data-i18n="acc_btn_redeem">Canjear código</button>
+            <input id="acc-ks-code" type="text" maxlength="40" data-i18n-placeholder="acc_ks_ph"
+              placeholder="Código Kickstarter (KS-...)" style="flex:1;min-width:180px;" />
+            <button class="btn btn-primary btn-sm" type="button" onclick="webRedeemKickstarter()"
+              data-i18n="acc_btn_redeem">Canjear código</button>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;">
-            <button class="btn btn-secondary btn-sm" type="button" onclick="webExportGdprData()" data-i18n="acc_btn_export">Exportar datos (GDPR)</button>
-            <button class="btn btn-ghost btn-sm" type="button" onclick="webAccountLogout()" data-i18n="acc_btn_logout">Cerrar sesión</button>
+            <button class="btn btn-secondary btn-sm" type="button" onclick="webExportGdprData()"
+              data-i18n="acc_btn_export">Exportar datos (GDPR)</button>
+            <button class="btn btn-ghost btn-sm" type="button" onclick="webAccountLogout()"
+              data-i18n="acc_btn_logout">Cerrar sesión</button>
           </div>
         </div>
         <div id="acc-status" class="sec-sub" style="font-size:0.84rem;min-height:1.2em;"></div>
@@ -773,7 +1631,14 @@
         tab_rooms: "Salas en Vivo", tab_ranking: "Ranking MMR", srv_show_all: "Ver todas las salas", srv_show_less: "Ver menos",
         flt_all: "Todas", flt_official: "Oficiales", flt_custom: "Comunidad", btn_refresh: "Actualizar",
         srv_empty: "No hay salas activas en este filtro.", srv_official_badge: "Oficial #{0}", srv_custom_badge: "Comunidad",
-        srv_in_match: "En partida", srv_in_lobby: "En espera", srv_humans: "pilotos", srv_bots_yes: "Auto-bots ON", srv_bots_no: "Auto-bots OFF", copy_ip: "Copiar IP",
+        srv_in_match: "En partida", srv_in_lobby: "En espera", srv_humans: "pilotos", srv_bots_yes: "Auto-bots ON", srv_bots_no: "Auto-bots OFF", copy_ip: "Copiar IP", share_room: "Invitar",
+        comm_title: "Guía Táctica, Changelog y Comunidad", comm_sub: "Consulta mecánicas (wall-grind, rubber C1, variedades riemannianas), notas de versión y canales oficiales.",
+        comm_btn_guide: "Guía Táctica y FAQ", comm_btn_changelog: "Changelog", comm_btn_en: "English Page",
+        faq_summary_title: "Preguntas Frecuentes (Armagetron, Crossplay, 120 Hz y MMR)",
+        faq_1_q: "¿Qué diferencia a GODOTRON de Armagetron Advanced?",
+        faq_1_a: "Motor Godot 4 Vulkan con asfalto PBR y astrofotografía 360 grados real, simulación autoritativa a 120 Hz con rollback, salto con estela flotante, 4 variedades riemannianas y crossplay PC + Android.",
+        faq_2_q: "¿Cómo funcionan el Reto Diario y el MMR?",
+        faq_2_a: "Crea tu Cuenta Piloto en la web o en el Lobby (CUENTA / KS) para sincronizar tu MMR en 4d-120, 4d-60 y 8d-60, rachas de victorias y progreso del reto diario UTC.",
         rank_col_pilot: "Piloto", rank_col_score: "Puntos", rank_col_kills: "Bajas", rank_col_wins: "Victorias", rank_loading: "Cargando clasificación...",
         sc_kicker: "VULKAN FORWARD+ · ASTROFOTOGRAFÍA · NOVEDADES", sc_title: "SHOWCASE VISUAL Y TECNOLOGÍA",
         sc_sub: "Renders directos del motor, bóveda celeste 360° real y mejoras clave de la Beta",
@@ -785,7 +1650,7 @@
         hl_3_t: "Crossplay & Controles Táctiles", hl_3_b: "Interfaz Bento responsive, 66 iconos SVG propios y APK firmada V2/V3.",
         hl_4_t: "Variedades Riemannianas", hl_4_b: "Euclídeo, Toroide T², Silla Hiperbólica y Silla de Mono con transporte paralelo.",
         dl_kicker: "COMPILACIONES OFICIALES VERIFICADAS", dl_title: "DESCARGAR GODOTRON", dl_all: "Todas", dl_pc: "Windows x64", dl_and: "Android APK",
-        dl_recommended: "Recomendada", dl_btn: "Descargar",
+        dl_recommended: "Recomendada", dl_btn: "Descargar", dl_empty: "Sin compilaciones en este filtro.", dl_err: "No se pudieron cargar las descargas ahora.",
         ver_summary: "Versión actual: {0} | Mínima compatible en red: {1}",
         smartscreen_title: "Aviso sobre Windows SmartScreen / Android orígenes desconocidos",
         smartscreen_body: "Al ser una compilación comunitaria de Beta Abierta sin certificado comercial de pago, Windows puede mostrar Defender SmartScreen ('Más información -> Ejecutar de todas formas') y Android solicitar permiso de instalación. Verifica siempre el hash SHA-256.",
@@ -830,7 +1695,14 @@
         tab_rooms: "Live Rooms", tab_ranking: "MMR Ranking", srv_show_all: "Show all rooms", srv_show_less: "Show less",
         flt_all: "All", flt_official: "Official", flt_custom: "Community", btn_refresh: "Refresh",
         srv_empty: "No active rooms under this filter.", srv_official_badge: "Official #{0}", srv_custom_badge: "Community",
-        srv_in_match: "In Match", srv_in_lobby: "Lobby", srv_humans: "pilots", srv_bots_yes: "Auto-bots ON", srv_bots_no: "Auto-bots OFF", copy_ip: "Copy IP",
+        srv_in_match: "In Match", srv_in_lobby: "Lobby", srv_humans: "pilots", srv_bots_yes: "Auto-bots ON", srv_bots_no: "Auto-bots OFF", copy_ip: "Copy IP", share_room: "Invite",
+        comm_title: "Tactical Guide, Changelog & Community", comm_sub: "Read mechanics (wall-grind, C1 rubber, Riemannian manifolds), release notes, and official channels.",
+        comm_btn_guide: "Tactical Guide & FAQ", comm_btn_changelog: "Changelog", comm_btn_en: "Standalone EN Page",
+        faq_summary_title: "Frequently Asked Questions (Armagetron, Crossplay, 120 Hz & MMR)",
+        faq_1_q: "How does GODOTRON differ from Armagetron Advanced?",
+        faq_1_a: "Built on Godot 4 Vulkan with wet PBR asphalt and real 360-degree astrophotography, 120 Hz authoritative rollback netcode, floating-wall jumping, 4 Riemannian manifolds, and PC + Android crossplay.",
+        faq_2_q: "How do the Daily Challenge and MMR sync work?",
+        faq_2_a: "Create a Pilot Account on the web or in the Lobby (ACCOUNT / KS) to sync MMR across 4d-120, 4d-60, and 8d-60, win streaks, and UTC daily challenge progress.",
         rank_col_pilot: "Pilot", rank_col_score: "Score", rank_col_kills: "Kills", rank_col_wins: "Wins", rank_loading: "Loading leaderboard...",
         sc_kicker: "VULKAN FORWARD+ · ASTROPHOTOGRAPHY · HIGHLIGHTS", sc_title: "VISUAL SHOWCASE & TECH",
         sc_sub: "In-engine captures, real 360° deep-sky dome and core Beta highlights",
@@ -842,7 +1714,7 @@
         hl_3_t: "Crossplay & Touch Controls", hl_3_b: "Responsive Bento UI, 66 custom SVG icons and V2/V3 signed Android APK.",
         hl_4_t: "Riemannian Manifolds", hl_4_b: "Euclidean, Torus T², Hyperbolic Saddle and Monkey Saddle with parallel transport.",
         dl_kicker: "VERIFIED OFFICIAL BUILDS", dl_title: "DOWNLOAD GODOTRON", dl_all: "All", dl_pc: "Windows x64", dl_and: "Android APK",
-        dl_recommended: "Recommended", dl_btn: "Download",
+        dl_recommended: "Recommended", dl_btn: "Download", dl_empty: "No builds in this filter.", dl_err: "Could not load releases right now.",
         ver_summary: "Current build: {0} | Minimum net-compatible: {1}",
         smartscreen_title: "Windows SmartScreen / Android unknown sources notice",
         smartscreen_body: "Because this is an unpaid community Open Beta build without a commercial EV code-signing cert, Windows SmartScreen or Android install prompts may appear. Always verify the SHA-256 hash shown on each card.",
@@ -892,6 +1764,7 @@
             <tr><td>Cuentas Piloto, MMR y Ranking</td><td>Guardar usuario, puntuaciones, bajas y tiers Kickstarter.</td><td>En SQLite mientras mantengas la cuenta (exportable vía GDPR).</td></tr>
             <tr><td>Feedback / Contacto opcional</td><td>Depurar errores o responder solicitudes RGPD.</td><td>Durante la Beta o hasta solicitud de supresión.</td></tr>
             <tr><td>Telemetría web opt-in</td><td>Medir clics de descarga/tráiler solo si aceptas cookies completas.</td><td>Agregado anónimo sin IP personalizable.</td></tr>
+            <tr><td>Contadores agregados sin cookies</td><td>Contar visitas diarias, ruta, idioma, SO, UTM y bots IA/SEO sin guardar IP ni usar cookies.</td><td>Totales diarios agregados en SQLite (sin datos personales).</td></tr>
           </table>
           <h3>2. Derechos</h3>
           <p>Puedes exportar tus datos desde tu Cuenta Piloto o solicitar rectificación/supresión en <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);">contacto@godotron.com</a> o ante la AEPD.</p>
@@ -932,6 +1805,7 @@
             <tr><td>Pilot Accounts &amp; MMR</td><td>Store username, scores, kills and Kickstarter tiers.</td><td>In SQLite until erasure (exportable via GDPR button).</td></tr>
             <tr><td>Feedback / Optional contact</td><td>Debug issues or answer GDPR requests.</td><td>Beta duration or until erasure request.</td></tr>
             <tr><td>Opt-in web metrics</td><td>Anonymous download/trailer click counts only if accepted.</td><td>Aggregated without ad profiling.</td></tr>
+            <tr><td>Cookieless aggregate counters</td><td>Daily visit, path, OS, UTM and AI/SEO crawler counts without storing IPs or setting cookies.</td><td>Daily aggregate totals in SQLite (zero personal data).</td></tr>
           </table>
           <h3>2. Your Rights</h3>
           <p>Export your data from Pilot Account or write to <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);">contacto@godotron.com</a>.</p>
@@ -978,7 +1852,7 @@
     let activeLegalTab = "legal";
     let allServers = [];
     let allDownloads = [];
-    let versionData = { latest_version: "0.5.3-beta", min_compatible_version: "0.27.0" };
+    let versionData = { latest_version: "0.5.4-beta", min_compatible_version: "0.27.0" };
 
     function t(key, ...args) {
       let s = (I18N[lang] && I18N[lang][key]) || I18N.es[key] || key;
@@ -991,7 +1865,12 @@
       document.documentElement.setAttribute("data-font", clean);
       localStorage.setItem("godotron_font_trio", clean);
       const b = document.getElementById("btn-font-trio");
-      if (b) b.textContent = clean === "trio2" ? "Tipografía: Trío 2 (Oxanium)" : "Tipografía: Trío 1 (Chakra)";
+      if (b) {
+        const lbl = lang === "en" ? "Typography" : "Tipografía";
+        const trioLabel = lang === "en" ? "Trio" : "Trío";
+        b.textContent = clean === "trio2" ? `${lbl}: ${trioLabel} 2 (Oxanium)` : `${lbl}: ${trioLabel} 1 (Chakra)`;
+        b.title = lang === "en" ? "Compare typography" : "Comparar tipografía";
+      }
     }
     function toggleFontTrio() {
       const cur = document.documentElement.getAttribute("data-font") || "trio1";
@@ -1005,8 +1884,8 @@
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ kind: eventKind, mode: "web", funnel_stage: eventKind, ...(extra || {}) })
-        }, 2500).catch(() => {});
-      } catch (_e) {}
+        }, 2500).catch(() => { });
+      } catch (_e) { }
     }
 
     function initConsent() {
@@ -1042,20 +1921,37 @@
       document.getElementById("legal-modal-body").innerHTML = dict[tab] || dict.legal;
     }
 
+    function triggerSlideFx(el) {
+      if (!el) return;
+      el.classList.remove("is-sliding");
+      void el.offsetWidth;
+      el.classList.add("is-sliding");
+    }
+
     function switchArenaTab(tab) {
       const isRooms = tab === "rooms";
       document.getElementById("panel-rooms").style.display = isRooms ? "block" : "none";
       document.getElementById("panel-ranking").style.display = isRooms ? "none" : "block";
       document.getElementById("tab-btn-rooms").classList.toggle("active", isRooms);
       document.getElementById("tab-btn-rank").classList.toggle("active", !isRooms);
-      if (!isRooms) loadLeaderboard();
+      if (isRooms) {
+        document.querySelectorAll("#servers-grid .gt-slide-fx").forEach(triggerSlideFx);
+      } else {
+        triggerSlideFx(document.querySelector("#panel-ranking .card"));
+        loadLeaderboard();
+      }
     }
 
     function switchShowcaseTab(tab) {
       ["gallery", "astro", "news"].forEach(k => {
-        document.getElementById("sc-panel-" + k).style.display = (k === tab) ? "block" : "none";
+        const panel = document.getElementById("sc-panel-" + k);
+        panel.style.display = (k === tab) ? "block" : "none";
         document.getElementById("tab-sc-" + k).classList.toggle("active", k === tab);
+        if (k === tab) {
+          panel.querySelectorAll(".gt-slide-fx").forEach(triggerSlideFx);
+        }
       });
+      trackWebEvent("showcase_tab", { preset_id: tab });
     }
 
     function setLang(newLang) {
@@ -1067,6 +1963,9 @@
 
       document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.getAttribute("data-i18n")); });
       document.querySelectorAll("[data-i18n-placeholder]").forEach(el => { el.placeholder = t(el.getAttribute("data-i18n-placeholder")); });
+      const fbCat = document.getElementById("fb-cat");
+      if (fbCat) fbCat.setAttribute("aria-label", lang === "en" ? "Category" : "Categoría");
+      applyFontTrio(localStorage.getItem("godotron_font_trio") || "trio1");
 
       const hitv = document.getElementById("hero-inline-trailer");
       const hits = document.getElementById("hero-inline-src");
@@ -1078,6 +1977,8 @@
       renderServers();
       renderDownloads();
       updateHeroTelemetry();
+      if (window.GodotronGrowth) window.GodotronGrowth.renderCommunityLinks("community-links-strip", lang);
+      if (webAccountProfile) refreshWebAccountUI();
       if (document.getElementById("legal-modal").classList.contains("open")) renderLegalTab(activeLegalTab);
       document.getElementById("version-summary").textContent = t("ver_summary", versionData.latest_version, versionData.min_compatible_version);
       loadFeedbackChallenge();
@@ -1096,6 +1997,7 @@
       `).join("");
     }
     function selectSlide(idx) {
+      const changed = (idx !== activeSlide);
       activeSlide = idx;
       const item = GALLERY[idx];
       if (!item) return;
@@ -1105,6 +2007,7 @@
       document.getElementById("stage-title").textContent = item[lang][1];
       document.getElementById("stage-desc").textContent = item[lang][2];
       document.querySelectorAll(".thumb-btn").forEach((el, i) => el.classList.toggle("active", i === idx));
+      if (changed) triggerSlideFx(document.getElementById("gallery-stage-frame"));
     }
 
     const ASTRO_SLIDES = [
@@ -1117,6 +2020,7 @@
       if (!src) return;
       document.getElementById("astro-stage-img").src = src;
       document.querySelectorAll("#astro-pills .pill-btn").forEach((b, i) => b.classList.toggle("active", i === idx));
+      triggerSlideFx(document.getElementById("astro-stage-frame"));
     }
 
     function openTrailer(kind) {
@@ -1137,7 +2041,7 @@
       }
       modal.classList.add("open");
       vid.currentTime = 0;
-      vid.play().catch(() => {});
+      vid.play().catch(() => { });
     }
     function closeTrailer() {
       const modal = document.getElementById("trailer-modal");
@@ -1239,6 +2143,25 @@
     function renderServers() {
       const grid = document.getElementById("servers-grid");
       const moreWrap = document.getElementById("servers-more-wrap");
+      const banner = document.getElementById("shared-room-banner");
+      const targetRoom = window.GodotronGrowth ? window.GodotronGrowth.getQueryParam("room") : "";
+      if (banner) {
+        const matched = targetRoom ? allServers.find(s => {
+          const h = s.public_host || s.host || "";
+          const p = s.public_port || s.port || "";
+          const ep = h && p ? `${h}:${p}` : h;
+          return s.server_id === targetRoom || ep === targetRoom;
+        }) : null;
+        if (matched) {
+          const mHost = matched.public_host || matched.host || "";
+          const mPort = matched.public_port || matched.port || "";
+          const ep = mHost && mPort ? `${mHost}:${mPort}` : mHost;
+          banner.style.display = "flex";
+          banner.innerHTML = `<div class="card-top"><span class="badge badge-official">${escapeHtml(lang === "en" ? "INVITED ROOM" : "SALA INVITADA")}</span><span class="badge badge-match">${escapeHtml(matched.is_in_match ? t("srv_in_match") : t("srv_in_lobby"))}</span></div><div class="card-title">${escapeHtml(matched.name)}</div><div class="card-foot"><span class="endpoint">${escapeHtml(ep)}</span><button class="btn btn-primary btn-sm js-copy-endpoint" type="button" data-endpoint="${escapeAttr(ep)}">${escapeHtml(t("copy_ip"))}</button></div>`;
+        } else {
+          banner.style.display = "none";
+        }
+      }
       const filtered = allServers.filter(s => serverFilter === "all" || (serverFilter === "official" ? s.is_official : !s.is_official));
       if (filtered.length === 0) {
         grid.innerHTML = `<div class="card"><p class="sec-sub">${escapeHtml(t("srv_empty"))}</p></div>`;
@@ -1251,12 +2174,21 @@
         const mb = document.getElementById("btn-servers-more");
         if (mb) mb.textContent = showAllServers ? t("srv_show_less") : `${t("srv_show_all")} (${filtered.length})`;
       }
-      grid.innerHTML = visible.map(s => {
+      const prevSignature = grid.dataset.sig || "";
+      const nextSignature = visible.map(s => s.server_id).join("|") + ":" + serverFilter + ":" + showAllServers;
+      const shouldSlide = (prevSignature !== nextSignature);
+      grid.dataset.sig = nextSignature;
+      grid.innerHTML = visible.map((s, idx) => {
         const onlineCount = Number(s.online_players ?? s.human_players ?? 0);
         const pct = Math.min(100, Math.round((onlineCount / Math.max(1, s.max_players)) * 100));
-        const endpoint = `${s.public_host}:${s.public_port}`;
+        const srvHost = s.public_host || s.host || "";
+        const srvPort = s.public_port || s.port || "";
+        const endpoint = srvHost && srvPort ? `${srvHost}:${srvPort}` : srvHost;
+        const shareId = s.server_id || endpoint;
         return `
-          <div class="card ${s.is_official ? "card-featured" : ""}">
+          <div class="card ${s.is_official ? "card-featured gt-lw-frame" : ""} gt-slide-fx ${shouldSlide ? "is-sliding" : ""}" style="--gt-stagger:${idx % 4};">
+            <div class="gt-vapor-layer" aria-hidden="true"></div>
+            <div class="gt-spark-layer" aria-hidden="true"></div>
             <div class="card-top">
               <span class="badge ${s.is_official ? "badge-official" : "badge-community"}">${escapeHtml(s.is_official ? t("srv_official_badge", s.replica_index || 1) : t("srv_custom_badge"))}</span>
               <span class="badge badge-match">${escapeHtml(s.is_in_match ? t("srv_in_match") : t("srv_in_lobby"))}</span>
@@ -1270,7 +2202,10 @@
             <div class="bar-wrap"><div class="bar-fill" style="width:${pct}%"></div></div>
             <div class="card-foot">
               <span class="endpoint">${escapeHtml(endpoint)}</span>
-              <button class="btn btn-secondary btn-sm js-copy-endpoint" type="button" data-endpoint="${escapeAttr(endpoint)}">${escapeHtml(t("copy_ip"))}</button>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button class="btn btn-secondary btn-sm js-copy-endpoint" type="button" data-endpoint="${escapeAttr(endpoint)}">${escapeHtml(t("copy_ip"))}</button>
+                <button class="btn btn-ghost btn-sm js-share-room" type="button" data-room="${escapeAttr(shareId)}">${escapeHtml(t("share_room"))}</button>
+              </div>
             </div>
           </div>
         `;
@@ -1287,9 +2222,12 @@
 
     function applyVersionAndDownloads(vData, dList) {
       versionData = vData || versionData;
-      const verStr = String(versionData.latest_version || "0.5.3-beta");
-      document.getElementById("nav-version").textContent = `BETA ${verStr}`;
-      document.getElementById("stat-version").textContent = verStr;
+      const verStr = String(versionData.latest_version || "0.5.4-beta");
+      const chipVer = verStr.startsWith("v") ? verStr : ("v" + verStr);
+      document.getElementById("nav-version").textContent = chipVer;
+      const drawerVerEl = document.getElementById("drawer-version");
+      if (drawerVerEl) drawerVerEl.textContent = chipVer;
+      document.getElementById("stat-version").textContent = chipVer;
       document.getElementById("version-summary").textContent = t("ver_summary", verStr, versionData.min_compatible_version);
       allDownloads = normalizeDownloads(dList);
       const isAndroidUA = /Android/i.test(navigator.userAgent || "");
@@ -1319,7 +2257,7 @@
           const sData = await staticRes.json();
           applyVersionAndDownloads(sData, sData.downloads || []);
         } catch (_e2) {
-          document.getElementById("downloads-grid").innerHTML = `<div class="card"><span class="sec-sub">Error loading releases.</span></div>`;
+          document.getElementById("downloads-grid").innerHTML = `<div class="card"><span class="sec-sub">${escapeHtml(t("dl_err"))}</span></div>`;
         }
       }
     }
@@ -1327,9 +2265,11 @@
     function renderDownloads() {
       const grid = document.getElementById("downloads-grid");
       const filtered = allDownloads.filter(d => downloadFilter === "all" || d.channel === downloadFilter);
-      if (filtered.length === 0) { grid.innerHTML = `<div class="card"><span class="sec-sub">—</span></div>`; return; }
-      grid.innerHTML = filtered.map(d => `
-        <div class="card ${d.is_latest ? "card-featured" : ""}">
+      if (filtered.length === 0) { grid.innerHTML = `<div class="card"><span class="sec-sub">${escapeHtml(t("dl_empty"))}</span></div>`; return; }
+      grid.innerHTML = filtered.map((d, idx) => `
+        <div class="card ${d.is_latest ? "card-featured gt-lw-frame" : ""} gt-slide-fx is-sliding" style="--gt-stagger:${idx % 4};">
+          <div class="gt-vapor-layer" aria-hidden="true"></div>
+          <div class="gt-spark-layer" aria-hidden="true"></div>
           <div class="card-top">
             <span class="badge ${d.is_latest ? "badge-official" : "badge-community"}">${escapeHtml(d.platform)} · v${escapeHtml(d.version)}</span>
             <span class="badge ${d.is_latest ? "badge-beta" : "badge-match"}">${escapeHtml(d.is_latest ? t("dl_recommended") : d.channel)}</span>
@@ -1358,7 +2298,7 @@
         const data = await res.json();
         tokEl.value = data.challenge_token || "";
         ansEl.placeholder = (lang === "en" ? "Verification: " : "Verificación: ") + (data.question || "") + " = ?";
-      } catch (_e) {}
+      } catch (_e) { }
     }
 
     function clearFeedbackErrors() {
@@ -1386,7 +2326,7 @@
         category: document.getElementById("fb-cat").value,
         contact: document.getElementById("fb-contact").value,
         message: msgVal,
-        version: versionData.latest_version || "0.5.3-beta",
+        version: versionData.latest_version || "0.5.4-beta",
         website: document.getElementById("fb-website").value || "",
         challenge_token: document.getElementById("fb-challenge-token").value || "",
         challenge_answer: ansVal,
@@ -1448,7 +2388,40 @@
         webAccountProfile = data.account || data;
         boxOut.style.display = "none"; boxIn.style.display = "flex";
         if (navLbl) navLbl.textContent = webAccountProfile.display_name || webAccountProfile.username || t("nav_account");
-        profBox.innerHTML = `<div><strong>${escapeHtml(webAccountProfile.display_name || webAccountProfile.username || "")}</strong></div><div style="color:var(--gt-text-muted);margin-top:4px;">MMR 4D-120: <strong>${Math.round(webAccountProfile.mmr_4d_120 || 1000)}</strong></div>`;
+        const mmrMap = webAccountProfile.mmr || {};
+        const mmr4d120 = Math.round(mmrMap["4d-120"] ?? webAccountProfile.mmr_4d_120 ?? 1000);
+        const mmr4d60 = Math.round(mmrMap["4d-60"] ?? 1000);
+        const mmr8d60 = Math.round(mmrMap["8d-60"] ?? 1000);
+        const wins = Number(webAccountProfile.wins || 0);
+        const played = Number(webAccountProfile.matches_played || 0);
+        const streak = Number(webAccountProfile.current_streak || 0);
+        const bestStreak = Number(webAccountProfile.best_streak || 0);
+        const ksTier = webAccountProfile.kickstarter_tier || "";
+        const dc = webAccountProfile.daily_challenge || {};
+        const dcProg = Number(dc.progress || 0);
+        const dcTgt = Math.max(1, Number(dc.target || 3));
+        const dcPct = Math.min(100, Math.round((dcProg / dcTgt) * 100));
+        profBox.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <strong>${escapeHtml(webAccountProfile.display_name || webAccountProfile.username || "")}</strong>
+            ${ksTier ? `<span class="badge badge-official">${escapeHtml(ksTier)}</span>` : ""}
+          </div>
+          <div style="color:var(--gt-text-muted);margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;">
+            <span>4D-120: <strong style="color:var(--gt-gold);">${mmr4d120}</strong></span>
+            <span>4D-60: <strong>${mmr4d60}</strong></span>
+            <span>8D-60: <strong>${mmr8d60}</strong></span>
+          </div>
+          <div style="color:var(--gt-text-muted);margin-top:4px;font-size:0.82rem;">
+            ${escapeHtml(lang === "en" ? "Wins" : "Victorias")}: <strong>${wins}/${played}</strong> · ${escapeHtml(lang === "en" ? "Streak" : "Racha")}: <strong>${streak}</strong> (${escapeHtml(lang === "en" ? "Best" : "Máx")}: ${bestStreak})
+          </div>
+          <div style="margin-top:8px;">
+            <div style="font-size:0.8rem;color:var(--gt-cyan);display:flex;justify-content:space-between;">
+              <span>${escapeHtml(dc.title || (lang === "en" ? "Daily Challenge" : "Reto Diario UTC"))}</span>
+              <strong>${dcProg}/${dcTgt}</strong>
+            </div>
+            <div class="bar-wrap" style="margin-top:4px;"><div class="bar-fill" style="width:${dcPct}%"></div></div>
+          </div>
+        `;
       } catch (_e) {
         webAccountToken = ""; localStorage.removeItem("godotron_account_token"); boxOut.style.display = "flex"; boxIn.style.display = "none";
       }
@@ -1490,23 +2463,47 @@
       const a = document.createElement("a"); a.href = url; a.download = "godotron_gdpr_export.json"; a.click(); URL.revokeObjectURL(url);
     }
     async function webAccountLogout() {
-      if (webAccountToken) { try { await fetchApiWithFallback("/api/v1/accounts/logout", { method: "POST", headers: { "X-Account-Token": webAccountToken } }, 3000); } catch (_e) {} }
+      if (webAccountToken) { try { await fetchApiWithFallback("/api/v1/accounts/logout", { method: "POST", headers: { "X-Account-Token": webAccountToken } }, 3000); } catch (_e) { } }
       webAccountToken = ""; webAccountProfile = null; localStorage.removeItem("godotron_account_token");
       document.getElementById("acc-status").textContent = ""; refreshWebAccountUI();
     }
 
-    document.getElementById("servers-grid").addEventListener("click", (ev) => {
+    document.getElementById("servidores").addEventListener("click", (ev) => {
       const btn = ev.target.closest(".js-copy-endpoint");
-      if (!btn) return;
-      navigator.clipboard?.writeText(btn.dataset.endpoint || "");
-      const orig = btn.textContent; btn.textContent = t("copied"); setTimeout(() => { btn.textContent = orig; }, 1200);
+      if (btn) {
+        navigator.clipboard?.writeText(btn.dataset.endpoint || "");
+        const orig = btn.textContent; btn.textContent = t("copied"); setTimeout(() => { btn.textContent = orig; }, 1200);
+        return;
+      }
+      const shareBtn = ev.target.closest(".js-share-room");
+      if (shareBtn) {
+        const roomId = shareBtn.dataset.room || "";
+        const shareUrl = `${location.origin}${location.pathname}?room=${encodeURIComponent(roomId)}#servidores`;
+        navigator.clipboard?.writeText(shareUrl);
+        trackWebEvent("room_share_copy", { preset_id: roomId });
+        const orig = shareBtn.textContent; shareBtn.textContent = t("copied"); setTimeout(() => { shareBtn.textContent = orig; }, 1200);
+      }
     });
     window.addEventListener("scroll", () => {
       const btn = document.getElementById("back-top-btn");
       if (btn) btn.classList.toggle("visible", window.scrollY > 420);
     }, { passive: true });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape") { closeTrailer(); closeLegalModal(); closeAccountModal(); }
+    });
 
     applyFontTrio(localStorage.getItem("godotron_font_trio") || "trio1");
+    if ("IntersectionObserver" in window) {
+      const slideObs = new IntersectionObserver((entries, obs) => {
+        entries.forEach(ent => {
+          if (ent.isIntersecting) {
+            triggerSlideFx(ent.target);
+            obs.unobserve(ent.target);
+          }
+        });
+      }, { threshold: 0.14 });
+      document.querySelectorAll("#conectar .gt-slide-fx, #feedback .gt-slide-fx, #gallery-stage-frame").forEach(el => slideObs.observe(el));
+    }
     document.getElementById("footer-host").textContent = location.host || "godotron.com";
     initConsent();
     setLang(lang);
@@ -1515,5 +2512,10 @@
     refreshWebAccountUI();
     setInterval(loadServers, 5000);
   </script>
+  <script src="assets/community.js"></script>
+  <script>
+    if (window.GodotronGrowth) window.GodotronGrowth.renderCommunityLinks("community-links-strip", lang);
+  </script>
 </body>
+
 </html>

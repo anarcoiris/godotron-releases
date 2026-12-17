@@ -1,3 +1,62 @@
+# GODOTRON Robots Policy (Search Engines & AI Search/RAG Crawlers)
+# llms.txt: https://godotron.com/llms.txt
+# llms-full.txt: https://godotron.com/llms-full.txt
+
+User-agent: Googlebot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: Anthropic-AI
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /supervisor
+Disallow: /api/
+
 User-agent: *
 Allow: /
 Disallow: /supervisor

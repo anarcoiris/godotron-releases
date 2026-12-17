@@ -1,13 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://godotron.com/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://godotron.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://godotron.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://godotron.com/en.html" />
+  </url>
+  <url>
+    <loc>https://godotron.com/en.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://godotron.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://godotron.com/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://godotron.com/en.html" />
+  </url>
+  <url>
+    <loc>https://godotron.com/guide.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://godotron.com/changelog.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://godotron.com/design-system</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <priority>0.4</priority>
   </url>
 </urlset>

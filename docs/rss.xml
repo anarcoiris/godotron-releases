@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>GODOTRON — Open Beta Releases &amp; Changelog</title>
+    <link>https://godotron.com/changelog.html</link>
+    <description>Official Open Beta builds, netcode updates, and milestones for GODOTRON (Windows x64 &amp; Android).</description>
+    <language>es</language>
+    <lastBuildDate>Thu, 17 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <atom:link href="https://godotron.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GODOTRON v0.5.4-beta — Academia v2, Protocolo RPC Retrocompatible y Bots Variables</title>
+      <link>https://godotron.com/changelog.html#v0.5.4-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.4-beta</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Compilación Open Beta v0.5.4-beta con protocolo RPC v2/v1 retrocompatible PC/Android, Academia de Pilotos v2, 52 iconos SVG unificados, bots con nicks gamer y portal SEO/GEO actualizado.</description>
+    </item>
+    <item>
+      <title>GODOTRON v0.5.3-beta — 4 Cámaras TPV, 7 Vistas de Espectador y Firma Android V2/V3</title>
+      <link>https://godotron.com/changelog.html#v0.5.3-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.3-beta</guid>
+      <pubDate>Mon, 14 Dec 2026 21:37:00 +0000</pubDate>
+      <description>Compilación Open Beta v0.5.3-beta con 4 estilos de cámara en 3ª persona, 7 modos de espectador interactivos, controles táctiles mejorados, leaderboard MMR persistente, bots humanizados y APK firmada V2/V3.</description>
+    </item>
+    <item>
+      <title>GODOTRON v0.49.0-beta — Master Server HTTPS y Auto-Escalado 4D/8D</title>
+      <link>https://godotron.com/changelog.html#v0.49.0-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.49.0-beta</guid>
+      <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Soporte Master Server HTTPS (godotron.com), explorador de partidas en el Lobby y servidores oficiales con auto-escalado de réplicas.</description>
+    </item>
+    <item>
+      <title>GODOTRON v0.26.0-demo — Kickstarter Demo Pack (Win64)</title>
+      <link>https://godotron.com/changelog.html#v0.26.0-demo</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.26.0-demo</guid>
+      <pubDate>Sun, 01 Nov 2026 12:00:00 +0000</pubDate>
+      <description>Paquete ZIP portátil de demostración con manual de controles y perfiles gráficos.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es" data-font="trio1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía Táctica, Mecánicas y FAQ — GODOTRON Open Beta</title>
+  <meta name="description" content="Guía oficial de GODOTRON: cómo funciona el wall-grind, el frenado rubber continuo C1, las 4 variedades riemannianas, netcode 120 Hz, crossplay PC/Android y preguntas frecuentes." />
+  <link rel="canonical" href="https://godotron.com/guide.html" />
+  <link rel="alternate" type="application/rss+xml" title="GODOTRON Releases RSS" href="https://godotron.com/rss.xml" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="GODOTRON" />
+  <meta property="og:title" content="Guía Táctica, Mecánicas y FAQ — GODOTRON Open Beta" />
+  <meta property="og:description" content="Todo sobre wall-grind, rubber C1, variedades no-euclídeas, netcode 120 Hz y crossplay Windows/Android en GODOTRON." />
+  <meta property="og:url" content="https://godotron.com/guide.html" />
+  <meta property="og:image" content="https://godotron.com/media/og_godotron.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/godotron-theme.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "Guía Táctica, Mecánicas de Combate y Variedades Riemannianas en GODOTRON",
+        "url": "https://godotron.com/guide.html",
+        "inLanguage": "es",
+        "author": { "@type": "Person", "name": "Santiago Javier Espino Heredero" },
+        "about": { "@type": "VideoGame", "name": "GODOTRON", "url": "https://godotron.com/" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es GODOTRON y en qué se diferencia de Armagetron Advanced?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GODOTRON es un sucesor espiritual moderno de los combates de motos de luz clásicos como Armagetron Advanced, desarrollado en Godot 4 Forward+ (Vulkan). Conserva el frenado rubber continuo, el cierre en pasillos y el wall-grind, pero incorpora netcode autoritativo a 120 Hz con rollback, salto con estela flotante, 4 variedades geométricas no-euclídeas, bóveda celeste de astrofotografía real 360 grados y crossplay nativo entre Windows x64 y Android."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el wall-grind y el rubber continuo C1?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Al acercar tu moto de luz paralelamente a un muro de energía propio o rival sin chocar, acumulas aceleración táctica (wall-grind). Si estás a punto de impactar frontalmente contra un muro, el sistema de rubber continuo C1 aplica una desaceleración progresiva que te da milisegundos extra para ejecutar un giro limpio de 90 o 45 grados."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué son las 4 variedades riemannianas de GODOTRON?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Además de la arena euclídea plana clásica, GODOTRON permite competir sobre superficies curvas sin bordes con transporte paralelo: Toroide T2, Silla Hiperbólica y Silla de Mono."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Es gratis jugar a GODOTRON y hay crossplay PC/Android?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, la Open Beta actual (v0.5.3-beta) es gratuita para Windows x64 y Android APK con crossplay online sobre ENet UDP, cuentas sincronizadas web-lobby, reto diario UTC y ranking MMR."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--gt-font-body); background: var(--gt-bg-deep); color: var(--gt-text); line-height: 1.62; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--gt-border); margin-bottom: 28px; }
+    .brand { font-family: var(--gt-font-display); font-size: 1.25rem; font-weight: 700; letter-spacing: 0.12em; color: #fff; text-decoration: none; }
+    .nav-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 9px 16px; border-radius: 3px; text-decoration: none; font-weight: 700; font-size: 0.88rem; border: 1px solid var(--gt-border-hi); background: var(--gt-bg-card-alt); color: var(--gt-text); }
+    .btn-primary { background: var(--gt-cyan); color: #02101d; border-color: transparent; }
+    h1 { font-family: var(--gt-font-display); font-size: clamp(1.7rem, 3.6vw, 2.5rem); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 10px; }
+    h2 { font-family: var(--gt-font-display); font-size: 1.25rem; color: var(--gt-cyan); margin: 30px 0 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    h3 { font-family: var(--gt-font-display); font-size: 1.02rem; color: var(--gt-mint); margin-bottom: 6px; }
+    p, li { color: #d5e6f8; font-size: 0.96rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin-top: 14px; }
+    .card { background: var(--gt-bg-card); border: 1px solid var(--gt-border); border-radius: 4px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.9rem; background: var(--gt-bg-card); border: 1px solid var(--gt-border); }
+    th, td { padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.08); text-align: left; }
+    th { color: var(--gt-cyan); font-family: var(--gt-font-mono); font-size: 0.8rem; text-transform: uppercase; background: var(--gt-cyan-soft); }
+    code { font-family: var(--gt-font-mono); color: var(--gt-cyan); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--gt-border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--gt-text-muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="gt-grid-bg"></div>
+  <main class="wrap">
+    <header>
+      <a class="brand" href="index.html">GODOTRON · GUÍA TÁCTICA</a>
+      <nav class="nav-actions">
+        <a class="btn" href="index.html"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-back"></use></svg> Portal ES</a>
+        <a class="btn" href="en.html">English</a>
+        <a class="btn" href="changelog.html">Changelog</a>
+        <a class="btn btn-primary" href="index.html#descargas"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg> Descargar Beta</a>
+      </nav>
+    </header>
+
+    <section class="card gt-chamfer gt-lw-frame">
+      <h1>Guía Táctica, Netcode 120 Hz y Preguntas Frecuentes</h1>
+      <p>
+        <strong>GODOTRON</strong> es un simulador competitivo gratuito de combate con motos de luz en primera y tercera persona para <strong>Windows x64</strong> y <strong>Android</strong>. Construido en <strong>Godot 4 Forward+ (Vulkan)</strong>, recoge el legado competitivo de <em>Armagetron Advanced</em> y lo amplía con simulación autoritativa a 120 Hz, muros Dual-Mesh sin pausas de recolector de basura, variedades riemannianas sin bordes y bóveda celeste de astrofotografía real en 360 grados.
+      </p>
+    </section>
+
+    <h2>1. Mecánicas Competitivas Clave</h2>
+    <div class="grid">
+      <article class="card gt-lw-frame">
+        <h3>Wall-Grind (Aceleración en Muro)</h3>
+        <p>Circular en paralelo a milímetros de una estela energética propia o rival transfiere impulso cinético adicional con chispas dinámicas en tiempo real. Dominar el roce en pasillos estrechos decide quién cierra primero la trayectoria.</p>
+      </article>
+      <article class="card gt-lw-frame">
+        <h3>Rubber Continuo C1 (Estilo Armagetron)</h3>
+        <p>Al aproximarte frontalmente a un muro, el cojín de rubber comprime la velocidad de forma continua y determinista (<code>WallGrinder</code> + <code>MatchSimulation</code>), permitiendo giros milimétricos de 90 o 45 grados antes del impacto fatal.</p>
+      </article>
+      <article class="card gt-lw-frame">
+        <h3>Salto Táctico y Estela Flotante</h3>
+        <p>Ejecuta un salto parabólico sobre barreras bajas manteniendo la proyección de muro flotante en el aire para tender trampas verticales en combates cerrados.</p>
+      </article>
+    </div>
+
+    <h2>2. Modos Oficiales y Variedades Riemannianas</h2>
+    <table>
+      <thead>
+        <tr><th>Preset / Modo</th><th>Simulación</th><th>Ejes</th><th>Superficie y Particularidad</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>official-4d-120</code></td><td>120 Hz Autoritativo</td><td>4 direcciones (90 grados)</td><td>Arena euclídea competitiva con predicción y rollback local.</td></tr>
+        <tr><td><code>official-4d-60-voronoi</code></td><td>60 Hz Autoritativo</td><td>4 direcciones (90 grados)</td><td>IA espacial Voronoi táctica y bots humanizados.</td></tr>
+        <tr><td><code>official-8d-60</code></td><td>60 Hz Autoritativo</td><td>8 direcciones (45 grados)</td><td>Cortes diagonales rápidos en arena amplia de 360 m.</td></tr>
+        <tr><td>Variedades Lab (Manifolds)</td><td>60 Hz Geodésico</td><td>4 / 8 direcciones</td><td>Euclídeo, Toroide T2, Silla Hiperbólica y Silla de Mono con transporte paralelo.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Preguntas Frecuentes (FAQ) · English Summary</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>¿En qué se diferencia GODOTRON de Armagetron Advanced?</h3>
+        <p>Mantiene la pureza táctica de los giros discretos, el rubber y el grind de muro, pero sustituye el motor clásico por Godot 4 Vulkan (asfalto PBR mojado, cielo real 360 grados con nebulosas M16/M42/M17 y fase lunar real), netcode 120 Hz con rollback, salto, variedades curvas y crossplay directo PC + Android.</p>
+      </article>
+      <article class="card">
+        <h3>¿Cómo verifico Windows SmartScreen o la APK Android?</h3>
+        <p>La Beta Abierta es comunitaria y gratuita sin certificado comercial EV de pago. Verifica siempre el hash <code>SHA-256</code> publicado en cada tarjeta de descarga y en GitHub Releases (<code>anarcoiris/godotron-releases</code>). La APK está firmada en release (V1/V2/V3).</p>
+      </article>
+      <article class="card">
+        <h3>¿Cómo funcionan el Ranking MMR, las Rachas y el Reto Diario?</h3>
+        <p>Crea tu Cuenta Piloto en la web o en el Lobby del juego (<code>CUENTA / KS</code>). Tu puntuación MMR independiente para <code>4d-120</code>, <code>4d-60</code> y <code>8d-60</code>, victorias, rachas y progreso del reto diario UTC se sincronizan en SQLite y se muestran en el portal.</p>
+      </article>
+      <article class="card">
+        <h3>Quick English Overview (For Global Players &amp; Search)</h3>
+        <p>GODOTRON is a free 120 Hz multiplayer light-cycle combat arena for Windows x64 and Android. Features authoritative rollback netcode, continuous C1 rubber braking, wall-grinding, tactical jumping, non-Euclidean Riemannian manifolds, and persistent MMR leaderboards. See the <a href="en.html" style="color:var(--gt-cyan);">full English portal here</a>.</p>
+      </article>
+    </div>
+
+    <footer>
+      <span>GODOTRON · <a href="llms.txt" style="color:var(--gt-cyan);">llms.txt</a> · <a href="rss.xml" style="color:var(--gt-cyan);">RSS</a> · <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);">contacto@godotron.com</a></span>
+      <span id="guide-community" style="display:flex;gap:8px;flex-wrap:wrap;"></span>
+    </footer>
+  </main>
+  <script src="assets/community.js"></script>
+  <script>
+    if (window.GodotronGrowth) window.GodotronGrowth.renderCommunityLinks("guide-community", "es");
+  </script>
+</body>
+</html>

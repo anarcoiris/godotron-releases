@@ -1,0 +1,19 @@
+# GODOTRON
+
+> Free-to-play 120 Hz kinetic light-cycle combat arena for Windows x64 and Android, built in Godot 4 Forward+ (Vulkan). Spiritual successor to Armagetron Advanced with authoritative rollback netcode, Dual-Mesh energy walls, continuous wall-grind / rubber physics, 4 Riemannian manifolds, and 360-degree deep-sky astrophotography.
+
+## Key Pages
+- [Official Portal (Spanish)](https://godotron.com/): Live multiplayer rooms, MMR leaderboard, visual showcase, verified Open Beta downloads (v0.5.4-beta), and Pilot Account sync.
+- [Official Portal (English)](https://godotron.com/en.html): Full English landing page with live server status, crossplay downloads, and FAQ.
+- [Tactical Guide & FAQ](https://godotron.com/guide.html): Detailed mechanics reference covering wall-grind speed boosts, C1 continuous rubber braking, jumping with floating light walls, 120 Hz vs 60 Hz rooms, and non-Euclidean Riemannian manifolds.
+- [Changelog & Releases](https://godotron.com/changelog.html): Release history, SHA-256 verification hashes, and Open Beta milestones.
+- [RSS Release Feed](https://godotron.com/rss.xml): Machine-readable release updates.
+- [Design System](https://godotron.com/design-system): Shared HUD tokens and 66 custom SVG vector icons.
+
+## Complete Knowledge Base for LLMs
+- [Full Technical Reference (llms-full.txt)](https://godotron.com/llms-full.txt): Extended factual specification, mechanics breakdown, Armagetron comparison, and troubleshooting FAQ.
+
+## Official Distribution & Community
+- [GitHub Releases Mirror](https://github.com/anarcoiris/godotron-releases): Official verified binaries (`Godotron_v0.5.4-beta_Win64.zip` and `Godotron_v0.5.4-beta.apk`) and 24/7 static mirror (`https://anarcoiris.github.io/godotron-releases/`).
+- [Kickstarter Campaign Page](https://www.kickstarter.com/projects/anarcoiris/godotron): Project campaign and founder rewards.
+- Contact: contacto@godotron.com (non-commercial community project by Santiago Javier Espino Heredero).

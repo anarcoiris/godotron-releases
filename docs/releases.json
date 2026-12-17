@@ -1,47 +1,47 @@
 {
-  "latest_version": "0.5.3-beta",
-  "min_compatible_version": "0.27.0",
+  "latest_version": "0.5.4-beta",
+  "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.3-beta — Múltiples cámaras en 3ª persona (Dinámica, Acción Baja, Táctica Alta, Cenital), 7 vistas de espectador clicables en HUD, controles táctiles y firma Android V2/V3.",
-  "generated_at_utc": "2026-12-17T17:32:37Z",
+  "beta_banner": "BETA ABIERTA v0.5.4-beta — Academia v2 sobre escena real, retrocompatibilidad RPC online, bots variables con nicks gamer y portal táctico 20 puntos.",
+  "generated_at_utc": "2026-12-17T19:36:21Z",
   "downloads": [
     {
-      "id": "win64-v0.5.3-beta",
-      "version": "0.5.3-beta",
-      "title": "Godotron Open Beta (v0.5.3-beta)",
+      "id": "win64-v0.5.4-beta",
+      "version": "0.5.4-beta",
+      "title": "Godotron Open Beta (v0.5.4-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "description": "Compilación v0.5.3-beta con 4 cámaras en 3ª persona para jugador, 7 vistas de espectador interactivas en HUD, controles táctiles actualizados, leaderboard MMR y bots humanizados.",
+      "description": "Compilación v0.5.4-beta con protocolo RPC v2/v1 compatible, Academia de Pilotos v2, 52 iconos SVG unificados, leaderboard MMR y bots con nicks gamer.",
       "changelog": [
-        "4 estilos de cámara 3ª persona para jugador ([C] / Menú Piloto / Táctil): Dinámica, Acción Baja, Táctica Alta y Cenital Grid con zoom rueda",
-        "7 modos de cámara espectador (Cinemático, Persecución, Acción Baja, Táctica Alta, Cenital, 1ª Persona y Orbital Libre) con píldoras clicables y teclas [1..7]",
-        "Cámara 3ª persona sin tirones, controles táctiles ocultos por defecto en PC, higiene AudioServer/WASAPI y HUD sin solapamientos"
+        "Sincronización online reforzada para móviles y PC: protocolo RPC retrocompatible, timeout arena 15s y auto-desbloqueo de ronda",
+        "Academia de Pilotos v2 sobre ArenaManager real, 52 iconos vectoriales SVG y purga completa AP-25",
+        "Población variable de bots (0..5 por sala, 3..10 constantes) con nicks gamer y 80% en variedad geométrica plana"
       ],
-      "filename": "Godotron_v0.5.3-beta.exe",
-      "size_mb": 298.2,
-      "sha256_short": "b52072be4b16",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta_Win64.zip",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta_Win64.zip"
+      "filename": "Godotron_v0.5.4-beta_Win64.zip",
+      "size_mb": 175.6,
+      "sha256_short": "20c2a167b921",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta_Win64.zip",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta_Win64.zip"
     },
     {
       "id": "android-apk",
-      "version": "0.5.3-beta",
-      "title": "Godotron Android Crossplay (v0.5.3-beta)",
+      "version": "0.5.4-beta",
+      "title": "Godotron Android Crossplay (v0.5.4-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "description": "APK v0.5.3-beta firmada en modo release (V1/V2/V3) para Android con 4 modos TPV, 7 vistas de espectador táctiles, botón ESTILO/PILOTO y crossplay ENet.",
+      "description": "APK v0.5.4-beta firmada en modo release (V2/V3) para Android con sincronización de carga lenta corregida, controles táctiles y crossplay ENet.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3) y arquitectura arm64-v8a / armeabi-v7a / x86_64",
-        "Nuevas cámaras 3ª persona de jugador y espectador accesibles en TopBar (CAM / ESTILO) y barra interactiva superior",
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 9)",
+        "Alineación completa de RPCs y carga asíncrona en Arena para evitar motos estáticas o choques fantasma en móvil",
         "Cuentas Kickstarter, MMR/racha/reto diario y explorador de salas oficiales en https://godotron.com"
       ],
-      "filename": "Godotron_v0.5.3-beta.apk",
-      "size_mb": 265.1,
-      "sha256_short": "d687cea5f380",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta.apk",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.2b-beta/Godotron_v0.5.2b-beta.apk"
+      "filename": "Godotron_v0.5.4-beta.apk",
+      "size_mb": 251.6,
+      "sha256_short": "5b9332fb4e6a",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta.apk",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.4-beta/Godotron_v0.5.4-beta.apk"
     },
     {
       "id": "win64-v0.49-beta",

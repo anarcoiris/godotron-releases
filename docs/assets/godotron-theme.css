@@ -110,6 +110,133 @@
   mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.92), transparent 90%);
 }
 
+/* ==========================================================================
+   EFECTOS DERIVADOS DE SHADERS (UltraLightTrail + WallSpark + Vapor Térmico)
+   Solo transform/opacity en GPU para mantener ligereza en móvil y PC.
+   ========================================================================== */
+
+/* Marco de Muro de Luz (Rieles de confinamiento top/bottom + pulso surge) */
+.gt-lw-frame {
+  position: relative;
+  overflow: hidden;
+  border-color: var(--gt-border);
+  box-shadow:
+    inset 0 2px 0 rgba(13, 230, 255, 0.72),
+    inset 0 -2px 0 rgba(13, 230, 255, 0.56),
+    0 0 22px rgba(13, 230, 255, 0.12);
+}
+.card-featured.gt-lw-frame {
+  box-shadow:
+    inset 0 2px 0 rgba(51, 245, 148, 0.80),
+    inset 0 -2px 0 rgba(13, 230, 255, 0.58),
+    0 0 24px rgba(51, 245, 148, 0.14);
+}
+.gt-lw-frame::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38%;
+  height: 2px;
+  pointer-events: none;
+  z-index: 3;
+  background: linear-gradient(90deg, transparent, rgba(255, 250, 235, 0.92), rgba(13, 230, 255, 0.85), transparent);
+  transform: translate3d(-110%, 0, 0);
+  animation: gt-rail-surge 7.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+.gt-lw-frame::after {
+  content: "";
+  position: absolute;
+  inset: 2px 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.22;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(13, 230, 255, 0.08) 0px,
+    rgba(13, 230, 255, 0.08) 1px,
+    transparent 1px,
+    transparent 6px
+  );
+}
+.gt-lw-frame > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Capa de chispas (WallSparkEffect) y vapor térmico (Boiling Mist / HeatHaze) para slides */
+.gt-slide-fx {
+  position: relative;
+  overflow: hidden;
+}
+.gt-vapor-layer,
+.gt-spark-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+.gt-vapor-layer {
+  background:
+    radial-gradient(ellipse 46% 32% at 28% 82%, rgba(165, 236, 255, 0.22), transparent 72%),
+    radial-gradient(ellipse 38% 26% at 62% 76%, rgba(13, 230, 255, 0.16), transparent 70%);
+  filter: blur(4px);
+}
+.gt-spark-layer {
+  background-image:
+    linear-gradient(96deg, transparent 0%, rgba(255, 214, 51, 0.95) 45%, rgba(255, 115, 21, 0.85) 65%, transparent 100%),
+    linear-gradient(92deg, transparent 0%, rgba(13, 230, 255, 0.92) 50%, rgba(255, 250, 235, 0.95) 70%, transparent 100%),
+    linear-gradient(88deg, transparent 0%, rgba(255, 214, 51, 0.85) 55%, transparent 100%);
+  background-size: 56px 2px, 42px 1.5px, 28px 1.5px;
+  background-position: 12% 94%, 38% 88%, 22% 91%;
+  background-repeat: no-repeat;
+}
+
+.is-sliding {
+  animation: gt-card-enter 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: calc(var(--gt-stagger, 0) * 55ms);
+}
+.is-sliding > .gt-vapor-layer {
+  animation: gt-vapor-sweep 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--gt-stagger, 0) * 55ms);
+}
+.is-sliding > .gt-spark-layer {
+  animation: gt-spark-streak 0.52s cubic-bezier(0.12, 0.8, 0.25, 1) both;
+  animation-delay: calc(var(--gt-stagger, 0) * 55ms);
+}
+
+@media (hover: hover) {
+  .card.gt-slide-fx:hover > .gt-spark-layer {
+    animation: gt-spark-streak 0.48s cubic-bezier(0.12, 0.8, 0.25, 1) 1;
+  }
+  .card.gt-slide-fx:hover > .gt-vapor-layer {
+    animation: gt-vapor-sweep 0.68s cubic-bezier(0.16, 1, 0.3, 1) 1;
+  }
+}
+
+@keyframes gt-rail-surge {
+  0%, 55% { transform: translate3d(-120%, 0, 0); opacity: 0; }
+  62% { opacity: 0.9; }
+  92% { transform: translate3d(320%, 0, 0); opacity: 0.75; }
+  100% { transform: translate3d(340%, 0, 0); opacity: 0; }
+}
+@keyframes gt-card-enter {
+  0% { opacity: 0.01; transform: translate3d(16px, 8px, 0); }
+  100% { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes gt-vapor-sweep {
+  0% { opacity: 0; transform: translate3d(-26%, 6px, 0) scaleX(0.92); }
+  32% { opacity: 0.82; }
+  100% { opacity: 0; transform: translate3d(34%, -10px, 0) scaleX(1.12); }
+}
+@keyframes gt-spark-streak {
+  0% { opacity: 0; transform: translate3d(-28%, 2px, 0); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translate3d(118%, -4px, 0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
   *, *::before, *::after {

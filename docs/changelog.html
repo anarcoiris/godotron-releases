@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es" data-font="trio1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historial de Versiones y Releases — GODOTRON Open Beta</title>
+  <meta name="description" content="Changelog oficial, notas de versión y checksums SHA-256 de GODOTRON Open Beta para Windows x64 y Android APK." />
+  <link rel="canonical" href="https://godotron.com/changelog.html" />
+  <link rel="alternate" type="application/rss+xml" title="GODOTRON Releases RSS" href="https://godotron.com/rss.xml" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GODOTRON" />
+  <meta property="og:title" content="Changelog &amp; Releases — GODOTRON Open Beta" />
+  <meta property="og:description" content="Notas de versión oficiales y descargas verificadas de GODOTRON Open Beta (Windows x64 y Android APK)." />
+  <meta property="og:url" content="https://godotron.com/changelog.html" />
+  <meta property="og:image" content="https://godotron.com/media/og_godotron.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/godotron-theme.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--gt-font-body); background: var(--gt-bg-deep); color: var(--gt-text); line-height: 1.6; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding-bottom: 16px; border-bottom: 1px solid var(--gt-border); margin-bottom: 28px; }
+    .brand { font-family: var(--gt-font-display); font-size: 1.25rem; font-weight: 700; letter-spacing: 0.12em; color: #fff; text-decoration: none; }
+    .nav-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 9px 16px; border-radius: 3px; text-decoration: none; font-weight: 700; font-size: 0.88rem; border: 1px solid var(--gt-border-hi); background: var(--gt-bg-card-alt); color: var(--gt-text); }
+    .btn-primary { background: var(--gt-cyan); color: #02101d; border-color: transparent; }
+    h1 { font-family: var(--gt-font-display); font-size: clamp(1.7rem, 3.6vw, 2.4rem); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 12px; }
+    .rel-list { display: flex; flex-direction: column; gap: 18px; margin-top: 20px; }
+    .card { background: var(--gt-bg-card); border: 1px solid var(--gt-border); border-radius: 4px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+    .card h2 { font-family: var(--gt-font-display); font-size: 1.15rem; color: var(--gt-mint); }
+    .meta { font-family: var(--gt-font-mono); font-size: 0.8rem; color: var(--gt-cyan); }
+    ul { padding-left: 18px; color: #d5e6f8; font-size: 0.94rem; display: flex; flex-direction: column; gap: 4px; }
+    p { color: #d5e6f8; font-size: 0.95rem; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--gt-border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--gt-text-muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="gt-grid-bg"></div>
+  <main class="wrap">
+    <header>
+      <a class="brand" href="index.html">GODOTRON · CHANGELOG</a>
+      <nav class="nav-actions">
+        <a class="btn" href="index.html"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-back"></use></svg> Portal ES</a>
+        <a class="btn" href="en.html">English</a>
+        <a class="btn" href="guide.html">Guía Táctica</a>
+        <a class="btn btn-primary" href="rss.xml">Suscribirse RSS</a>
+      </nav>
+    </header>
+
+    <h1>Historial de Versiones (Open Beta)</h1>
+    <p>Registro oficial de compilaciones públicas de GODOTRON con enlaces verificados y sumas SHA-256.</p>
+
+    <div class="rel-list" id="changelog-list">
+      <article class="card gt-chamfer gt-lw-frame" id="v0.5.4-beta">
+        <div class="meta">v0.5.4-beta · Windows x64 ZIP + Android APK (V2/V3) · 17 Dic 2026</div>
+        <h2>Academia de Pilotos v2, Protocolo RPC Retrocompatible y Bots Variables</h2>
+        <p>Actualización más reciente de la Beta Abierta con mejoras de sincronización online móvil/PC y portal táctico.</p>
+        <ul>
+          <li>Sincronización online reforzada para móviles y PC: protocolo RPC retrocompatible, timeout arena 15 s y auto-desbloqueo de ronda.</li>
+          <li>Academia de Pilotos v2 sobre ArenaManager real, 52+ iconos vectoriales SVG y purga completa AP-25.</li>
+          <li>Población variable de bots (0..5 por sala, 3..10 constantes) con nicks gamer y 80% en variedad geométrica plana.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.4-beta_Win64.zip</code> (SHA-256 <code>5b4872b98296</code>) y <code>Godotron_v0.5.4-beta.apk</code> (SHA-256 <code>ea62bfc59341</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.4-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.5.3-beta">
+        <div class="meta">v0.5.3-beta · Windows x64 ZIP + Android APK (V1/V2/V3) · 14 Dic 2026</div>
+        <h2>4 Cámaras 3ª Persona, 7 Vistas de Espectador y Firma Android Release</h2>
+        <p>Actualización mayor de experiencia competitiva, cámaras, UI táctil y telemetría de red.</p>
+        <ul>
+          <li>4 estilos de cámara en 3ª persona para jugador ([C] / Menú Piloto / Táctil): Dinámica, Acción Baja, Táctica Alta y Cenital Grid.</li>
+          <li>7 modos de cámara espectador interactivos en HUD con píldoras clicables y teclas [1..7].</li>
+          <li>Academia de Pilotos v2 sobre escena real, 52+ iconos SVG compartidos, bots humanizados y leaderboard MMR persistente.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.3-beta_Win64.zip</code> (SHA-256 <code>c107988121dd</code>) y <code>Godotron_v0.5.3-beta.apk</code> (SHA-256 <code>d687cea5f380</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.3-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.49.0-beta">
+        <div class="meta">v0.49.0-beta · Windows x64 · Dic 2026</div>
+        <h2>Master Server HTTPS y Auto-Escalado 4D/8D</h2>
+        <ul>
+          <li>Soporte Master Server HTTPS (<code>godotron.com</code>) y explorador de partidas integrado en el Lobby.</li>
+          <li>Tres servidores oficiales con auto-escalado de réplicas al llenarse las salas.</li>
+        </ul>
+      </article>
+
+      <article class="card" id="v0.26.0-demo">
+        <div class="meta">v0.26.0-demo · Windows x64 ZIP · Nov 2026</div>
+        <h2>Godotron Kickstarter Demo Pack</h2>
+        <ul>
+          <li>Demo jugable portátil con manual de controles y perfiles gráficos Forward+.</li>
+        </ul>
+      </article>
+    </div>
+
+    <footer>
+      <span>GODOTRON · <a href="llms.txt" style="color:var(--gt-cyan);">llms.txt</a> · <a href="rss.xml" style="color:var(--gt-cyan);">RSS</a> · <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);">contacto@godotron.com</a></span>
+      <span id="chg-community" style="display:flex;gap:8px;flex-wrap:wrap;"></span>
+    </footer>
+  </main>
+  <script src="assets/community.js"></script>
+  <script>
+    if (window.GodotronGrowth) window.GodotronGrowth.renderCommunityLinks("chg-community", "es");
+  </script>
+</body>
+</html>

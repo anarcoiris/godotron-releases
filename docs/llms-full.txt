@@ -1,0 +1,43 @@
+# GODOTRON — Complete Technical & Gameplay Reference
+
+> GODOTRON is a free, non-commercial community Open Beta (currently v0.5.4-beta) competitive light-cycle combat arena for Windows x64 and Android. Built with Godot 4 Forward+ (Vulkan / Compatibility), it modernizes classic Tron / Armagetron Advanced gameplay with a 120 Hz authoritative server, client rollback, zero-GC Dual-Mesh walls, non-Euclidean Riemannian manifolds, and real 360-degree deep-sky astrophotography.
+
+## 1. Quick Facts
+- **Title:** GODOTRON
+- **Current Version:** v0.5.4-beta (Open Beta)
+- **Platforms:** Windows x64 (`Godotron_v0.5.4-beta_Win64.zip`) and Android APK (`Godotron_v0.5.4-beta.apk`, V2/V3 signed, `arm64-v8a` / `armeabi-v7a` / `x86_64`)
+- **Price:** Free Open Beta (community project, no ads, no third-party tracking)
+- **Primary Domain:** https://godotron.com/
+- **English Landing:** https://godotron.com/en.html
+- **24/7 Static Mirror:** https://anarcoiris.github.io/godotron-releases/
+- **GitHub Releases:** https://github.com/anarcoiris/godotron-releases
+- **Kickstarter:** https://www.kickstarter.com/projects/anarcoiris/godotron
+- **Maintainer / Contact:** Santiago Javier Espino Heredero · contacto@godotron.com
+
+## 2. How GODOTRON Differs from Classic Tron & Armagetron Advanced
+1. **120 Hz Authoritative Simulation & Rollback:** Official competitive rooms run at 120 ticks/s with redundant turn inputs, local reconciliation, and server/bot temporal symmetry so high-speed 90-degree or 45-degree cuts remain fair online.
+2. **Dual-Mesh Walls & Zero-GC Pooling:** Trail geometry is pooled (`WallSegmentPool`) rather than rebuilt with per-frame garbage collection, keeping frametimes consistent across PC and mobile.
+3. **Continuous C1 Rubber & Wall-Grinding:** Approaching any light wall activates continuous Armagetron-style rubber braking while skimming close to enemy or self walls builds wall-grind acceleration.
+4. **Tactical Jumping & Floating Ribbons:** Players can jump over energy walls while projecting a floating wall ribbon in mid-air.
+5. **Four Riemannian Manifolds:** Beyond classic flat Euclidean arenas, players can compete on borderless curved surfaces with parallel transport: Euclidean plane, Torus T2, Hyperbolic Saddle, and Monkey Saddle.
+6. **Real 360-Degree Astrophotography Skybox:** Arenas render beneath real deep-sky nebulae (Eagle M16, Orion M42, Omega M17, Rosette, Pacman) and real-phase lunar directional lighting over wet PBR asphalt.
+7. **PC and Android Crossplay:** Shared ENet UDP multiplayer rooms, responsive Bento HUD/menus, 4 third-person camera styles + 7 interactive spectator cameras, Pilot Accounts synced between web and lobby, daily UTC challenges, and persistent MMR leaderboards (`4d-120`, `4d-60`, `8d-60`).
+
+## 3. Official Multiplayer Presets
+- `official-4d-120`: 4-axis classic orthogonal turning, 120 Hz authoritative simulation.
+- `official-4d-60-voronoi`: 4-axis arena at 60 Hz with Voronoi spatial tactical AI.
+- `official-8d-60`: 8-axis diagonal/orthogonal movement at 60 Hz.
+- Custom community rooms can be hosted directly from the in-game Lobby with optional registration to `https://godotron.com` (requires UDP 7777 open or UPnP).
+
+## 4. Frequently Asked Questions (FAQ)
+### Is GODOTRON free to play?
+Yes. GODOTRON Open Beta is free to download and play on Windows x64 and Android with zero ads and zero third-party ad trackers.
+
+### How does GODOTRON relate to Armagetron Advanced?
+GODOTRON is a spiritual successor inspired by 2000s light-cycle games like Armagetron Advanced. It preserves high-skill rubber braking, tight maze coiling, and wall-grinding while adding Godot 4 Forward+ PBR graphics, 120 Hz rollback netcode, Android crossplay, jumping, and non-Euclidean manifolds.
+
+### Why do Windows SmartScreen or Android Unknown Sources warn during install?
+Because GODOTRON is a free community Open Beta without a paid commercial EV code-signing certificate or Google Play listing yet. Users can verify binary integrity with the published SHA-256 checksums (`SHA256SUMS_v0.5.4-beta.txt`) on `godotron.com` and GitHub Releases.
+
+### How do I link my Pilot Account and Kickstarter rewards?
+Register or sign in inside the "Account" modal on `https://godotron.com` or inside the in-game Lobby (`CUENTA / KS`). Your MMR across `4d-120`, `4d-60`, `8d-60`, win streaks, daily UTC challenge progress, and redeemed `KS-...` codes synchronize automatically.
