@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GODOTRON — Open Beta v0.5.6 · 120 Hz Light-Cycle Arena (PC &amp; Android)</title>
+  <title>GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena (PC &amp; Android)</title>
   <meta name="theme-color" content="#03050a" />
   <link rel="canonical" href="https://godotron.com/en.html" />
   <link rel="alternate" hreflang="es" href="https://godotron.com/" />
@@ -15,14 +15,14 @@
   <meta name="description" content="Free 120 Hz multiplayer light-cycle combat arena for Windows x64 and Android. Built in Godot 4 Forward+ with Dual-Mesh walls, wall-grind, C1 rubber, non-Euclidean manifolds, and real 360-degree astrophotography." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GODOTRON" />
-  <meta property="og:title" content="GODOTRON — Open Beta v0.5.6 · 120 Hz Light-Cycle Arena" />
+  <meta property="og:title" content="GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena" />
   <meta property="og:description" content="Compete online at 120 Hz across Euclidean and non-Euclidean arenas beneath real 360-degree deep-sky astrophotography. Free Open Beta for Windows &amp; Android." />
   <meta property="og:url" content="https://godotron.com/en.html" />
   <meta property="og:image" content="https://godotron.com/media/og_godotron.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.6 · 120 Hz Light-Cycle Arena" />
+  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena" />
   <meta name="twitter:image" content="https://godotron.com/media/og_godotron.jpg" />
   <link rel="stylesheet" href="assets/fonts.css" />
   <link rel="stylesheet" href="assets/godotron-theme.css" />
@@ -57,7 +57,7 @@
         "gamePlatform": ["Windows PC", "Android"],
         "operatingSystem": ["Windows 10/11 x64", "Android"],
         "playMode": ["MultiPlayer", "SinglePlayer", "CrossPlatform"],
-        "softwareVersion": "0.5.6-beta",
+        "softwareVersion": "0.5.7-beta",
         "author": { "@type": "Person", "name": "Santiago Javier Espino Heredero" },
         "offers": {
           "@type": "Offer",
@@ -91,7 +91,7 @@
             "name": "Is GODOTRON Open Beta free on Windows and Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. GODOTRON Open Beta v0.5.6-beta is 100% free with zero ads and zero third-party ad trackers. Both Windows x64 ZIP and V2/V3 signed Android APK builds include SHA-256 checksums."
+              "text": "Yes. GODOTRON Open Beta v0.5.7-beta is 100% free with zero ads and zero third-party ad trackers. Both Windows x64 ZIP and V2/V3 signed Android APK builds include SHA-256 checksums."
             }
           },
           {
@@ -225,7 +225,7 @@
           <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3"/>
         </svg>
         <span class="brand">GODOTRON</span>
-        <span class="version-chip" id="nav-version">v0.5.6-beta</span>
+        <span class="version-chip" id="nav-version">v0.5.7-beta</span>
       </a>
       <div class="nav-right">
         <nav class="desktop-nav">
@@ -290,7 +290,7 @@
           <div class="stat-box"><div class="stat-val" id="stat-servers">-</div><div class="stat-lbl">Active Servers</div></div>
           <div class="stat-box"><div class="stat-val" id="stat-pilots">-</div><div class="stat-lbl">Pilots Online</div></div>
           <div class="stat-box"><div class="stat-val">120 Hz</div><div class="stat-lbl">Authoritative Tick</div></div>
-          <div class="stat-box"><div class="stat-val" id="stat-version">v0.5.6</div><div class="stat-lbl">Current Beta Build</div></div>
+          <div class="stat-box"><div class="stat-val" id="stat-version">v0.5.7</div><div class="stat-lbl">Current Beta Build</div></div>
         </div>
         <div class="endpoint-row">
           <code id="master-endpoint-display">https://godotron.com</code>
@@ -386,7 +386,7 @@
         <div>
           <div class="sec-kicker">VERIFIED OFFICIAL BUILDS</div>
           <h2>DOWNLOAD GODOTRON</h2>
-          <p class="sec-sub" id="version-summary">Current Open Beta: v0.5.6-beta</p>
+          <p class="sec-sub" id="version-summary">Current Open Beta: v0.5.7-beta</p>
         </div>
       </div>
       <div id="downloads-grid" class="grid-cards"></div>
@@ -572,7 +572,7 @@
     }
 
     async function loadDownloads() {
-      let items = [], ver = "0.5.6-beta";
+      let items = [], ver = "0.5.7-beta";
       try {
         const [vRes, dRes] = await Promise.all([fetch(`${API_BASE}/api/v1/version`), fetch(`${API_BASE}/api/v1/downloads`)]);
         if (!vRes.ok || !dRes.ok) throw new Error("api");

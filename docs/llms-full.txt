@@ -1,11 +1,11 @@
 # GODOTRON — Complete Technical & Gameplay Reference
 
-> GODOTRON is a free, non-commercial community Open Beta (currently v0.5.6-beta) competitive light-cycle combat arena for Windows x64 and Android. Built with Godot 4 Forward+ (Vulkan / Compatibility), it modernizes classic Tron / Armagetron Advanced gameplay with a 120 Hz authoritative server, client rollback, zero-GC Dual-Mesh walls, non-Euclidean Riemannian manifolds, and real 360-degree deep-sky astrophotography.
+> GODOTRON is a free, non-commercial community Open Beta (currently v0.5.7-beta) competitive light-cycle combat arena for Windows x64 and Android. Built with Godot 4 Forward+ (Vulkan / Compatibility), it modernizes classic Tron / Armagetron Advanced gameplay with a 120 Hz authoritative server, client rollback, zero-GC Dual-Mesh walls, non-Euclidean Riemannian manifolds, and real 360-degree deep-sky astrophotography.
 
 ## 1. Quick Facts
 - **Title:** GODOTRON
-- **Current Version:** v0.5.6-beta (Open Beta)
-- **Platforms:** Windows x64 (`Godotron_v0.5.6-beta_Win64.zip`) and Android APK (`Godotron_v0.5.6-beta.apk`, V2/V3 signed, `arm64-v8a` / `armeabi-v7a` / `x86_64`)
+- **Current Version:** v0.5.7-beta (Open Beta)
+- **Platforms:** Windows x64 (`Godotron_v0.5.7-beta_Win64.zip`) and Android APK (`Godotron_v0.5.7-beta.apk`, V2/V3 signed, `arm64-v8a` / `armeabi-v7a` / `x86_64`)
 - **Price:** Free Open Beta (community project, no ads, no third-party tracking)
 - **Primary Domain:** https://godotron.com/
 - **English Landing:** https://godotron.com/en.html
@@ -37,7 +37,7 @@ Yes. GODOTRON Open Beta is free to download and play on Windows x64 and Android 
 GODOTRON is a spiritual successor inspired by 2000s light-cycle games like Armagetron Advanced. It preserves high-skill rubber braking, tight maze coiling, and wall-grinding while adding Godot 4 Forward+ PBR graphics, 120 Hz rollback netcode, Android crossplay, jumping, and non-Euclidean manifolds.
 
 ### Why do Windows SmartScreen or Android Unknown Sources warn during install?
-Because GODOTRON is a free community Open Beta without a paid commercial EV code-signing certificate or Google Play listing yet. Users can verify binary integrity with the published SHA-256 checksums (`SHA256SUMS_v0.5.6-beta.txt`) on `godotron.com` and GitHub Releases.
+Because GODOTRON is a free community Open Beta without a paid commercial EV code-signing certificate or Google Play listing yet. Users can verify binary integrity with the published SHA-256 checksums (`SHA256SUMS_v0.5.7-beta.txt`) on `godotron.com` and GitHub Releases.
 
 ### How do I link my Pilot Account and Kickstarter rewards?
 Register or sign in inside the "Account" modal on `https://godotron.com` or inside the in-game Lobby (`CUENTA / KS`). Your MMR across `4d-120`, `4d-60`, `8d-60`, win streaks, daily UTC challenge progress, and redeemed `KS-...` codes synchronize automatically.

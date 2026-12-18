@@ -1,39 +1,39 @@
 {
-  "latest_version": "0.5.6-beta",
+  "latest_version": "0.5.7-beta",
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.6-beta — Sync 4D estricta sin diagonales 45° + refresco autoritativo ~4 Hz (Plan 37), estelas por jugador/NPC, audio SFX 50% y ratón operativo en ESC online.",
+  "beta_banner": "BETA ABIERTA v0.5.7-beta — Kalman Axial 1D anti-rollback, re-anclaje en servidor, batching 60 pkt/s y bypass LAN/Direct-UDP con fallback Playit (Plan 38).",
   "releases": [
     {
-      "id": "win64-v0.5.6-beta",
-      "version": "0.5.6-beta",
-      "title": "Godotron Open Beta (v0.5.6-beta)",
+      "id": "win64-v0.5.7-beta",
+      "version": "0.5.7-beta",
+      "title": "Godotron Open Beta (v0.5.7-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "relative_path": "builds/v0.5.6-beta/Godotron_v0.5.6-beta_Win64.zip",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.6-beta/Godotron_v0.5.6-beta_Win64.zip",
-      "description": "Compilación v0.5.6-beta (Plan 37): cierre 4D sin diagonales 45° + refresco autoritativo ~4 Hz, estelas customizadas aisladas por jugador/NPC determinista, SFX al 50% de la música y ratón en menú ESC online.",
+      "relative_path": "builds/v0.5.7-beta/Godotron_v0.5.7-beta_Win64.zip",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.7-beta/Godotron_v0.5.7-beta_Win64.zip",
+      "description": "Compilación v0.5.7-beta (Plan 38): Kalman Axial 1D + visual error decay, re-anclaje autoritativo en MatchSimulation, input batching 60 pkt/s y bypass LAN/Direct-UDP con fallback automático a Playit.",
       "changelog": [
-        "Sincronía 4D estricta + esquina ortogonal en L sin diagonales de 45° y segundo refresco autoritativo ~4 Hz desde MatchDirector (Plan 37)",
-        "Estelas de muro de luz aisladas por jugador (sin sobrescritura global) y estilo NPC determinista vinculado por nombre",
-        "Efectos SFX por defecto al 50% de la música (0.40 vs 0.80) y navegación con ratón operativa en menú ESC durante partidas online"
+        "Filtro de Kalman Axial 1D adaptativo al jitter ENet + visual error decay para respetar la posición local sin micro-saltos",
+        "Re-anclaje autoritativo en MatchSimulation post wall-grind/rubber y batching adaptativo de InputFrame a 60 pkt/s",
+        "Detección CG-NAT/UPnP real y enrutado multi-ruta LAN Direct (<1ms) / Direct UDP con fallback automático a Playit (1.4s)"
       ]
     },
     {
       "id": "android-apk",
-      "version": "0.5.6-beta",
-      "title": "Godotron Android Crossplay (v0.5.6-beta)",
+      "version": "0.5.7-beta",
+      "title": "Godotron Android Crossplay (v0.5.7-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "relative_path": "builds/v0.5.6-beta/android/Godotron_v0.5.6-beta.apk",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.6-beta/Godotron_v0.5.6-beta.apk",
-      "description": "APK v0.5.6-beta firmada en modo release (V2/V3, versionCode 12) para Android con sync 4D sin diagonales 45°, refresco autoritativo ~4 Hz, estelas por jugador/NPC y crossplay ENet.",
+      "relative_path": "builds/v0.5.7-beta/android/Godotron_v0.5.7-beta.apk",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.7-beta/Godotron_v0.5.7-beta.apk",
+      "description": "APK v0.5.7-beta firmada en modo release (V2/V3, versionCode 13) con Kalman 1D anti-rollback, re-anclaje en servidor y bypass LAN/Direct-UDP con fallback Playit.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 12)",
-        "Sync 4D estricta en red + esquina L ortogonal + refresco físico ~4 Hz y estelas customizadas por jugador/NPC",
-        "Audio SFX al 50% por defecto y todas las mejoras de fluidez de cámaras/grids (Plan 35) y tick parity (Plan 36)"
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 13)",
+        "Kalman Axial 1D + re-anclaje autoritativo + batching 60 pkt/s con envío inmediato en giros",
+        "Enrutado multi-ruta LAN Direct / Direct UDP + fallback automático a Playit y retrocompatibilidad v0.5.3-0.5.6"
       ]
     },
     {

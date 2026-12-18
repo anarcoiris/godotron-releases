@@ -55,7 +55,23 @@
     <p>Registro oficial de compilaciones públicas de GODOTRON con enlaces verificados y sumas SHA-256.</p>
 
     <div class="rel-list" id="changelog-list">
-      <article class="card gt-chamfer gt-lw-frame" id="v0.5.6-beta">
+      <article class="card gt-chamfer gt-lw-frame" id="v0.5.7-beta">
+        <div class="meta">v0.5.7-beta · Windows x64 ZIP + Android APK (V2/V3) · 18 Dic 2026</div>
+        <h2>Kalman Axial 1D, Re-anclaje en Servidor y Bypass LAN / UDP Directo con Fallback Playit (Plan 38)</h2>
+        <p>Actualización de fluidez anti-rollback y reducción drástica de latencia en red local/directa manteniendo retrocompatibilidad con <code>v0.5.3–v0.5.6</code>.</p>
+        <ul>
+          <li><strong>Kalman Axial 1D &amp; Visual Error Decay:</strong> Filtro $\alpha$-$\beta$ adaptativo al jitter ENet por tramo recto (cero diagonales) y amortiguación visual exponencial para eliminar micro-saltos del jugador local.</li>
+          <li><strong>Re-anclaje Autoritativo en Servidor:</strong> <code>MatchSimulation.reanchor_player_pose()</code> valida *wall-grind*, *rubber* y saltos plausibles, erradicando los rollbacks espurios al salir de grind.</li>
+          <li><strong>Enrutado Multi-Ruta &amp; Input Batching:</strong> Prioriza <code>LAN Direct (&lt;1 ms)</code> en misma red / <code>Direct UDP</code> cuando no hay CG-NAT, con fallback automático a Playit en <code>1.4 s</code>, y batching a <code>60 pkt/s</code> en recta con envío inmediato en giros.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.7-beta_Win64.zip</code> (SHA-256 <code>18d3e0143f11</code>) y <code>Godotron_v0.5.7-beta.apk</code> (SHA-256 <code>1c25f0b0b336</code>, <code>versionCode 13</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.7-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.5.6-beta">
         <div class="meta">v0.5.6-beta · Windows x64 ZIP + Android APK (V2/V3) · 18 Dic 2026</div>
         <h2>Sync 4D Estricta, Estelas por Jugador/NPC, Audio 50% y Ratón en ESC Online (Plan 37)</h2>
         <p>Actualización de pulido de red, personalización por piloto/bot y usabilidad de menús en partidas multijugador.</p>
