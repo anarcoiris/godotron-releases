@@ -5,8 +5,15 @@
     <link>https://godotron.com/changelog.html</link>
     <description>Official Open Beta builds, netcode updates, and milestones for GODOTRON (Windows x64 &amp; Android).</description>
     <language>es</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:45:00 +0000</lastBuildDate>
     <atom:link href="https://godotron.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GODOTRON v0.5.6-beta — Sync 4D Estricta, Estelas por Jugador/NPC, Audio 50% y Ratón en ESC Online</title>
+      <link>https://godotron.com/changelog.html#v0.5.6-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.6-beta</guid>
+      <pubDate>Fri, 18 Dec 2026 17:45:00 GMT</pubDate>
+      <description>Compilación Open Beta v0.5.6-beta (Plan 37): cierre 4D sin diagonales de 45° + refresco autoritativo ~4 Hz, efectos SFX al 50% de música por defecto, estelas customizadas aisladas por jugador/NPC determinista y navegación con ratón en menú ESC online.</description>
+    </item>
     <item>
       <title>GODOTRON v0.5.5-beta — Cámaras sin Microsaltos y Sincronía Online 4D/8D Sin Teleportes</title>
       <link>https://godotron.com/changelog.html#v0.5.5-beta</link>

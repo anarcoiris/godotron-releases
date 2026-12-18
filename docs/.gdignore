@@ -1,0 +1,1 @@
+# Ignorar server/web/ en el importador de recursos de Godot (evita *.webp.import en media/)

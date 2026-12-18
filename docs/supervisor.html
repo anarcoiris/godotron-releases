@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GODOTRON | Supervisor Open Beta</title>
+  <meta name="description" content="Panel de telemetría, tráfico sin cookies, bots IA/SEO, embudos de conversión, retención y flota de Godotron." />
+  <meta name="robots" content="noindex" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/fonts.css" />
+  <link rel="stylesheet" href="assets/godotron-theme.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: var(--gt-font-body);
+      background: var(--gt-bg-deep);
+      color: var(--gt-text);
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--gt-border);
+      padding-bottom: 14px;
+    }
+    h1 { margin: 0; font-family: var(--gt-font-display); font-size: 1.35rem; letter-spacing: 0.1em; color: var(--gt-cyan); display: flex; align-items: center; gap: 10px; }
+    .sub { color: var(--gt-text-muted); font-size: 0.88rem; margin-top: 4px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-md);
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    .card h2 {
+      margin: 0 0 10px 0;
+      font-family: var(--gt-font-display);
+      font-size: 0.9rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gt-mint);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .kv { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,0.06); font-size: 0.88rem; }
+    .kv span:last-child { font-weight: 600; color: var(--gt-cyan); font-family: var(--gt-font-mono); text-align: right; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    th { color: var(--gt-gold); text-transform: uppercase; font-size: 0.74rem; font-family: var(--gt-font-mono); }
+    .pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 0.76rem; background: var(--gt-cyan-soft); color: var(--gt-cyan); border: 1px solid var(--gt-border-hi); }
+    .warn { color: var(--gt-gold); }
+    .ok { color: var(--gt-mint); }
+    button, .btn-link {
+      display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+      background: var(--gt-cyan-soft);
+      color: var(--gt-cyan);
+      border: 1px solid var(--gt-border-hi);
+      padding: 7px 14px;
+      border-radius: var(--gt-radius-sm);
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.84rem;
+    }
+    button:hover, .btn-link:hover { background: rgba(13, 230, 255, 0.24); }
+    .win-btn.active { background: var(--gt-cyan); color: #02101d; }
+    .funnel-row { display: grid; grid-template-columns: 150px 1fr 78px; gap: 10px; align-items: center; margin-bottom: 8px; font-size: 0.82rem; }
+    .funnel-bar-bg { height: 10px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08); overflow: hidden; }
+    .funnel-bar-fill { height: 100%; background: linear-gradient(90deg, var(--gt-cyan), var(--gt-mint)); }
+    .chart-wrap { width: 100%; overflow-x: auto; }
+    .legend-row { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.76rem; font-family: var(--gt-font-mono); color: var(--gt-text-muted); }
+    .legend-dot { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: middle; }
+    .mini-title { font-family: var(--gt-font-mono); font-size: 0.74rem; color: var(--gt-gold); text-transform: uppercase; margin: 12px 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="gt-grid-bg"></div>
+  <header>
+    <div>
+      <h1><svg class="gt-ico gt-ico-lg" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-sliders"></use></svg> GODOTRON SUPERVISOR &amp; GROWTH</h1>
+      <div class="sub">SQLite Sin Cookies · Tráfico &amp; UTM · Bots IA/SEO · Embudos · Retención D1/D7 · Flota ENet</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+      <a class="btn-link" href="/"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-back"></use></svg> Portal</a>
+      <button class="win-btn active" type="button" data-win="86400">24h</button>
+      <button class="win-btn" type="button" data-win="604800">7d</button>
+      <button class="win-btn" type="button" data-win="2592000">30d</button>
+      <input id="admin-token-input" type="password" placeholder="SUPERVISOR_TOKEN" autocomplete="off" style="background:var(--gt-bg-input);color:var(--gt-text);border:1px solid var(--gt-border);border-radius:var(--gt-radius-sm);padding:6px 10px;font-size:0.84rem;" />
+      <button id="btn-set-token" type="button"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> Autenticar</button>
+      <span id="status-pill" class="pill">Conectando...</span>
+      <button id="btn-refresh" type="button"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-refresh"></use></svg> Actualizar</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Flota &amp; Túneles</h2>
+      <div id="fleet-box"></div>
+    </div>
+    <div class="card">
+      <h2>Rendimiento Clientes</h2>
+      <div id="perf-box"></div>
+    </div>
+    <div class="card">
+      <h2>Red ENet &amp; Backend HTTP</h2>
+      <div id="net-box"></div>
+    </div>
+    <div class="card">
+      <h2>Retención, DAU/WAU &amp; Cuentas</h2>
+      <div id="ret-box"></div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h2>
+        <span>Tendencia Diaria (Visitas, Descargas, Partidas y Bots IA)</span>
+        <span class="legend-row">
+          <span><span class="legend-dot" style="background:#0de6ff;"></span>Visitas</span>
+          <span><span class="legend-dot" style="background:#33f594;"></span>Descargas</span>
+          <span><span class="legend-dot" style="background:#ffd633;"></span>Partidas</span>
+          <span><span class="legend-dot" style="background:#ff2e93;"></span>Bots IA/SEO</span>
+        </span>
+      </h2>
+      <div id="series-chart-box" class="chart-wrap"></div>
+    </div>
+    <div class="card">
+      <h2>Embudo Completo de Conversión</h2>
+      <div id="funnel-box"></div>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h2>Tráfico Sin Cookies, SO, Referrers y UTM</h2>
+      <div id="traffic-box"></div>
+    </div>
+    <div class="card">
+      <h2>Rastreo Chatbots IA &amp; Buscadores (GEO / SEO)</h2>
+      <div id="crawler-box"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 18px;">
+    <h2>Servidores Activos</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th><th>Modo</th><th>Tick / IA</th><th>Jugadores</th><th>Endpoint Público</th><th>Estado</th>
+        </tr>
+      </thead>
+      <tbody id="servers-body"></tbody>
+    </table>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>Descargas &amp; Embudos RGPD</h2>
+      <div id="dist-box"></div>
+    </div>
+    <div class="card">
+      <h2>Feedback Reciente</h2>
+      <div id="fb-box"></div>
+    </div>
+  </div>
+
+  <script>
+    let activeWindowSec = 86400;
+
+    function clearEl(el) {
+      while (el && el.firstChild) el.removeChild(el.firstChild);
+    }
+    function appendKv(container, label, val, cls = "") {
+      const row = document.createElement("div");
+      row.className = "kv";
+      const s1 = document.createElement("span");
+      s1.textContent = String(label);
+      const s2 = document.createElement("span");
+      if (cls) s2.className = cls;
+      s2.textContent = String(val);
+      row.appendChild(s1);
+      row.appendChild(s2);
+      container.appendChild(row);
+    }
+    function appendMiniTable(container, title, headers, rowsData) {
+      const h = document.createElement("div");
+      h.className = "mini-title";
+      h.textContent = title;
+      container.appendChild(h);
+      if (!rowsData.length) {
+        const empty = document.createElement("div");
+        empty.className = "sub";
+        empty.textContent = "Sin registros en esta ventana.";
+        container.appendChild(empty);
+        return;
+      }
+      const tbl = document.createElement("table");
+      const thead = document.createElement("thead");
+      const htr = document.createElement("tr");
+      headers.forEach(txt => {
+        const th = document.createElement("th");
+        th.textContent = txt;
+        htr.appendChild(th);
+      });
+      thead.appendChild(htr);
+      tbl.appendChild(thead);
+      const tbody = document.createElement("tbody");
+      rowsData.forEach(cols => {
+        const tr = document.createElement("tr");
+        cols.forEach(val => {
+          const td = document.createElement("td");
+          td.textContent = String(val);
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      tbl.appendChild(tbody);
+      container.appendChild(tbl);
+    }
+    function renderDailyChart(container, series) {
+      clearEl(container);
+      if (!Array.isArray(series) || !series.length) {
+        const p = document.createElement("div");
+        p.className = "sub";
+        p.textContent = "Sin serie temporal disponible.";
+        container.appendChild(p);
+        return;
+      }
+      const w = Math.max(520, series.length * 42);
+      const h = 190;
+      const padL = 34;
+      const padR = 14;
+      const padT = 16;
+      const padB = 34;
+      const plotW = w - padL - padR;
+      const plotH = h - padT - padB;
+      const maxVal = Math.max(
+        1,
+        ...series.flatMap(d => [d.visits || 0, d.downloads || 0, d.matches || 0, d.bot_crawls || 0])
+      );
+      const ns = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(ns, "svg");
+      svg.setAttribute("viewBox", `0 0 ${w} ${h}`);
+      svg.setAttribute("style", "width:100%;height:190px;display:block;");
+
+      for (let g = 0; g <= 4; g++) {
+        const y = padT + (plotH * g) / 4;
+        const line = document.createElementNS(ns, "line");
+        line.setAttribute("x1", String(padL));
+        line.setAttribute("x2", String(w - padR));
+        line.setAttribute("y1", String(y));
+        line.setAttribute("y2", String(y));
+        line.setAttribute("stroke", "rgba(168,199,232,0.14)");
+        svg.appendChild(line);
+        const lbl = document.createElementNS(ns, "text");
+        lbl.setAttribute("x", "2");
+        lbl.setAttribute("y", String(y + 4));
+        lbl.setAttribute("fill", "#a8c7e8");
+        lbl.setAttribute("font-size", "10");
+        lbl.textContent = String(Math.round((maxVal * (4 - g)) / 4));
+        svg.appendChild(lbl);
+      }
+
+      const step = series.length > 1 ? plotW / (series.length - 1) : plotW / 2;
+      const metrics = [
+        { key: "visits", color: "#0de6ff" },
+        { key: "downloads", color: "#33f594" },
+        { key: "matches", color: "#ffd633" },
+        { key: "bot_crawls", color: "#ff2e93" },
+      ];
+      metrics.forEach(m => {
+        const pts = series.map((d, idx) => {
+          const x = series.length > 1 ? padL + idx * step : padL + plotW / 2;
+          const v = Number(d[m.key] || 0);
+          const y = padT + plotH - (v / maxVal) * plotH;
+          return `${x.toFixed(1)},${y.toFixed(1)}`;
+        });
+        if (series.length > 1) {
+          const poly = document.createElementNS(ns, "polyline");
+          poly.setAttribute("fill", "none");
+          poly.setAttribute("stroke", m.color);
+          poly.setAttribute("stroke-width", "2");
+          poly.setAttribute("points", pts.join(" "));
+          svg.appendChild(poly);
+        }
+        series.forEach((d, idx) => {
+          const x = series.length > 1 ? padL + idx * step : padL + plotW / 2;
+          const v = Number(d[m.key] || 0);
+          const y = padT + plotH - (v / maxVal) * plotH;
+          const dot = document.createElementNS(ns, "circle");
+          dot.setAttribute("cx", x.toFixed(1));
+          dot.setAttribute("cy", y.toFixed(1));
+          dot.setAttribute("r", "3");
+          dot.setAttribute("fill", m.color);
+          const title = document.createElementNS(ns, "title");
+          title.textContent = `${d.day} · ${m.key}: ${v}`;
+          dot.appendChild(title);
+          svg.appendChild(dot);
+        });
+      });
+
+      const labelEvery = series.length > 14 ? 3 : (series.length > 7 ? 2 : 1);
+      series.forEach((d, idx) => {
+        if (idx % labelEvery !== 0 && idx !== series.length - 1) return;
+        const x = series.length > 1 ? padL + idx * step : padL + plotW / 2;
+        const tx = document.createElementNS(ns, "text");
+        tx.setAttribute("x", x.toFixed(1));
+        tx.setAttribute("y", String(h - 10));
+        tx.setAttribute("text-anchor", "middle");
+        tx.setAttribute("fill", "#a8c7e8");
+        tx.setAttribute("font-size", "9.5");
+        tx.textContent = String(d.day || "").slice(5);
+        svg.appendChild(tx);
+      });
+      container.appendChild(svg);
+    }
+
+    function getAdminToken() {
+      return sessionStorage.getItem("godotron_admin_token") || "";
+    }
+    document.getElementById("btn-set-token").addEventListener("click", () => {
+      const inp = document.getElementById("admin-token-input");
+      sessionStorage.setItem("godotron_admin_token", (inp.value || "").trim());
+      refreshAll();
+    });
+    document.getElementById("btn-refresh").addEventListener("click", refreshAll);
+    document.querySelectorAll(".win-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeWindowSec = Number(btn.dataset.win || 86400);
+        document.querySelectorAll(".win-btn").forEach(b => b.classList.toggle("active", b === btn));
+        refreshAll();
+      });
+    });
+
+    async function refreshAll() {
+      try {
+        const tok = getAdminToken();
+        const headers = tok ? { "X-Admin-Token": tok } : {};
+        const [supRes, srvRes] = await Promise.all([
+          fetch(`/api/v1/supervisor/summary?window_sec=${encodeURIComponent(activeWindowSec)}`, { headers }),
+          fetch("/api/v1/servers")
+        ]);
+        if (supRes.status === 403 || supRes.status === 503) {
+          document.getElementById("status-pill").textContent = "TOKEN ADMIN REQUERIDO";
+          return;
+        }
+        if (!supRes.ok) {
+          document.getElementById("status-pill").textContent = `HTTP ${supRes.status}`;
+          return;
+        }
+        const sup = await supRes.json();
+        const srvs = await srvRes.json();
+
+        document.getElementById("status-pill").textContent = `ONLINE · ${Math.round(sup.uptime_sec)}s uptime`;
+        const fl = sup.fleet || {};
+        const fleetBox = document.getElementById("fleet-box");
+        clearEl(fleetBox);
+        appendKv(fleetBox, "Salas Activas / Oficiales", `${fl.active_servers} / ${fl.official_servers}`);
+        appendKv(fleetBox, "Humanos / Bots", `${fl.human_players_total} / ${fl.bot_players_total}`);
+        appendKv(fleetBox, "Instancias Orquestadas", fl.managed_instances);
+        appendKv(fleetBox, "Puertos UDP Mapeados", fl.public_endpoints_mapped);
+        const missingPorts = Array.isArray(fl.replica_tunnel_ports_missing) ? fl.replica_tunnel_ports_missing : [];
+        appendKv(fleetBox, "Puertos sin Mapa CGNAT", missingPorts.length ? missingPorts.join(", ") : "OK", missingPorts.length ? "warn" : "ok");
+
+        const p = sup.performance || {};
+        const tiers = Object.entries(p.by_hardware_tier || {}).map(([k, v]) => `${k}: ${v.avg_fps} FPS`).join(" · ") || "Sin muestras";
+        const perfBox = document.getElementById("perf-box");
+        clearEl(perfBox);
+        appendKv(perfBox, "Muestras Totales", p.samples);
+        appendKv(perfBox, "FPS Medio / Mínimo", `${p.avg_fps} / ${p.min_fps_floor}`);
+        appendKv(perfBox, "Frametime p50 / p95", `${p.p50_frametime_ms} ms / ${p.p95_frametime_ms} ms`);
+        appendKv(perfBox, "Tick Jitter Medio", `${p.avg_tick_jitter_ms} ms`);
+        appendKv(perfBox, "Por Tier Hardware", tiers);
+
+        const n = sup.network || {};
+        const h = sup.http_metrics || {};
+        const netBox = document.getElementById("net-box");
+        clearEl(netBox);
+        appendKv(netBox, "RTT ENet / Pérdida", `${n.avg_rtt_ms} ms / ${n.avg_packet_loss_pct}%`);
+        appendKv(netBox, "Ancho Banda TX / RX", `${n.avg_tx_kbps} / ${n.avg_rx_kbps} kbps`);
+        appendKv(netBox, "HTTP Latencia p50 / p95", `${h.p50_ms} ms / ${h.p95_ms} ms`);
+        appendKv(netBox, "Tráfico API", `${h.rpm} req/min (${h.requests_total} total)`);
+
+        const r = sup.retention_and_funnels || {};
+        const retBox = document.getElementById("ret-box");
+        clearEl(retBox);
+        appendKv(retBox, "DAU / WAU", `${r.dau ?? 0} / ${r.wau ?? 0}`, "ok");
+        appendKv(retBox, "Retención D1 / D7", `${r.d1_retention_pct ?? 0}% / ${r.d7_retention_pct ?? 0}%`);
+        appendKv(retBox, "Cuentas Totales / Ventana", `${r.accounts_total} / +${r.accounts_window ?? 0}`);
+        appendKv(retBox, "Mecenas Kickstarter", r.kickstarter_backers_linked, "ok");
+        appendKv(retBox, "Partidas ELO (Ventana)", `${r.matches_recorded} (${r.matches_window ?? 0})`);
+        appendKv(retBox, "Duración Media Sesión", `${r.avg_session_sec} s`);
+
+        renderDailyChart(document.getElementById("series-chart-box"), sup.daily_series || []);
+
+        const fn = sup.funnel || {};
+        const funnelBox = document.getElementById("funnel-box");
+        clearEl(funnelBox);
+        const steps = [
+          ["1. Visitas Web", Number(fn.visits || 0)],
+          ["2. Tráiler / Showcase", Number(fn.trailer_or_showcase || 0)],
+          ["3. Clic Descarga", Number(fn.download_clicks || 0)],
+          ["4. Descargas Servidas", Number(fn.downloads_served_window || 0)],
+          ["5. Cuentas Creadas", Number(fn.accounts_created_window || 0)],
+          ["6. Partidas Jugadas", Number(fn.matches_window || 0)],
+        ];
+        const topVal = Math.max(1, ...steps.map(s => s[1]));
+        steps.forEach(([lbl, val]) => {
+          const row = document.createElement("div");
+          row.className = "funnel-row";
+          const sLbl = document.createElement("span");
+          sLbl.textContent = lbl;
+          const barBg = document.createElement("div");
+          barBg.className = "funnel-bar-bg";
+          const barFill = document.createElement("div");
+          barFill.className = "funnel-bar-fill";
+          barFill.style.width = `${Math.min(100, Math.round((val / topVal) * 100))}%`;
+          barBg.appendChild(barFill);
+          const sVal = document.createElement("span");
+          sVal.style.cssText = "text-align:right;font-family:var(--gt-font-mono);color:var(--gt-cyan);font-weight:700;";
+          sVal.textContent = String(val);
+          row.appendChild(sLbl);
+          row.appendChild(barBg);
+          row.appendChild(sVal);
+          funnelBox.appendChild(row);
+        });
+        appendKv(funnelBox, "Conversión Visita -> Descarga", `${fn.visit_to_download_pct ?? 0}%`, "ok");
+        appendKv(funnelBox, "Conversión Descarga -> Cuenta", `${fn.download_to_account_pct ?? 0}%`);
+
+        const tr = sup.traffic || {};
+        const trafficBox = document.getElementById("traffic-box");
+        clearEl(trafficBox);
+        appendKv(trafficBox, "Visitas Agregadas Totales", tr.visits_total ?? 0, "ok");
+        appendKv(trafficBox, "Origen (Principal / GH Pages)", `${(tr.by_source || {}).server || 0} / ${(tr.by_source || {}).pages_mirror || 0}`);
+        const osSummary = Object.entries(tr.by_os || {}).map(([k, v]) => `${k}: ${v}`).join(" · ") || "Sin datos";
+        appendKv(trafficBox, "Sistemas Operativos", osSummary);
+        const langSummary = Object.entries(tr.by_lang || {}).map(([k, v]) => `${k}: ${v}`).join(" · ") || "Sin datos";
+        appendKv(trafficBox, "Idiomas", langSummary);
+        appendMiniTable(
+          trafficBox,
+          "Top Referrers y Rutas",
+          ["Referrer", "Hits"],
+          (tr.top_referrers || []).slice(0, 6).map(x => [x.referrer, x.hits])
+        );
+        appendMiniTable(
+          trafficBox,
+          "Campañas UTM",
+          ["Source / Medium", "Campaign", "Hits"],
+          (tr.top_utm_campaigns || []).slice(0, 6).map(x => [`${x.utm_source || "-"} / ${x.utm_medium || "-"}`, x.utm_campaign || "-", x.hits])
+        );
+
+        const cw = sup.crawlers || {};
+        const crawlerBox = document.getElementById("crawler-box");
+        clearEl(crawlerBox);
+        appendKv(crawlerBox, "Hits Totales de Bots IA / SEO", cw.total_hits ?? 0, "ok");
+        appendMiniTable(
+          crawlerBox,
+          "Rastreadores Detectados",
+          ["Bot", "Hits"],
+          (cw.by_bot || []).slice(0, 8).map(b => [b.bot_name, b.hits])
+        );
+        appendMiniTable(
+          crawlerBox,
+          "Rutas Más Indexadas por Bots",
+          ["Ruta", "Hits"],
+          (cw.top_paths || []).slice(0, 8).map(pItem => [pItem.path, pItem.hits])
+        );
+
+        const d = sup.distribution || {};
+        const distBox = document.getElementById("dist-box");
+        clearEl(distBox);
+        const funText = Object.entries(r.funnels || {}).map(([k, v]) => `${k}: ${v}`).join(" · ") || "Sin datos";
+        appendKv(distBox, "Feedback Total", d.feedback_total);
+        appendKv(distBox, "Descargas en Ventana", d.downloads_window ?? 0);
+        appendKv(distBox, "Bytes Servidos", `${(d.total_bytes_served / (1024 * 1024)).toFixed(1)} MB`);
+        appendKv(distBox, "Eventos Opt-In", funText);
+        const dlList = document.createElement("div");
+        dlList.style.cssText = "margin-top:8px;font-size:0.83rem;color:#8ea6c8";
+        const dlEntries = Object.entries(d.downloads || {});
+        if (!dlEntries.length) {
+          dlList.textContent = "0";
+        } else {
+          dlEntries.forEach(([k, v], idx) => {
+            if (idx > 0) dlList.appendChild(document.createElement("br"));
+            dlList.appendChild(document.createTextNode(`${k}: ${v}`));
+          });
+        }
+        distBox.appendChild(dlList);
+
+        const fbBox = document.getElementById("fb-box");
+        clearEl(fbBox);
+        const fbItems = (sup.recent_feedback || []).slice(0, 6);
+        if (!fbItems.length) {
+          const emptyFb = document.createElement("span");
+          emptyFb.style.color = "#8ea6c8";
+          emptyFb.textContent = "Sin reportes todavía.";
+          fbBox.appendChild(emptyFb);
+        } else {
+          fbItems.forEach(f => {
+            const item = document.createElement("div");
+            item.style.cssText = "padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.84rem;";
+            const cat = document.createElement("b");
+            cat.style.color = "#00e5ff";
+            cat.textContent = `[${f.category || ""}] `;
+            const msg = document.createTextNode(`${f.message || ""} `);
+            const ver = document.createElement("span");
+            ver.style.color = "#8ea6c8";
+            ver.textContent = `(${f.version || ""})`;
+            item.appendChild(cat);
+            item.appendChild(msg);
+            item.appendChild(ver);
+            fbBox.appendChild(item);
+          });
+        }
+
+        const tbody = document.getElementById("servers-body");
+        clearEl(tbody);
+        const srvList = srvs.servers || [];
+        if (!srvList.length) {
+          const trEl = document.createElement("tr");
+          const td = document.createElement("td");
+          td.colSpan = 6;
+          td.style.color = "#8ea6c8";
+          td.textContent = "Ningún servidor registrado.";
+          trEl.appendChild(td);
+          tbody.appendChild(trEl);
+        } else {
+          srvList.forEach(s => {
+            const trEl = document.createElement("tr");
+            const cells = [
+              String(s.name || ""),
+              `${s.movement_axes}D · M${s.manifold_type}`,
+              `${s.tick_hz || 120} Hz · ${s.ai_mode || "Táctico"}`,
+              `${s.human_players}/${s.max_players} (+${s.bot_players} bots)`,
+              `${s.host}:${s.port}`,
+            ];
+            cells.forEach(txt => {
+              const td = document.createElement("td");
+              td.textContent = txt;
+              trEl.appendChild(td);
+            });
+            const tdStatus = document.createElement("td");
+            const pill = document.createElement("span");
+            pill.className = "pill";
+            pill.textContent = s.is_in_match ? "EN PARTIDA" : "LOBBY";
+            tdStatus.appendChild(pill);
+            trEl.appendChild(tdStatus);
+            tbody.appendChild(trEl);
+          });
+        }
+      } catch (e) {
+        document.getElementById("status-pill").textContent = "ERROR DE CONEXIÓN";
+      }
+    }
+    refreshAll();
+    setInterval(refreshAll, 5000);
+  </script>
+</body>
+</html>

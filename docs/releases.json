@@ -1,47 +1,40 @@
 {
-  "latest_version": "0.5.5-beta",
+  "latest_version": "0.5.6-beta",
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.5-beta — Cámaras y grids sin microsaltos (Plan 35), sincronía autoritativa 4D/8D y 60/120 Hz sin teleportes (Plan 36) y pausas bullet-time en Academia.",
-  "generated_at_utc": "2026-12-17T23:14:09Z",
-  "downloads": [
+  "beta_banner": "BETA ABIERTA v0.5.6-beta — Sync 4D estricta sin diagonales 45° + refresco autoritativo ~4 Hz (Plan 37), estelas por jugador/NPC, audio SFX 50% y ratón operativo en ESC online.",
+  "releases": [
     {
-      "id": "win64-v0.5.5-beta",
-      "version": "0.5.5-beta",
-      "title": "Godotron Open Beta (v0.5.5-beta)",
+      "id": "win64-v0.5.6-beta",
+      "version": "0.5.6-beta",
+      "title": "Godotron Open Beta (v0.5.6-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "description": "Compilación v0.5.5-beta con cámaras/espectador y grids del suelo sin microsaltos (Plan 35), sincronía cliente-servidor 4D/8D y 60/120 Hz sin teleportes (Plan 36) y pausas bullet-time en Academia.",
+      "relative_path": "builds/v0.5.6-beta/Godotron_v0.5.6-beta_Win64.zip",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.6-beta/Godotron_v0.5.6-beta_Win64.zip",
+      "description": "Compilación v0.5.6-beta (Plan 37): cierre 4D sin diagonales 45° + refresco autoritativo ~4 Hz, estelas customizadas aisladas por jugador/NPC determinista, SFX al 50% de la música y ratón en menú ESC online.",
       "changelog": [
-        "Sincronía autoritativa cliente-servidor (Plan 36): reglas 4D/8D y 60/120 Hz consistentes, rescate de giros bajo latencia y paridad física de crucero y curvas",
-        "Fluidez total en cámaras, SpectatorCamera, motos remotas, Split-Screen, Manifolds y grid de suelo interpolado (Plan 35)",
-        "Pausas cinemáticas bullet-time con órbita en tiempo real en Academia de Pilotos v2"
-      ],
-      "filename": "Godotron_v0.5.5-beta_Win64.zip",
-      "size_mb": 176.8,
-      "sha256_short": "91f976ecf9d0",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.5-beta/Godotron_v0.5.5-beta_Win64.zip",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.5-beta/Godotron_v0.5.5-beta_Win64.zip"
+        "Sincronía 4D estricta + esquina ortogonal en L sin diagonales de 45° y segundo refresco autoritativo ~4 Hz desde MatchDirector (Plan 37)",
+        "Estelas de muro de luz aisladas por jugador (sin sobrescritura global) y estilo NPC determinista vinculado por nombre",
+        "Efectos SFX por defecto al 50% de la música (0.40 vs 0.80) y navegación con ratón operativa en menú ESC durante partidas online"
+      ]
     },
     {
       "id": "android-apk",
-      "version": "0.5.5-beta",
-      "title": "Godotron Android Crossplay (v0.5.5-beta)",
+      "version": "0.5.6-beta",
+      "title": "Godotron Android Crossplay (v0.5.6-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "description": "APK v0.5.5-beta firmada en modo release (V2/V3, versionCode 11) para Android con cámaras sin tirones, sincronía 4D/8D online sin teleportes y crossplay ENet.",
+      "relative_path": "builds/v0.5.6-beta/android/Godotron_v0.5.6-beta.apk",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.6-beta/Godotron_v0.5.6-beta.apk",
+      "description": "APK v0.5.6-beta firmada en modo release (V2/V3, versionCode 12) para Android con sync 4D sin diagonales 45°, refresco autoritativo ~4 Hz, estelas por jugador/NPC y crossplay ENet.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 11)",
-        "Sincronía autoritativa 4D/8D y 60/120 Hz PC-Android con rescate de giros bajo jitter y paridad física de crucero",
-        "Cámaras FPV/3P/Espectador suaves sin saltos ni teletransportes en wall-grind"
-      ],
-      "filename": "Godotron_v0.5.5-beta.apk",
-      "size_mb": 251.6,
-      "sha256_short": "1c5aa064d9ed",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.5-beta/Godotron_v0.5.5-beta.apk",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.5-beta/Godotron_v0.5.5-beta.apk"
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 12)",
+        "Sync 4D estricta en red + esquina L ortogonal + refresco físico ~4 Hz y estelas customizadas por jugador/NPC",
+        "Audio SFX al 50% por defecto y todas las mejoras de fluidez de cámaras/grids (Plan 35) y tick parity (Plan 36)"
+      ]
     },
     {
       "id": "win64-v0.49-beta",
@@ -50,16 +43,12 @@
       "platform": "Windows x64",
       "channel": "archive",
       "is_latest": false,
+      "relative_path": "builds/Godotron_v0.49_Win64/Godotron.exe",
       "description": "Compilación anterior v0.49 para Beta Abierta con optimización Forward+ y soporte de red.",
       "changelog": [
         "Soporte Master Server HTTPS (godotron.com) y explorador de partidas en el Lobby",
         "Tres servidores oficiales con auto-escalado de réplicas al llenarse"
-      ],
-      "filename": "Godotron.exe",
-      "size_mb": 372.0,
-      "sha256_short": "528ff3c51871",
-      "url": "https://godotron.com/downloads/win64-v0.49-beta",
-      "mirror_url": ""
+      ]
     },
     {
       "id": "win64-demo-zip",
@@ -68,15 +57,11 @@
       "platform": "Windows x64 ZIP",
       "channel": "demo",
       "is_latest": false,
+      "relative_path": "builds/Godotron_Kickstarter_Demo_v0.26_Win64.zip",
       "description": "Paquete ZIP portátil con ejecutable y guía rápida de controles (README_DEMO.txt).",
       "changelog": [
         "Demo jugable empaquetada con manual de controles y perfiles gráficos"
-      ],
-      "filename": "Godotron_Kickstarter_Demo_v0.26_Win64.zip",
-      "size_mb": 239.0,
-      "sha256_short": "95af2d4dbe6b",
-      "url": "https://godotron.com/downloads/win64-demo-zip",
-      "mirror_url": ""
+      ]
     }
   ]
 }
