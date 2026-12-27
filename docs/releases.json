@@ -3,7 +3,7 @@
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
   "beta_banner": "BETA ABIERTA v0.5.8-beta — Corrección física en nacimiento de salto de muro y colisiones paralelas, auditoría crítica v0.5.7 (reglas online seguras, HUD/VR/Audio AP-29, Manifolds [MUESTRA]) y Edge Redirector failover 24/7.",
-  "generated_at_utc": "2026-12-27T00:40:46Z",
+  "generated_at_utc": "2026-12-27T01:39:59Z",
   "downloads": [
     {
       "id": "win64-v0.5.8-beta",
@@ -20,7 +20,7 @@
       ],
       "filename": "Godotron_v0.5.8-beta_Win64.zip",
       "size_mb": 168.2,
-      "sha256_short": "c769a585779d",
+      "sha256_short": "7d8283fbae6e",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip"
     },
@@ -31,15 +31,15 @@
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "description": "APK v0.5.8-beta firmada en modo release (V2/V3, versionCode 14) con física salto/paralelo estabilizada, reglas online aisladas y failover 24/7.",
+      "description": "APK v0.5.8-beta firmada en modo release (V2/V3, versionCode 15) con física salto/paralelo estabilizada, reglas online aisladas y failover 24/7.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 14)",
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 15)",
         "Erradicación de atascos en nacimiento de salto de muro y muertes instantáneas fantasma en tramos paralelos",
         "Blindaje de settings locales online (AP-42), audio/VR/HUD estabilizados y retrocompatibilidad v0.5.3-0.5.7"
       ],
       "filename": "Godotron_v0.5.8-beta.apk",
       "size_mb": 242.8,
-      "sha256_short": "5fdbbfcab1de",
+      "sha256_short": "58134bb1bae2",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk"
     },

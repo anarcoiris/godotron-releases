@@ -112,8 +112,17 @@
   }
   </script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; overflow-x: clip; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
     body {
       font-family: var(--gt-font-body);
       background: var(--gt-bg-deep);
@@ -312,10 +321,23 @@
     }
 
     @media (max-width: 639px) {
-      .navbar-inner { padding: 8px 12px; gap: 8px; }
-      .brand { font-size: clamp(0.92rem, 3.8vw, 1.08rem); letter-spacing: 0.08em; }
-      #nav-version { display: none !important; }
-      .nav-right { gap: 8px; }
+      .navbar-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+
+      .brand {
+        font-size: clamp(0.92rem, 3.8vw, 1.08rem);
+        letter-spacing: 0.08em;
+      }
+
+      #nav-version {
+        display: none !important;
+      }
+
+      .nav-right {
+        gap: 8px;
+      }
     }
 
     /* Botones HUD Táctico */
@@ -392,7 +414,10 @@
       gap: 30px;
       align-items: center;
     }
-    .hero-inner > * { min-width: 0; }
+
+    .hero-inner>* {
+      min-width: 0;
+    }
 
     @media (max-width: 920px) {
       .hero-inner {
@@ -593,14 +618,38 @@
     }
 
     /* Cards Tácticas */
-    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-    .grid-cards > *, .grid-4 > *, section, .container { min-width: 0; max-width: 100%; }
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .grid-cards>*,
+    .grid-4>*,
+    section,
+    .container {
+      min-width: 0;
+      max-width: 100%;
+    }
+
     .card {
-      position: relative; background: var(--gt-bg-card); border: 1px solid var(--gt-border);
-      border-radius: var(--gt-radius-md); padding: 20px 18px;
-      display: flex; flex-direction: column; gap: 10px;
-      transition: border-color 0.18s; min-width: 0; max-width: 100%;
+      position: relative;
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-md);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.18s;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .card:hover {
@@ -698,9 +747,15 @@
     }
 
     .endpoint {
-      font-family: var(--gt-font-mono); font-size: 0.78rem; color: var(--gt-cyan);
-      background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 4px 8px;
-      word-break: break-word; overflow-wrap: anywhere; max-width: 100%;
+      font-family: var(--gt-font-mono);
+      font-size: 0.78rem;
+      color: var(--gt-cyan);
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      padding: 4px 8px;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      max-width: 100%;
     }
 
     .changelog {
@@ -724,28 +779,140 @@
 
     /* Showcase & Galería */
     .astro-split {
-      display: grid; grid-template-columns: 1.05fr 1fr; gap: 22px; align-items: center;
-      background: var(--gt-bg-card); border: 1px solid var(--gt-border); padding: 20px; max-width: 100%;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 22px;
+      align-items: center;
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border);
+      padding: 20px;
+      max-width: 100%;
     }
-    .astro-split > *, .showcase-grid > * { min-width: 0; max-width: 100%; }
-    @media (max-width: 900px) { .astro-split { grid-template-columns: 1fr; padding: 14px; } }
-    .astro-frame { border: 1px solid var(--gt-border); aspect-ratio: 4 / 3; background: #02040a; overflow: hidden; width: 100%; }
-    .astro-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .showcase-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; max-width: 100%; }
-    @media (max-width: 900px) { .showcase-grid { grid-template-columns: 1fr; } }
-    .stage-frame { position: relative; border: 1px solid var(--gt-border); background: #040914; aspect-ratio: 16 / 9; overflow: hidden; width: 100%; }
-    .stage-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .stage-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px; background: linear-gradient(transparent, rgba(3, 5, 10, 0.96)); }
+
+    .astro-split>*,
+    .showcase-grid>* {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    @media (max-width: 900px) {
+      .astro-split {
+        grid-template-columns: 1fr;
+        padding: 14px;
+      }
+    }
+
+    .astro-frame {
+      border: 1px solid var(--gt-border);
+      aspect-ratio: 4 / 3;
+      background: #02040a;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .astro-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 16px;
+      max-width: 100%;
+    }
+
+    @media (max-width: 900px) {
+      .showcase-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .stage-frame {
+      position: relative;
+      border: 1px solid var(--gt-border);
+      background: #040914;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .stage-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .stage-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 14px 16px;
+      background: linear-gradient(transparent, rgba(3, 5, 10, 0.96));
+    }
+
     @media (max-width: 639px) {
-      .stage-frame { aspect-ratio: auto; }
-      .stage-frame img { aspect-ratio: 16 / 9; height: auto; }
-      .stage-caption { position: static; background: var(--gt-bg-input); border-top: 1px solid var(--gt-border); padding: 12px; }
+      .stage-frame {
+        aspect-ratio: auto;
+      }
+
+      .stage-frame img {
+        aspect-ratio: 16 / 9;
+        height: auto;
+      }
+
+      .stage-caption {
+        position: static;
+        background: var(--gt-bg-input);
+        border-top: 1px solid var(--gt-border);
+        padding: 12px;
+      }
     }
-    .thumbs-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .thumb-btn { position: relative; border: 1px solid var(--gt-border); background: #060d1c; cursor: pointer; padding: 0; aspect-ratio: 16 / 9; overflow: hidden; }
-    .thumb-btn.active, .thumb-btn:hover { border-color: var(--gt-cyan); }
-    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .thumb-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 8px; font-size: 0.74rem; font-weight: 600; color: #fff; background: rgba(3, 5, 10, 0.88); text-align: left; }
+
+    .thumbs-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .thumb-btn {
+      position: relative;
+      border: 1px solid var(--gt-border);
+      background: #060d1c;
+      cursor: pointer;
+      padding: 0;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .thumb-btn.active,
+    .thumb-btn:hover {
+      border-color: var(--gt-cyan);
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-label {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(3, 5, 10, 0.88);
+      text-align: left;
+    }
 
     /* Formularios + Errores por campo + Honeypot */
     details.notice-box {
@@ -904,15 +1071,48 @@
 
     /* Zona inferior sin colisiones */
     .cookie-banner {
-      position: fixed; left: 16px; right: 16px; bottom: 16px; max-width: 560px; margin: 0 auto; z-index: 95;
-      display: none; flex-direction: column; gap: 10px; padding: 16px 18px;
-      background: rgba(5, 10, 20, 0.98); border: 1px solid var(--gt-border-hi);
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      max-width: 560px;
+      margin: 0 auto;
+      z-index: 95;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      padding: 16px 18px;
+      background: rgba(5, 10, 20, 0.98);
+      border: 1px solid var(--gt-border-hi);
       box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78);
     }
-    .cookie-banner.open { display: flex; }
-    @media (min-width: 921px) { .cookie-banner { left: 20px; right: auto; bottom: 18px; margin: 0; max-width: 480px; } }
-    @media (max-width: 767px) { .cookie-banner { bottom: 76px; } }
-    .cookie-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+    .cookie-banner.open {
+      display: flex;
+    }
+
+    @media (min-width: 921px) {
+      .cookie-banner {
+        left: 20px;
+        right: auto;
+        bottom: 18px;
+        margin: 0;
+        max-width: 480px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .cookie-banner {
+        bottom: 76px;
+      }
+    }
+
+    .cookie-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
 
     .mobile-sticky {
       display: none;
@@ -973,8 +1173,19 @@
       color: var(--gt-text-muted);
       font-size: 0.85rem;
     }
-    @media (max-width: 767px) { footer { padding-bottom: 136px; } }
-    .table-scroll { width: 100%; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--gt-border-hi) transparent; }
+
+    @media (max-width: 767px) {
+      footer {
+        padding-bottom: 136px;
+      }
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--gt-border-hi) transparent;
+    }
 
     .footer-inner {
       max-width: 1240px;
@@ -1174,7 +1385,8 @@
               <use href="assets/godotron-icons.svg#ico-refresh"></use>
             </svg> <span data-i18n="btn_refresh">Refrescar</span></button>
         </div>
-        <div id="shared-room-banner" class="card card-featured gt-chamfer" style="display:none;margin-bottom:14px;"></div>
+        <div id="shared-room-banner" class="card card-featured gt-chamfer" style="display:none;margin-bottom:14px;">
+        </div>
         <div id="servers-grid" class="grid-cards"></div>
         <div id="servers-more-wrap" style="margin-top:14px;display:none;">
           <button class="btn btn-secondary btn-sm" type="button" onclick="toggleShowAllServers()" id="btn-servers-more"
@@ -1196,25 +1408,25 @@
           <div class="gt-vapor-layer" aria-hidden="true"></div>
           <div class="gt-spark-layer" aria-hidden="true"></div>
           <div class="table-scroll">
-          <table style="width:100%;border-collapse:collapse;font-size:13px;">
-            <thead>
-              <tr style="text-align:left;color:var(--gt-cyan);border-bottom:1px solid var(--gt-border);">
-                <th style="padding:8px 6px;">#</th>
-                <th style="padding:8px 6px;" data-i18n="rank_col_pilot">Piloto</th>
-                <th style="padding:8px 6px;">MMR</th>
-                <th style="padding:8px 6px;" data-i18n="rank_col_score">Puntos</th>
-                <th style="padding:8px 6px;" data-i18n="rank_col_kills">Bajas</th>
-                <th style="padding:8px 6px;" data-i18n="rank_col_wins">Victorias</th>
-                <th style="padding:8px 6px;">Win%</th>
-              </tr>
-            </thead>
-            <tbody id="leaderboard-body">
-              <tr>
-                <td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);" data-i18n="rank_loading">Cargando
-                  clasificación...</td>
-              </tr>
-            </tbody>
-          </table>
+            <table style="width:100%;border-collapse:collapse;font-size:13px;">
+              <thead>
+                <tr style="text-align:left;color:var(--gt-cyan);border-bottom:1px solid var(--gt-border);">
+                  <th style="padding:8px 6px;">#</th>
+                  <th style="padding:8px 6px;" data-i18n="rank_col_pilot">Piloto</th>
+                  <th style="padding:8px 6px;">MMR</th>
+                  <th style="padding:8px 6px;" data-i18n="rank_col_score">Puntos</th>
+                  <th style="padding:8px 6px;" data-i18n="rank_col_kills">Bajas</th>
+                  <th style="padding:8px 6px;" data-i18n="rank_col_wins">Victorias</th>
+                  <th style="padding:8px 6px;">Win%</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboard-body">
+                <tr>
+                  <td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);" data-i18n="rank_loading">Cargando
+                    clasificación...</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
       </div>
@@ -1381,10 +1593,13 @@
         <div class="card-top">
           <div>
             <div class="card-title" data-i18n="comm_title">Guía Táctica, Changelog y Comunidad</div>
-            <p class="sec-sub" data-i18n="comm_sub">Consulta mecánicas (wall-grind, rubber C1, variedades riemannianas), notas de versión y canales oficiales.</p>
+            <p class="sec-sub" data-i18n="comm_sub">Consulta mecánicas (wall-grind, rubber C1, variedades riemannianas),
+              notas de versión y canales oficiales.</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <a class="btn btn-secondary btn-sm" href="guide.html" onclick="trackWebEvent('guide_read', {source: 'connect_card'})" data-i18n="comm_btn_guide">Guía Táctica y FAQ</a>
+            <a class="btn btn-secondary btn-sm" href="guide.html"
+              onclick="trackWebEvent('guide_read', {source: 'connect_card'})" data-i18n="comm_btn_guide">Guía Táctica y
+              FAQ</a>
             <a class="btn btn-secondary btn-sm" href="changelog.html" data-i18n="comm_btn_changelog">Changelog</a>
             <a class="btn btn-ghost btn-sm" href="en.html" data-i18n="comm_btn_en">English Page</a>
           </div>
@@ -1393,15 +1608,20 @@
       </div>
 
       <details class="notice-box" style="border-color:var(--gt-border);background:var(--gt-bg-card);">
-        <summary style="color:var(--gt-cyan);" data-i18n="faq_summary_title">Preguntas Frecuentes (Armagetron, Crossplay, 120 Hz y MMR)</summary>
+        <summary style="color:var(--gt-cyan);" data-i18n="faq_summary_title">Preguntas Frecuentes (Armagetron,
+          Crossplay, 120 Hz y MMR)</summary>
         <div class="grid-cards" style="margin-top:12px;">
           <div>
             <strong style="color:#fff;" data-i18n="faq_1_q">¿Qué diferencia a GODOTRON de Armagetron Advanced?</strong>
-            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_1_a">Motor Godot 4 Vulkan con asfalto PBR y astrofotografía 360 grados real, simulación autoritativa a 120 Hz con rollback, salto con estela flotante, 4 variedades riemannianas y crossplay PC + Android.</p>
+            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_1_a">Motor Godot 4 Vulkan con asfalto PBR y
+              astrofotografía 360 grados real, simulación autoritativa a 120 Hz con rollback, salto con estela flotante,
+              4 variedades riemannianas y crossplay PC + Android.</p>
           </div>
           <div>
             <strong style="color:#fff;" data-i18n="faq_2_q">¿Cómo funcionan el Reto Diario y el MMR?</strong>
-            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_2_a">Crea tu Cuenta Piloto en la web o en el Lobby (CUENTA / KS) para sincronizar tu MMR en 4d-120, 4d-60 y 8d-60, rachas de victorias y progreso del reto diario UTC.</p>
+            <p class="sec-sub" style="margin-top:4px;" data-i18n="faq_2_a">Crea tu Cuenta Piloto en la web o en el Lobby
+              (CUENTA / KS) para sincronizar tu MMR en 4d-120, 4d-60 y 8d-60, rachas de victorias y progreso del reto
+              diario UTC.</p>
           </div>
         </div>
       </details>
@@ -1585,13 +1805,18 @@
           </svg></button>
       </div>
       <div style="padding:18px 20px;display:flex;flex-direction:column;gap:12px;">
-        <form id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;" onsubmit="event.preventDefault(); webAccountAuth('/api/v1/accounts/login')">
-          <p class="sec-sub" style="font-size:0.86rem;" data-i18n="acc_intro">Vincula tu perfil entre la Web y el Lobby de Godotron para guardar MMR, rachas y recompensas Kickstarter.</p>
-          <input id="acc-user" type="text" minlength="3" maxlength="32" autocomplete="username" data-i18n-placeholder="acc_user_ph" placeholder="Usuario (>= 3 chars)" />
-          <input id="acc-pass" type="password" minlength="8" maxlength="64" autocomplete="current-password" data-i18n-placeholder="acc_pass_ph" placeholder="Contraseña (>= 8 chars)" />
+        <form id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;"
+          onsubmit="event.preventDefault(); webAccountAuth('/api/v1/accounts/login')">
+          <p class="sec-sub" style="font-size:0.86rem;" data-i18n="acc_intro">Vincula tu perfil entre la Web y el Lobby
+            de Godotron para guardar MMR, rachas y recompensas Kickstarter.</p>
+          <input id="acc-user" type="text" minlength="3" maxlength="32" autocomplete="username"
+            data-i18n-placeholder="acc_user_ph" placeholder="Usuario (>= 3 chars)" />
+          <input id="acc-pass" type="password" minlength="8" maxlength="64" autocomplete="current-password"
+            data-i18n-placeholder="acc_pass_ph" placeholder="Contraseña (>= 8 chars)" />
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <button class="btn btn-primary btn-sm" type="submit" data-i18n="acc_btn_login">Iniciar sesión</button>
-            <button class="btn btn-secondary btn-sm" type="button" onclick="webAccountAuth('/api/v1/accounts/register')" data-i18n="acc_btn_register">Crear cuenta</button>
+            <button class="btn btn-secondary btn-sm" type="button" onclick="webAccountAuth('/api/v1/accounts/register')"
+              data-i18n="acc_btn_register">Crear cuenta</button>
           </div>
         </form>
         <div id="acc-logged-in" style="display:none;flex-direction:column;gap:10px;">
