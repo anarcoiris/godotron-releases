@@ -1,40 +1,47 @@
 {
-  "latest_version": "0.5.7-beta",
+  "latest_version": "0.5.8-beta",
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.7-beta — Kalman Axial 1D anti-rollback, re-anclaje en servidor, batching 60 pkt/s y bypass LAN/Direct-UDP con fallback Playit (Plan 38).",
-  "releases": [
+  "beta_banner": "BETA ABIERTA v0.5.8-beta — Corrección física en nacimiento de salto de muro y colisiones paralelas, auditoría crítica v0.5.7 (reglas online seguras, HUD/VR/Audio AP-29, Manifolds [MUESTRA]) y Edge Redirector failover 24/7.",
+  "generated_at_utc": "2026-12-27T00:33:12Z",
+  "downloads": [
     {
-      "id": "win64-v0.5.7-beta",
-      "version": "0.5.7-beta",
-      "title": "Godotron Open Beta (v0.5.7-beta)",
+      "id": "win64-v0.5.8-beta",
+      "version": "0.5.8-beta",
+      "title": "Godotron Open Beta (v0.5.8-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "relative_path": "builds/v0.5.7-beta/Godotron_v0.5.7-beta_Win64.zip",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.7-beta/Godotron_v0.5.7-beta_Win64.zip",
-      "description": "Compilación v0.5.7-beta (Plan 38): Kalman Axial 1D + visual error decay, re-anclaje autoritativo en MatchSimulation, input batching 60 pkt/s y bypass LAN/Direct-UDP con fallback automático a Playit.",
+      "description": "Compilación v0.5.8-beta: corrección de atascos en nacimiento de muro flotante, erradicación de colisiones fantasma paralelas, blindaje online AP-42 y failover web/API 24/7.",
       "changelog": [
-        "Filtro de Kalman Axial 1D adaptativo al jitter ENet + visual error decay para respetar la posición local sin micro-saltos",
-        "Re-anclaje autoritativo en MatchSimulation post wall-grind/rubber y batching adaptativo de InputFrame a 60 pkt/s",
-        "Detección CG-NAT/UPnP real y enrutado multi-ruta LAN Direct (<1ms) / Direct UDP con fallback automático a Playit (1.4s)"
-      ]
+        "Sensores duales en altura de salto (0.28-0.68 m) y drenaje estacionario de rubber sin bloqueos al nacer muros flotantes",
+        "Diferenciación ciclo-ciclo paralelo vs frontal, exenciones swept #C/#C1 y guarda rubber anti-colisión fantasma instantánea",
+        "Auditoría v0.5.7: reglas online aisladas de settings.cfg (AP-42), Audio/VR/Cockpit AP-29/AP-17, Manifolds [MUESTRA] y failover Edge 24/7"
+      ],
+      "filename": "Godotron_v0.5.8-beta_Win64.zip",
+      "size_mb": 168.2,
+      "sha256_short": "c3afe576cfbe",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip"
     },
     {
       "id": "android-apk",
-      "version": "0.5.7-beta",
-      "title": "Godotron Android Crossplay (v0.5.7-beta)",
+      "version": "0.5.8-beta",
+      "title": "Godotron Android Crossplay (v0.5.8-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "relative_path": "builds/v0.5.7-beta/android/Godotron_v0.5.7-beta.apk",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.7-beta/Godotron_v0.5.7-beta.apk",
-      "description": "APK v0.5.7-beta firmada en modo release (V2/V3, versionCode 13) con Kalman 1D anti-rollback, re-anclaje en servidor y bypass LAN/Direct-UDP con fallback Playit.",
+      "description": "APK v0.5.8-beta firmada en modo release (V2/V3, versionCode 14) con física salto/paralelo estabilizada, reglas online aisladas y failover 24/7.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 13)",
-        "Kalman Axial 1D + re-anclaje autoritativo + batching 60 pkt/s con envío inmediato en giros",
-        "Enrutado multi-ruta LAN Direct / Direct UDP + fallback automático a Playit y retrocompatibilidad v0.5.3-0.5.6"
-      ]
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 14)",
+        "Erradicación de atascos en nacimiento de salto de muro y muertes instantáneas fantasma en tramos paralelos",
+        "Blindaje de settings locales online (AP-42), audio/VR/HUD estabilizados y retrocompatibilidad v0.5.3-0.5.7"
+      ],
+      "filename": "Godotron_v0.5.8-beta.apk",
+      "size_mb": 242.8,
+      "sha256_short": "377114b4e9a4",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk"
     },
     {
       "id": "win64-v0.49-beta",
@@ -43,12 +50,16 @@
       "platform": "Windows x64",
       "channel": "archive",
       "is_latest": false,
-      "relative_path": "builds/Godotron_v0.49_Win64/Godotron.exe",
       "description": "Compilación anterior v0.49 para Beta Abierta con optimización Forward+ y soporte de red.",
       "changelog": [
         "Soporte Master Server HTTPS (godotron.com) y explorador de partidas en el Lobby",
         "Tres servidores oficiales con auto-escalado de réplicas al llenarse"
-      ]
+      ],
+      "filename": "Godotron.exe",
+      "size_mb": 372.0,
+      "sha256_short": "528ff3c51871",
+      "url": "https://godotron.com/downloads/win64-v0.49-beta",
+      "mirror_url": ""
     },
     {
       "id": "win64-demo-zip",
@@ -57,11 +68,15 @@
       "platform": "Windows x64 ZIP",
       "channel": "demo",
       "is_latest": false,
-      "relative_path": "builds/Godotron_Kickstarter_Demo_v0.26_Win64.zip",
       "description": "Paquete ZIP portátil con ejecutable y guía rápida de controles (README_DEMO.txt).",
       "changelog": [
         "Demo jugable empaquetada con manual de controles y perfiles gráficos"
-      ]
+      ],
+      "filename": "Godotron_Kickstarter_Demo_v0.26_Win64.zip",
+      "size_mb": 239.0,
+      "sha256_short": "95af2d4dbe6b",
+      "url": "https://godotron.com/downloads/win64-demo-zip",
+      "mirror_url": ""
     }
   ]
 }

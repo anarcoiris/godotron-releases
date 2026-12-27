@@ -5,8 +5,15 @@
     <link>https://godotron.com/changelog.html</link>
     <description>Official Open Beta builds, netcode updates, and milestones for GODOTRON (Windows x64 &amp; Android).</description>
     <language>es</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:30:00 +0000</lastBuildDate>
     <atom:link href="https://godotron.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GODOTRON v0.5.8-beta — Física de Salto/Paralelo Estabilizada, Auditoría Crítica v0.5.7 y Failover Edge 24/7</title>
+      <link>https://godotron.com/changelog.html#v0.5.8-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.8-beta</guid>
+      <pubDate>Sun, 27 Dec 2026 01:30:00 GMT</pubDate>
+      <description>Compilación Open Beta v0.5.8-beta: corrección de atascos en el nacimiento de muros flotantes de salto, eliminación de colisiones fantasma instantáneas, aislamiento de reglas online (AP-42), Audio/VR AP-29, Manifolds [MUESTRA] y failover 24/7 en Edge Redirector y portal web.</description>
+    </item>
     <item>
       <title>GODOTRON v0.5.7-beta — Kalman Axial 1D, Re-anclaje en Servidor y Bypass LAN/Direct-UDP</title>
       <link>https://godotron.com/changelog.html#v0.5.7-beta</link>

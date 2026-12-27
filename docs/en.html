@@ -1,28 +1,32 @@
 <!DOCTYPE html>
 <html lang="en" data-font="trio1">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena (PC &amp; Android)</title>
+  <title>GODOTRON — Open Beta v0.5.8 · 120 Hz Light-Cycle Arena (PC &amp; Android)</title>
   <meta name="theme-color" content="#03050a" />
   <link rel="canonical" href="https://godotron.com/en.html" />
   <link rel="alternate" hreflang="es" href="https://godotron.com/" />
   <link rel="alternate" hreflang="en" href="https://godotron.com/en.html" />
   <link rel="alternate" hreflang="x-default" href="https://godotron.com/en.html" />
   <link rel="alternate" type="application/rss+xml" title="GODOTRON Releases RSS" href="https://godotron.com/rss.xml" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2303050a' stroke='%230de6ff' stroke-width='2.5'/%3E%3Cpath d='M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42' fill='none' stroke='%230de6ff' stroke-width='4' stroke-linecap='square'/%3E%3Ccircle cx='24' cy='42' r='6' fill='%2303050a' stroke='%230de6ff' stroke-width='3'/%3E%3Ccircle cx='47' cy='42' r='6' fill='%2303050a' stroke='%23ff2e93' stroke-width='3'/%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-  <meta name="description" content="Free 120 Hz multiplayer light-cycle combat arena for Windows x64 and Android. Built in Godot 4 Forward+ with Dual-Mesh walls, wall-grind, C1 rubber, non-Euclidean manifolds, and real 360-degree astrophotography." />
+  <meta name="description"
+    content="Free 120 Hz multiplayer light-cycle combat arena for Windows x64 and Android. Built in Godot 4 Forward+ with Dual-Mesh walls, wall-grind, C1 rubber, non-Euclidean manifolds, and real 360-degree astrophotography." />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GODOTRON" />
-  <meta property="og:title" content="GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena" />
-  <meta property="og:description" content="Compete online at 120 Hz across Euclidean and non-Euclidean arenas beneath real 360-degree deep-sky astrophotography. Free Open Beta for Windows &amp; Android." />
+  <meta property="og:title" content="GODOTRON — Open Beta v0.5.8 · 120 Hz Light-Cycle Arena" />
+  <meta property="og:description"
+    content="Compete online at 120 Hz across Euclidean and non-Euclidean arenas beneath real 360-degree deep-sky astrophotography. Free Open Beta for Windows &amp; Android." />
   <meta property="og:url" content="https://godotron.com/en.html" />
   <meta property="og:image" content="https://godotron.com/media/og_godotron.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.7 · 120 Hz Light-Cycle Arena" />
+  <meta name="twitter:title" content="GODOTRON — Open Beta v0.5.8 · 120 Hz Light-Cycle Arena" />
   <meta name="twitter:image" content="https://godotron.com/media/og_godotron.jpg" />
   <link rel="stylesheet" href="assets/fonts.css" />
   <link rel="stylesheet" href="assets/godotron-theme.css" />
@@ -57,7 +61,7 @@
         "gamePlatform": ["Windows PC", "Android"],
         "operatingSystem": ["Windows 10/11 x64", "Android"],
         "playMode": ["MultiPlayer", "SinglePlayer", "CrossPlatform"],
-        "softwareVersion": "0.5.7-beta",
+        "softwareVersion": "0.5.8-beta",
         "author": { "@type": "Person", "name": "Santiago Javier Espino Heredero" },
         "offers": {
           "@type": "Offer",
@@ -91,7 +95,7 @@
             "name": "Is GODOTRON Open Beta free on Windows and Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. GODOTRON Open Beta v0.5.7-beta is 100% free with zero ads and zero third-party ad trackers. Both Windows x64 ZIP and V2/V3 signed Android APK builds include SHA-256 checksums."
+              "text": "Yes. GODOTRON Open Beta v0.5.8-beta is 100% free with zero ads and zero third-party ad trackers. Both Windows x64 ZIP and V2/V3 signed Android APK builds include SHA-256 checksums."
             }
           },
           {
@@ -108,109 +112,832 @@
   }
   </script>
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; overflow-x: clip; }
-    body { font-family: var(--gt-font-body); background: var(--gt-bg-deep); color: var(--gt-text); line-height: 1.58; overflow-x: clip; padding-bottom: env(safe-area-inset-bottom); }
-    .horizon-glow { position: fixed; left: 0; right: 0; top: 0; height: 2px; z-index: 70; background: linear-gradient(90deg, transparent, var(--gt-cyan), var(--gt-mint), transparent); opacity: 0.9; }
-    .navbar { position: sticky; top: 0; z-index: 60; background: rgba(3, 5, 10, 0.94); border-bottom: 1px solid var(--gt-border); backdrop-filter: blur(10px); }
-    .navbar-inner { max-width: 1240px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-    .brand-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: 1 1 auto; min-width: 0; overflow: hidden; }
-    .brand { font-family: var(--gt-font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: 0.14em; color: #fff; white-space: nowrap; }
-    .version-chip { font-family: var(--gt-font-mono); font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 3px; background: rgba(51, 245, 148, 0.12); border: 1px solid rgba(51, 245, 148, 0.45); color: var(--gt-mint); white-space: nowrap; flex-shrink: 0; }
-    .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-    nav.desktop-nav { display: flex; gap: 10px; align-items: center; }
-    nav.desktop-nav a { color: var(--gt-text-muted); text-decoration: none; font-size: 0.86rem; font-weight: 600; padding: 8px 10px; border-radius: 3px; white-space: nowrap; }
-    nav.desktop-nav a:hover { color: #fff; background: var(--gt-cyan-soft); }
-    .lang-switch { display: inline-flex; flex-shrink: 0; border: 1px solid var(--gt-border); border-radius: 4px; overflow: hidden; background: var(--gt-bg-input); }
-    .lang-btn { background: transparent; border: 0; color: var(--gt-text-muted); font-family: var(--gt-font-mono); font-size: 0.76rem; font-weight: 700; min-height: 36px; min-width: 38px; padding: 6px 10px; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
-    .lang-btn + .lang-btn { border-left: 1px solid var(--gt-border); }
-    .lang-btn.active { background: var(--gt-cyan); color: #02101d; }
-    .burger-btn { display: none; background: var(--gt-bg-input); border: 1px solid var(--gt-border); color: var(--gt-text); border-radius: 4px; min-width: 44px; min-height: 44px; cursor: pointer; align-items: center; justify-content: center; }
-    .mobile-drawer { display: none; flex-direction: column; gap: 4px; padding: 12px 20px 18px; border-top: 1px solid var(--gt-border); background: rgba(3, 5, 10, 0.98); }
-    .mobile-drawer.open { display: flex; }
-    .mobile-drawer a, .mobile-drawer button { color: var(--gt-text); text-decoration: none; background: transparent; border: 0; border-bottom: 1px solid rgba(255,255,255,0.06); padding: 12px 6px; font: inherit; font-weight: 600; text-align: left; cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px; }
-    @media (max-width: 960px) { nav.desktop-nav { display: none; } .nav-cta-btn { display: none !important; } .burger-btn { display: inline-flex; } }
-    @media (max-width: 639px) { .navbar-inner { padding: 8px 12px; gap: 8px; } .brand { font-size: clamp(0.92rem, 3.8vw, 1.08rem); letter-spacing: 0.08em; } #nav-version { display: none !important; } }
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 18px; border-radius: var(--gt-radius-sm); font-family: var(--gt-font-body); font-weight: 700; font-size: 0.9rem; text-decoration: none; cursor: pointer; border: 1px solid transparent; }
-    .btn-primary { background: var(--gt-cyan); color: #02101d; box-shadow: 0 0 22px rgba(13, 230, 255, 0.28); }
-    .btn-secondary { background: var(--gt-bg-card-alt); border-color: var(--gt-border-hi); color: var(--gt-text); }
-    .btn-ghost { background: rgba(255,255,255,0.04); border-color: var(--gt-border); color: var(--gt-text); }
-    .btn-sm { min-height: 40px; padding: 8px 14px; font-size: 0.84rem; }
-    .hero-wrap { position: relative; border-bottom: 1px solid var(--gt-border); background: linear-gradient(90deg, rgba(3,5,10,0.96) 0%, rgba(3,5,10,0.86) 55%, rgba(3,5,10,0.78) 100%), url("media/fpv_cockpit.webp") center/cover no-repeat; }
-    .hero-inner { max-width: 1240px; margin: 0 auto; padding: 48px 20px 52px; display: grid; grid-template-columns: 1.15fr 0.95fr; gap: 30px; align-items: center; }
-    @media (max-width: 920px) { .hero-inner { grid-template-columns: 1fr; padding: 30px 16px 36px; gap: 22px; } }
-    .live-pill { display: inline-flex; align-items: center; gap: 9px; padding: 5px 12px; border-radius: 3px; background: var(--gt-cyan-soft); border: 1px solid var(--gt-border-hi); color: var(--gt-cyan); font-family: var(--gt-font-mono); font-size: 0.78rem; font-weight: 700; margin-bottom: 14px; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gt-mint); box-shadow: 0 0 10px var(--gt-mint); }
-    h1 { font-family: var(--gt-font-display); font-size: clamp(2rem, 4.4vw, 3.6rem); font-weight: 700; letter-spacing: 0.05em; line-height: 1.06; color: #fff; text-transform: uppercase; margin-bottom: 14px; }
-    .hero-lead { color: #d5e6f8; font-size: 1.02rem; max-width: 580px; margin-bottom: 22px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-    .hero-panel { position: relative; background: var(--gt-bg-card); border: 1px solid var(--gt-border-hi); padding: 18px; display: flex; flex-direction: column; gap: 12px; }
-    .hero-trailer-box { border: 1px solid var(--gt-border); background: #02040a; overflow: hidden; }
-    .hero-trailer-box video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; object-fit: cover; }
-    .hero-trailer-cap { padding: 8px 10px; font-size: 0.8rem; color: var(--gt-text-muted); border-top: 1px solid var(--gt-border); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-    .stat-box { background: var(--gt-bg-input); border: 1px solid var(--gt-border); border-top: 2px solid var(--gt-cyan); padding: 10px 12px; }
-    .stat-val { font-family: var(--gt-font-display); font-size: 1.25rem; font-weight: 700; color: #fff; }
-    .stat-lbl { font-size: 0.76rem; color: var(--gt-text-muted); }
-    .endpoint-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 8px 10px; }
-    .container { max-width: 1240px; margin: 0 auto; padding: 0 20px 84px; }
-    section { margin-top: 64px; scroll-margin-top: 76px; }
-    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 22px; padding: 2px 0 12px 14px; border-left: 3px solid var(--gt-cyan); border-bottom: 1px solid var(--gt-border); flex-wrap: wrap; }
-    .sec-kicker { font-family: var(--gt-font-mono); font-size: 0.74rem; letter-spacing: 0.14em; color: var(--gt-cyan); text-transform: uppercase; margin-bottom: 4px; }
-    .sec-head h2 { font-family: var(--gt-font-display); font-size: clamp(1.25rem, 2.4vw, 1.75rem); color: #fff; }
-    .sec-sub { color: var(--gt-text-muted); font-size: 0.92rem; }
-    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-    .pill-btn { min-height: 38px; padding: 6px 14px; border-radius: 3px; border: 1px solid var(--gt-border); background: var(--gt-bg-input); color: var(--gt-text-muted); font-size: 0.84rem; font-weight: 600; cursor: pointer; }
-    .pill-btn.active, .pill-btn:hover { border-color: var(--gt-cyan); color: #fff; background: var(--gt-cyan-soft); }
-    .hero-inner > *, .grid-cards > *, .grid-4 > *, .showcase-grid > *, section, .container { min-width: 0; max-width: 100%; }
-    .grid-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
-    .card { position: relative; background: var(--gt-bg-card); border: 1px solid var(--gt-border); border-radius: var(--gt-radius-md); padding: 20px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; max-width: 100%; }
-    .card-featured { border-color: rgba(51, 245, 148, 0.6); border-top: 2px solid var(--gt-mint); }
-    .highlight-metric { font-family: var(--gt-font-display); font-size: 1.45rem; font-weight: 700; color: var(--gt-cyan); }
-    .badge { display: inline-block; padding: 3px 8px; border-radius: 3px; font-family: var(--gt-font-mono); font-size: 0.72rem; font-weight: 700; text-transform: uppercase; }
-    .badge-official { background: rgba(51, 245, 148, 0.12); color: var(--gt-mint); border: 1px solid rgba(51, 245, 148, 0.4); }
-    .badge-community { background: var(--gt-cyan-soft); color: var(--gt-cyan); border: 1px solid var(--gt-border); }
-    .badge-match { background: rgba(255, 214, 51, 0.12); color: var(--gt-gold); border: 1px solid rgba(255, 214, 51, 0.38); }
-    .badge-beta { background: rgba(255, 46, 147, 0.14); color: #ff8bc2; border: 1px solid rgba(255, 46, 147, 0.42); }
-    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .card-title { font-family: var(--gt-font-display); font-size: 1rem; font-weight: 700; color: #fff; }
-    .meta-row { display: flex; flex-wrap: wrap; gap: 10px; color: var(--gt-text-muted); font-size: 0.84rem; }
-    .bar-wrap { height: 6px; background: rgba(255, 255, 255, 0.08); overflow: hidden; }
-    .bar-fill { height: 100%; background: linear-gradient(90deg, var(--gt-mint), var(--gt-cyan)); }
-    .card-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 8px; flex-wrap: wrap; }
-    .endpoint { font-family: var(--gt-font-mono); font-size: 0.78rem; color: var(--gt-cyan); background: var(--gt-bg-input); border: 1px solid var(--gt-border); padding: 4px 8px; word-break: break-word; overflow-wrap: anywhere; max-width: 100%; }
-    .changelog { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 0.86rem; color: #cde0f5; }
-    .changelog li::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 8px; vertical-align: 1px; background: var(--gt-cyan); }
-    .showcase-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; }
-    @media (max-width: 900px) { .showcase-grid { grid-template-columns: 1fr; } }
-    .stage-frame { position: relative; border: 1px solid var(--gt-border); background: #040914; aspect-ratio: 16 / 9; overflow: hidden; }
-    .stage-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .stage-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 16px; background: linear-gradient(transparent, rgba(3, 5, 10, 0.96)); }
-    @media (max-width: 639px) {
-      .stage-frame { aspect-ratio: auto; }
-      .stage-frame img { aspect-ratio: 16 / 9; height: auto; }
-      .stage-caption { position: static; background: var(--gt-bg-input); border-top: 1px solid var(--gt-border); padding: 12px; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
-    .thumbs-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .thumb-btn { position: relative; border: 1px solid var(--gt-border); background: #060d1c; cursor: pointer; padding: 0; aspect-ratio: 16 / 9; overflow: hidden; }
-    .thumb-btn.active, .thumb-btn:hover { border-color: var(--gt-cyan); }
-    .thumb-btn img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .thumb-label { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 8px; font-size: 0.74rem; font-weight: 600; color: #fff; background: rgba(3, 5, 10, 0.88); text-align: left; }
-    details.notice-box { margin-top: 16px; background: rgba(255, 214, 51, 0.06); border: 1px solid rgba(255, 214, 51, 0.35); padding: 14px 18px; }
-    details.notice-box summary { cursor: pointer; font-weight: 700; color: var(--gt-gold); font-size: 0.92rem; }
-    .modal { position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center; background: rgba(2, 5, 12, 0.92); padding: 16px; }
-    .modal.open { display: flex; }
-    .modal-inner { max-width: 560px; width: 100%; max-height: 90vh; display: flex; flex-direction: column; background: var(--gt-bg-card-alt); border: 1px solid var(--gt-border-hi); overflow: hidden; }
-    .modal-bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--gt-border); gap: 10px; }
-    input { width: 100%; background: var(--gt-bg-input); border: 1px solid var(--gt-border); border-radius: var(--gt-radius-sm); color: var(--gt-text); padding: 10px 12px; font: inherit; font-size: 0.92rem; min-height: 44px; }
-    footer { background: rgba(3, 5, 10, 0.95); border-top: 1px solid var(--gt-border); padding: 32px 20px 60px; color: var(--gt-text-muted); font-size: 0.85rem; }
-    .footer-inner { max-width: 1240px; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
-    .footer-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-    .link-btn { background: transparent; border: 0; color: var(--gt-cyan); font: inherit; font-weight: 600; cursor: pointer; padding: 4px; text-decoration: underline; text-underline-offset: 3px; }
-    code { font-family: var(--gt-font-mono); color: var(--gt-cyan); }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--gt-font-body);
+      background: var(--gt-bg-deep);
+      color: var(--gt-text);
+      line-height: 1.58;
+      overflow-x: clip;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .horizon-glow {
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 2px;
+      z-index: 70;
+      background: linear-gradient(90deg, transparent, var(--gt-cyan), var(--gt-mint), transparent);
+      opacity: 0.9;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(3, 5, 10, 0.94);
+      border-bottom: 1px solid var(--gt-border);
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    .brand {
+      font-family: var(--gt-font-display);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: 0.14em;
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    .version-chip {
+      font-family: var(--gt-font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 3px;
+      background: rgba(51, 245, 148, 0.12);
+      border: 1px solid rgba(51, 245, 148, 0.45);
+      color: var(--gt-mint);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    nav.desktop-nav a {
+      color: var(--gt-text-muted);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    nav.desktop-nav a:hover {
+      color: #fff;
+      background: var(--gt-cyan-soft);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      flex-shrink: 0;
+      border: 1px solid var(--gt-border);
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--gt-bg-input);
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: 0;
+      color: var(--gt-text-muted);
+      font-family: var(--gt-font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      min-height: 36px;
+      min-width: 38px;
+      padding: 6px 10px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lang-btn+.lang-btn {
+      border-left: 1px solid var(--gt-border);
+    }
+
+    .lang-btn.active {
+      background: var(--gt-cyan);
+      color: #02101d;
+    }
+
+    .burger-btn {
+      display: none;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      color: var(--gt-text);
+      border-radius: 4px;
+      min-width: 44px;
+      min-height: 44px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      padding: 12px 20px 18px;
+      border-top: 1px solid var(--gt-border);
+      background: rgba(3, 5, 10, 0.98);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a,
+    .mobile-drawer button {
+      color: var(--gt-text);
+      text-decoration: none;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      padding: 12px 6px;
+      font: inherit;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 960px) {
+      nav.desktop-nav {
+        display: none;
+      }
+
+      .nav-cta-btn {
+        display: none !important;
+      }
+
+      .burger-btn {
+        display: inline-flex;
+      }
+    }
+
+    @media (max-width: 639px) {
+      .navbar-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+
+      .brand {
+        font-size: clamp(0.92rem, 3.8vw, 1.08rem);
+        letter-spacing: 0.08em;
+      }
+
+      #nav-version {
+        display: none !important;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: var(--gt-radius-sm);
+      font-family: var(--gt-font-body);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--gt-cyan);
+      color: #02101d;
+      box-shadow: 0 0 22px rgba(13, 230, 255, 0.28);
+    }
+
+    .btn-secondary {
+      background: var(--gt-bg-card-alt);
+      border-color: var(--gt-border-hi);
+      color: var(--gt-text);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: var(--gt-border);
+      color: var(--gt-text);
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+    }
+
+    .hero-wrap {
+      position: relative;
+      border-bottom: 1px solid var(--gt-border);
+      background: linear-gradient(90deg, rgba(3, 5, 10, 0.96) 0%, rgba(3, 5, 10, 0.86) 55%, rgba(3, 5, 10, 0.78) 100%), url("media/fpv_cockpit.webp") center/cover no-repeat;
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 48px 20px 52px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding: 30px 16px 36px;
+        gap: 22px;
+      }
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 5px 12px;
+      border-radius: 3px;
+      background: var(--gt-cyan-soft);
+      border: 1px solid var(--gt-border-hi);
+      color: var(--gt-cyan);
+      font-family: var(--gt-font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gt-mint);
+      box-shadow: 0 0 10px var(--gt-mint);
+    }
+
+    h1 {
+      font-family: var(--gt-font-display);
+      font-size: clamp(2rem, 4.4vw, 3.6rem);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      line-height: 1.06;
+      color: #fff;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero-lead {
+      color: #d5e6f8;
+      font-size: 1.02rem;
+      max-width: 580px;
+      margin-bottom: 22px;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .hero-panel {
+      position: relative;
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border-hi);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-trailer-box {
+      border: 1px solid var(--gt-border);
+      background: #02040a;
+      overflow: hidden;
+    }
+
+    .hero-trailer-box video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      display: block;
+      background: #000;
+      object-fit: cover;
+    }
+
+    .hero-trailer-cap {
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      color: var(--gt-text-muted);
+      border-top: 1px solid var(--gt-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .stat-box {
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      border-top: 2px solid var(--gt-cyan);
+      padding: 10px 12px;
+    }
+
+    .stat-val {
+      font-family: var(--gt-font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .stat-lbl {
+      font-size: 0.76rem;
+      color: var(--gt-text-muted);
+    }
+
+    .endpoint-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      padding: 8px 10px;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px 84px;
+    }
+
+    section {
+      margin-top: 64px;
+      scroll-margin-top: 76px;
+    }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding: 2px 0 12px 14px;
+      border-left: 3px solid var(--gt-cyan);
+      border-bottom: 1px solid var(--gt-border);
+      flex-wrap: wrap;
+    }
+
+    .sec-kicker {
+      font-family: var(--gt-font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.14em;
+      color: var(--gt-cyan);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .sec-head h2 {
+      font-family: var(--gt-font-display);
+      font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+      color: #fff;
+    }
+
+    .sec-sub {
+      color: var(--gt-text-muted);
+      font-size: 0.92rem;
+    }
+
+    .filter-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .pill-btn {
+      min-height: 38px;
+      padding: 6px 14px;
+      border-radius: 3px;
+      border: 1px solid var(--gt-border);
+      background: var(--gt-bg-input);
+      color: var(--gt-text-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pill-btn.active,
+    .pill-btn:hover {
+      border-color: var(--gt-cyan);
+      color: #fff;
+      background: var(--gt-cyan-soft);
+    }
+
+    .hero-inner>*,
+    .grid-cards>*,
+    .grid-4>*,
+    .showcase-grid>*,
+    section,
+    .container {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .grid-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      position: relative;
+      background: var(--gt-bg-card);
+      border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-md);
+      padding: 20px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .card-featured {
+      border-color: rgba(51, 245, 148, 0.6);
+      border-top: 2px solid var(--gt-mint);
+    }
+
+    .highlight-metric {
+      font-family: var(--gt-font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--gt-cyan);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 3px;
+      font-family: var(--gt-font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .badge-official {
+      background: rgba(51, 245, 148, 0.12);
+      color: var(--gt-mint);
+      border: 1px solid rgba(51, 245, 148, 0.4);
+    }
+
+    .badge-community {
+      background: var(--gt-cyan-soft);
+      color: var(--gt-cyan);
+      border: 1px solid var(--gt-border);
+    }
+
+    .badge-match {
+      background: rgba(255, 214, 51, 0.12);
+      color: var(--gt-gold);
+      border: 1px solid rgba(255, 214, 51, 0.38);
+    }
+
+    .badge-beta {
+      background: rgba(255, 46, 147, 0.14);
+      color: #ff8bc2;
+      border: 1px solid rgba(255, 46, 147, 0.42);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-title {
+      font-family: var(--gt-font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: var(--gt-text-muted);
+      font-size: 0.84rem;
+    }
+
+    .bar-wrap {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gt-mint), var(--gt-cyan));
+    }
+
+    .card-foot {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    .endpoint {
+      font-family: var(--gt-font-mono);
+      font-size: 0.78rem;
+      color: var(--gt-cyan);
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      padding: 4px 8px;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+      max-width: 100%;
+    }
+
+    .changelog {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.86rem;
+      color: #cde0f5;
+    }
+
+    .changelog li::before {
+      content: "";
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      margin-right: 8px;
+      vertical-align: 1px;
+      background: var(--gt-cyan);
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .showcase-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .stage-frame {
+      position: relative;
+      border: 1px solid var(--gt-border);
+      background: #040914;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .stage-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .stage-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 14px 16px;
+      background: linear-gradient(transparent, rgba(3, 5, 10, 0.96));
+    }
+
+    @media (max-width: 639px) {
+      .stage-frame {
+        aspect-ratio: auto;
+      }
+
+      .stage-frame img {
+        aspect-ratio: 16 / 9;
+        height: auto;
+      }
+
+      .stage-caption {
+        position: static;
+        background: var(--gt-bg-input);
+        border-top: 1px solid var(--gt-border);
+        padding: 12px;
+      }
+    }
+
+    .thumbs-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .thumb-btn {
+      position: relative;
+      border: 1px solid var(--gt-border);
+      background: #060d1c;
+      cursor: pointer;
+      padding: 0;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+    }
+
+    .thumb-btn.active,
+    .thumb-btn:hover {
+      border-color: var(--gt-cyan);
+    }
+
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-label {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #fff;
+      background: rgba(3, 5, 10, 0.88);
+      text-align: left;
+    }
+
+    details.notice-box {
+      margin-top: 16px;
+      background: rgba(255, 214, 51, 0.06);
+      border: 1px solid rgba(255, 214, 51, 0.35);
+      padding: 14px 18px;
+    }
+
+    details.notice-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--gt-gold);
+      font-size: 0.92rem;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(2, 5, 12, 0.92);
+      padding: 16px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-inner {
+      max-width: 560px;
+      width: 100%;
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--gt-bg-card-alt);
+      border: 1px solid var(--gt-border-hi);
+      overflow: hidden;
+    }
+
+    .modal-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--gt-border);
+      gap: 10px;
+    }
+
+    input {
+      width: 100%;
+      background: var(--gt-bg-input);
+      border: 1px solid var(--gt-border);
+      border-radius: var(--gt-radius-sm);
+      color: var(--gt-text);
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 0.92rem;
+      min-height: 44px;
+    }
+
+    footer {
+      background: rgba(3, 5, 10, 0.95);
+      border-top: 1px solid var(--gt-border);
+      padding: 32px 20px 60px;
+      color: var(--gt-text-muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .link-btn {
+      background: transparent;
+      border: 0;
+      color: var(--gt-cyan);
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    code {
+      font-family: var(--gt-font-mono);
+      color: var(--gt-cyan);
+    }
   </style>
 </head>
+
 <body>
   <div class="horizon-glow"></div>
   <div class="gt-grid-bg"></div>
@@ -219,13 +946,14 @@
     <div class="navbar-inner">
       <a class="brand-wrap" href="en.html">
         <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" style="flex-shrink:0;">
-          <rect width="64" height="64" rx="6" fill="#03050a" stroke="#0de6ff" stroke-width="2.5"/>
-          <path d="M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42" fill="none" stroke="#0de6ff" stroke-width="4" stroke-linecap="square"/>
-          <circle cx="24" cy="42" r="6" fill="#03050a" stroke="#0de6ff" stroke-width="3"/>
-          <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3"/>
+          <rect width="64" height="64" rx="6" fill="#03050a" stroke="#0de6ff" stroke-width="2.5" />
+          <path d="M10 42 L26 42 L35 28 L50 28 L55 34 L48 42 L32 42" fill="none" stroke="#0de6ff" stroke-width="4"
+            stroke-linecap="square" />
+          <circle cx="24" cy="42" r="6" fill="#03050a" stroke="#0de6ff" stroke-width="3" />
+          <circle cx="47" cy="42" r="6" fill="#03050a" stroke="#ff2e93" stroke-width="3" />
         </svg>
         <span class="brand">GODOTRON</span>
-        <span class="version-chip" id="nav-version">v0.5.7-beta</span>
+        <span class="version-chip" id="nav-version">v0.5.8-beta</span>
       </a>
       <div class="nav-right">
         <nav class="desktop-nav">
@@ -235,12 +963,18 @@
           <a href="#faq">Guide &amp; FAQ</a>
           <a href="changelog.html">Changelog</a>
         </nav>
-        <a class="btn btn-primary btn-sm nav-cta-btn" href="#downloads"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg> Download</a>
+        <a class="btn btn-primary btn-sm nav-cta-btn" href="#downloads"><svg class="gt-ico gt-ico-sm"
+            aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-download"></use>
+          </svg> Download</a>
         <div class="lang-switch" aria-label="Language">
           <a class="lang-btn" href="index.html">ES</a>
           <span class="lang-btn active">EN</span>
         </div>
-        <button class="burger-btn" onclick="document.getElementById('mobile-drawer').classList.toggle('open')" aria-label="Menu"><svg class="gt-ico gt-ico-md" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-menu"></use></svg></button>
+        <button class="burger-btn" onclick="document.getElementById('mobile-drawer').classList.toggle('open')"
+          aria-label="Menu"><svg class="gt-ico gt-ico-md" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-menu"></use>
+          </svg></button>
       </div>
     </div>
     <div class="mobile-drawer" id="mobile-drawer">
@@ -249,7 +983,9 @@
       <a href="#downloads">Downloads</a>
       <a href="#faq">Guide &amp; FAQ</a>
       <a href="changelog.html">Changelog</a>
-      <button type="button" onclick="openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> Pilot Account</button>
+      <button type="button" onclick="openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+          <use href="assets/godotron-icons.svg#ico-user_key"></use>
+        </svg> Pilot Account</button>
     </div>
   </header>
 
@@ -258,19 +994,24 @@
       <div>
         <div class="live-pill">
           <span class="dot"></span>
-          <span id="hero-status">MASTER ONLINE | Free Open Beta</span>
+          <span id="hero-status">CHECKING SERVERS | Free Open Beta</span>
         </div>
         <h1>120 HZ KINETIC ARENA</h1>
         <p class="hero-lead">
-          First-person tactical light-cycle combat on wet PBR asphalt and borderless Riemannian manifolds. Carve energy walls, wall-grind for speed, jump over barriers, and battle free across Windows x64 and Android.
+          First-person tactical light-cycle combat on wet PBR asphalt and borderless Riemannian manifolds. Carve energy
+          walls, wall-grind for speed, jump over barriers, and battle free across Windows x64 and Android.
         </p>
         <div class="cta-row">
           <a class="btn btn-primary" id="cta-primary-download" href="#downloads">
-            <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-download"></use></svg>
+            <svg class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-download"></use>
+            </svg>
             <span id="cta-primary-label">Download Open Beta</span>
           </a>
           <a class="btn btn-secondary" href="#rooms">
-            <svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-globe"></use></svg>
+            <svg class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-globe"></use>
+            </svg>
             <span>View live servers</span>
           </a>
         </div>
@@ -282,19 +1023,35 @@
             <source src="media/hero_trailer_en.mp4" type="video/mp4" />
           </video>
           <div class="hero-trailer-cap">
-            <span class="gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-play"></use></svg> Official Gameplay Trailer (120 Hz)</span>
+            <span class="gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+                <use href="assets/godotron-icons.svg#ico-play"></use>
+              </svg> Official Gameplay Trailer (120 Hz)</span>
             <a class="link-btn" href="guide.html" style="font-size:0.78rem;">Mechanics Guide</a>
           </div>
         </div>
         <div class="stat-grid">
-          <div class="stat-box"><div class="stat-val" id="stat-servers">-</div><div class="stat-lbl">Active Servers</div></div>
-          <div class="stat-box"><div class="stat-val" id="stat-pilots">-</div><div class="stat-lbl">Pilots Online</div></div>
-          <div class="stat-box"><div class="stat-val">120 Hz</div><div class="stat-lbl">Authoritative Tick</div></div>
-          <div class="stat-box"><div class="stat-val" id="stat-version">v0.5.7</div><div class="stat-lbl">Current Beta Build</div></div>
+          <div class="stat-box">
+            <div class="stat-val" id="stat-servers">-</div>
+            <div class="stat-lbl">Active Servers</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="stat-pilots">-</div>
+            <div class="stat-lbl">Pilots Online</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">120 Hz</div>
+            <div class="stat-lbl">Authoritative Tick</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="stat-version">v0.5.8</div>
+            <div class="stat-lbl">Current Beta Build</div>
+          </div>
         </div>
         <div class="endpoint-row">
           <code id="master-endpoint-display">https://godotron.com</code>
-          <button class="btn btn-secondary btn-sm" type="button" onclick="navigator.clipboard?.writeText('https://godotron.com');this.textContent='Copied';">Copy URL</button>
+          <button class="btn btn-secondary btn-sm" type="button"
+            onclick="navigator.clipboard?.writeText('https://godotron.com');this.textContent='Copied';">Copy
+            URL</button>
         </div>
       </aside>
     </div>
@@ -311,12 +1068,16 @@
         <div class="filter-bar">
           <button class="pill-btn active" id="tab-btn-rooms" onclick="switchArenaTab('rooms')">Live Rooms</button>
           <button class="pill-btn" id="tab-btn-rank" onclick="switchArenaTab('ranking')">MMR Ranking</button>
-          <button class="btn btn-secondary btn-sm" type="button" onclick="openAccountModal()"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> <span id="nav-account-label">Account</span></button>
+          <button class="btn btn-secondary btn-sm" type="button" onclick="openAccountModal()"><svg
+              class="gt-ico gt-ico-sm" aria-hidden="true">
+              <use href="assets/godotron-icons.svg#ico-user_key"></use>
+            </svg> <span id="nav-account-label">Account</span></button>
         </div>
       </div>
 
       <div id="panel-rooms">
-        <div id="shared-room-banner" class="card card-featured gt-chamfer" style="display:none;margin-bottom:14px;"></div>
+        <div id="shared-room-banner" class="card card-featured gt-chamfer" style="display:none;margin-bottom:14px;">
+        </div>
         <div id="servers-grid" class="grid-cards"></div>
       </div>
 
@@ -330,10 +1091,20 @@
           <table style="width:100%;border-collapse:collapse;font-size:13px;">
             <thead>
               <tr style="text-align:left;color:var(--gt-cyan);border-bottom:1px solid var(--gt-border);">
-                <th style="padding:8px 6px;">#</th><th style="padding:8px 6px;">Pilot</th><th style="padding:8px 6px;">MMR</th><th style="padding:8px 6px;">Score</th><th style="padding:8px 6px;">Kills</th><th style="padding:8px 6px;">Wins</th><th style="padding:8px 6px;">Win%</th>
+                <th style="padding:8px 6px;">#</th>
+                <th style="padding:8px 6px;">Pilot</th>
+                <th style="padding:8px 6px;">MMR</th>
+                <th style="padding:8px 6px;">Score</th>
+                <th style="padding:8px 6px;">Kills</th>
+                <th style="padding:8px 6px;">Wins</th>
+                <th style="padding:8px 6px;">Win%</th>
               </tr>
             </thead>
-            <tbody id="leaderboard-body"><tr><td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);">Loading leaderboard...</td></tr></tbody>
+            <tbody id="leaderboard-body">
+              <tr>
+                <td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);">Loading leaderboard...</td>
+              </tr>
+            </tbody>
           </table>
         </div>
       </div>
@@ -349,10 +1120,12 @@
       </div>
       <div class="showcase-grid">
         <div class="stage-frame gt-lw-frame">
-          <img id="stage-img" src="media/fpv_cockpit.webp" width="1440" height="810" alt="GODOTRON first-person diegetic cockpit over wet PBR asphalt" />
+          <img id="stage-img" src="media/fpv_cockpit.webp" width="1440" height="810"
+            alt="GODOTRON first-person diegetic cockpit over wet PBR asphalt" />
           <div class="stage-caption">
             <div class="card-title" id="stage-title">Diegetic First-Person Cockpit</div>
-            <div class="sec-sub" id="stage-desc">Speedometer and radar projected inside the chassis over wet PBR asphalt.</div>
+            <div class="sec-sub" id="stage-desc">Speedometer and radar projected inside the chassis over wet PBR
+              asphalt.</div>
           </div>
         </div>
         <div class="thumbs-col" id="gallery-thumbs"></div>
@@ -386,14 +1159,16 @@
         <div>
           <div class="sec-kicker">VERIFIED OFFICIAL BUILDS</div>
           <h2>DOWNLOAD GODOTRON</h2>
-          <p class="sec-sub" id="version-summary">Current Open Beta: v0.5.7-beta</p>
+          <p class="sec-sub" id="version-summary">Current Open Beta: v0.5.8-beta</p>
         </div>
       </div>
       <div id="downloads-grid" class="grid-cards"></div>
       <details class="notice-box">
         <summary>Windows SmartScreen / Android unknown sources notice</summary>
         <p class="sec-sub" style="margin-top:8px;">
-          Because this is a free community Open Beta without a paid commercial EV code-signing certificate, Windows SmartScreen or Android install prompts may appear. Always verify the SHA-256 checksum on each card or on GitHub Releases.
+          Because this is a free community Open Beta without a paid commercial EV code-signing certificate, Windows
+          SmartScreen or Android install prompts may appear. Always verify the SHA-256 checksum on each card or on
+          GitHub Releases.
         </p>
       </details>
     </section>
@@ -408,11 +1183,15 @@
       <div class="grid-cards">
         <article class="card gt-lw-frame">
           <h3>What is GODOTRON vs Armagetron Advanced?</h3>
-          <p class="sec-sub">GODOTRON is a spiritual successor to Armagetron Advanced built in Godot 4 Forward+ (Vulkan). It retains continuous rubber braking, tight corridor coiling, and wall-grind acceleration while introducing 120 Hz rollback netcode, jumping, 4 Riemannian manifolds, real 360-degree astrophotography, and PC + Android crossplay.</p>
+          <p class="sec-sub">GODOTRON is a spiritual successor to Armagetron Advanced built in Godot 4 Forward+
+            (Vulkan). It retains continuous rubber braking, tight corridor coiling, and wall-grind acceleration while
+            introducing 120 Hz rollback netcode, jumping, 4 Riemannian manifolds, real 360-degree astrophotography, and
+            PC + Android crossplay.</p>
         </article>
         <article class="card gt-lw-frame">
           <h3>Account Sync, MMR &amp; UTC Daily Challenges</h3>
-          <p class="sec-sub">Link your Pilot Account across Web and in-game Lobby to track MMR across 4d-120, 4d-60, and 8d-60, win streaks, Kickstarter founder tiers, and daily UTC match challenges.</p>
+          <p class="sec-sub">Link your Pilot Account across Web and in-game Lobby to track MMR across 4d-120, 4d-60, and
+            8d-60, win streaks, Kickstarter founder tiers, and daily UTC match challenges.</p>
         </article>
       </div>
       <div class="card gt-lw-frame" style="margin-top:16px;">
@@ -435,8 +1214,11 @@
   <footer>
     <div class="footer-inner">
       <div>
-        <strong style="color:#fff;">GODOTRON</strong> · Non-commercial community project (Santiago Javier Espino Heredero) · <a href="mailto:contacto@godotron.com" style="color:var(--gt-cyan);text-decoration:none;">contacto@godotron.com</a>
-        <div style="margin-top:6px;font-size:0.78rem;">Self-hosted typography. Zero ad cookies or third-party trackers. EU GDPR compliant.</div>
+        <strong style="color:#fff;">GODOTRON</strong> · Non-commercial community project (Santiago Javier Espino
+        Heredero) · <a href="mailto:contacto@godotron.com"
+          style="color:var(--gt-cyan);text-decoration:none;">contacto@godotron.com</a>
+        <div style="margin-top:6px;font-size:0.78rem;">Self-hosted typography. Zero ad cookies or third-party trackers.
+          EU GDPR compliant.</div>
       </div>
       <div class="footer-links">
         <a class="link-btn" href="index.html">Portal ES</a>
@@ -451,17 +1233,27 @@
   <div class="modal" id="account-modal" onclick="if(event.target===this) closeAccountModal()">
     <div class="modal-inner">
       <div class="modal-bar">
-        <span class="card-title gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-user_key"></use></svg> PILOT ACCOUNT &amp; KICKSTARTER</span>
-        <button class="btn btn-secondary btn-sm" onclick="closeAccountModal()" aria-label="Close"><svg class="gt-ico gt-ico-sm" aria-hidden="true"><use href="assets/godotron-icons.svg#ico-close"></use></svg></button>
+        <span class="card-title gt-inline-icon"><svg class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-user_key"></use>
+          </svg> PILOT ACCOUNT &amp; KICKSTARTER</span>
+        <button class="btn btn-secondary btn-sm" onclick="closeAccountModal()" aria-label="Close"><svg
+            class="gt-ico gt-ico-sm" aria-hidden="true">
+            <use href="assets/godotron-icons.svg#ico-close"></use>
+          </svg></button>
       </div>
       <div style="padding:18px 20px;display:flex;flex-direction:column;gap:12px;">
-        <form id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;" onsubmit="event.preventDefault(); webAccountAuth('/api/v1/accounts/login')">
-          <p class="sec-sub" style="font-size:0.86rem;">Link your profile across Web and Godotron Lobby to sync MMR, streaks, daily challenge, and Kickstarter rewards.</p>
-          <input id="acc-user" type="text" minlength="3" maxlength="32" autocomplete="username" placeholder="Username (>= 3 chars)" />
-          <input id="acc-pass" type="password" minlength="8" maxlength="64" autocomplete="current-password" placeholder="Password (>= 8 chars)" />
+        <form id="acc-logged-out" style="display:flex;flex-direction:column;gap:10px;"
+          onsubmit="event.preventDefault(); webAccountAuth('/api/v1/accounts/login')">
+          <p class="sec-sub" style="font-size:0.86rem;">Link your profile across Web and Godotron Lobby to sync MMR,
+            streaks, daily challenge, and Kickstarter rewards.</p>
+          <input id="acc-user" type="text" minlength="3" maxlength="32" autocomplete="username"
+            placeholder="Username (>= 3 chars)" />
+          <input id="acc-pass" type="password" minlength="8" maxlength="64" autocomplete="current-password"
+            placeholder="Password (>= 8 chars)" />
           <div style="display:flex;gap:10px;flex-wrap:wrap;">
             <button class="btn btn-primary btn-sm" type="submit">Sign in</button>
-            <button class="btn btn-secondary btn-sm" type="button" onclick="webAccountAuth('/api/v1/accounts/register')">Create account</button>
+            <button class="btn btn-secondary btn-sm" type="button"
+              onclick="webAccountAuth('/api/v1/accounts/register')">Create account</button>
           </div>
         </form>
         <div id="acc-logged-in" style="display:none;flex-direction:column;gap:10px;">
@@ -479,6 +1271,7 @@
   <script>
     const IS_STATIC_MIRROR = location.hostname.endsWith("github.io") || location.protocol === "file:";
     const API_BASE = IS_STATIC_MIRROR ? "https://godotron.com" : "";
+    const FALLBACK_API_BASE = (window.GODOTRON_FALLBACK_API_BASE || "").replace(/\/$/, "");
     const GALLERY = [
       { src: "media/fpv_cockpit.webp", label: "FPV Cockpit", title: "Diegetic First-Person Cockpit", desc: "Speedometer and radar projected inside the chassis over wet PBR asphalt." },
       { src: "media/fpv_turn.webp", label: "120 Hz Turn", title: "Maneuver Under 360-Degree Deep Sky", desc: "Instant 45/90-degree turns beneath the real-phase Moon." },
@@ -518,10 +1311,28 @@
       loadLeaderboard();
     }
 
+    async function fetchWithTimeout(url, opts = {}, ms = 3500) {
+      const ctrl = new AbortController();
+      const id = setTimeout(() => ctrl.abort(), ms);
+      try { return await fetch(url, { ...opts, signal: ctrl.signal }); } finally { clearTimeout(id); }
+    }
+    async function fetchApiWithFallback(path, opts = {}, ms = 3500) {
+      const candidates = [API_BASE];
+      if (FALLBACK_API_BASE && !candidates.includes(FALLBACK_API_BASE)) candidates.push(FALLBACK_API_BASE);
+      let lastErr = null;
+      for (const base of candidates) {
+        try {
+          const res = await fetchWithTimeout(`${base}${path}`, opts, ms);
+          if (res.ok || res.status < 500) return res;
+        } catch (err) { lastErr = err; }
+      }
+      throw lastErr || new Error("API unavailable");
+    }
+
     async function loadServers() {
       try {
-        const res = await fetch(`${API_BASE}/api/v1/servers`);
-        if (!res.ok) return;
+        const res = await fetchApiWithFallback("/api/v1/servers", {}, 3500);
+        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         allServers = data.servers || [];
         const pilots = allServers.reduce((a, s) => a + (Number(s.online_players ?? s.human_players ?? 0) || 0), 0);
@@ -529,7 +1340,7 @@
         document.getElementById("stat-pilots").textContent = String(pilots);
         document.getElementById("hero-status").textContent = `MASTER ONLINE | ${allServers.length} active rooms | ${pilots} pilots`;
         const grid = document.getElementById("servers-grid");
-        grid.innerHTML = allServers.slice(0, 6).map(s => {
+        grid.innerHTML = allServers.length ? allServers.slice(0, 6).map(s => {
           const cnt = Number(s.online_players ?? s.human_players ?? 0);
           const pct = Math.min(100, Math.round((cnt / Math.max(1, s.max_players)) * 100));
           const srvHost = s.public_host || s.host || "";
@@ -549,14 +1360,19 @@
                 <button class="btn btn-secondary btn-sm" type="button" onclick="navigator.clipboard?.writeText('${esc(ep)}');this.textContent='Copied';">Copy IP</button>
               </div>
             </div>`;
-        }).join("");
-      } catch (_e) {}
+        }).join("") : `<div class="card"><span class="sec-sub">No active servers right now. Launch a room or retry shortly.</span></div>`;
+      } catch (_e) {
+        document.getElementById("hero-status").textContent = "24/7 STATIC MIRROR | Direct downloads ready";
+        document.getElementById("stat-servers").textContent = "0";
+        document.getElementById("stat-pilots").textContent = "0";
+      }
     }
 
     async function loadLeaderboard() {
       const tbody = document.getElementById("leaderboard-body");
       try {
-        const res = await fetch(`${API_BASE}/api/v1/leaderboard?mode=${encodeURIComponent(leaderboardMode)}&limit=10`);
+        const res = await fetchApiWithFallback(`/api/v1/leaderboard?mode=${encodeURIComponent(leaderboardMode)}&limit=10`, {}, 3500);
+        if (!res.ok) throw new Error("HTTP " + res.status);
         const entries = (await res.json()).entries || [];
         tbody.innerHTML = entries.length ? entries.map(e => `
           <tr>
@@ -568,26 +1384,32 @@
             <td style="padding:8px 6px;">${Number(e.wins || 0)}/${Number(e.matches_played || 0)}</td>
             <td style="padding:8px 6px;">${Number(e.win_rate || 0).toFixed(1)}%</td>
           </tr>`).join("") : `<tr><td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);">No recorded matches yet.</td></tr>`;
-      } catch (_e) {}
+      } catch (_e) {
+        tbody.innerHTML = `<tr><td colspan="7" style="padding:12px 6px;color:var(--gt-text-muted);">Master temporarily offline; direct mirror downloads remain active.</td></tr>`;
+      }
     }
 
     async function loadDownloads() {
-      let items = [], ver = "0.5.7-beta";
+      let items = [], ver = "0.5.8-beta";
       try {
-        const [vRes, dRes] = await Promise.all([fetch(`${API_BASE}/api/v1/version`), fetch(`${API_BASE}/api/v1/downloads`)]);
+        const [vRes, dRes] = await Promise.all([
+          fetchApiWithFallback("/api/v1/version", {}, 3500),
+          fetchApiWithFallback("/api/v1/downloads", {}, 3500)
+        ]);
         if (!vRes.ok || !dRes.ok) throw new Error("api");
         ver = (await vRes.json()).latest_version || ver;
         items = (await dRes.json()).downloads || [];
       } catch (_e) {
         try {
-          const sData = await (await fetch("releases.json")).json();
+          const sData = await (await fetchWithTimeout("releases.json", {}, 3500)).json();
           ver = sData.latest_version || ver;
           items = sData.downloads || [];
-        } catch (_e2) {}
+        } catch (_e2) { }
       }
-      document.getElementById("nav-version").textContent = "v" + ver;
-      document.getElementById("stat-version").textContent = "v" + ver;
-      document.getElementById("version-summary").textContent = `Current Open Beta: ${ver}`;
+      const chipVer = ver.startsWith("v") ? ver : ("v" + ver);
+      document.getElementById("nav-version").textContent = chipVer;
+      document.getElementById("stat-version").textContent = chipVer;
+      document.getElementById("version-summary").textContent = `Current Open Beta: ${chipVer}`;
       const isAnd = /Android/i.test(navigator.userAgent || "");
       const pri = items.find(d => d.channel === (isAnd ? "android" : "open-beta") && d.is_latest) || items[0];
       if (pri && safeHref(pri.mirror_url || pri.url)) document.getElementById("cta-primary-download").href = safeHref(IS_STATIC_MIRROR ? (pri.mirror_url || pri.url) : pri.url);
@@ -631,7 +1453,7 @@
       else document.getElementById("acc-status").textContent = data.detail || "Auth error";
     }
     async function webAccountLogout() {
-      if (webAccountToken) try { await fetch(`${API_BASE}/api/v1/accounts/logout`, { method: "POST", headers: { "X-Account-Token": webAccountToken } }); } catch (_e) {}
+      if (webAccountToken) try { await fetch(`${API_BASE}/api/v1/accounts/logout`, { method: "POST", headers: { "X-Account-Token": webAccountToken } }); } catch (_e) { }
       webAccountToken = ""; localStorage.removeItem("godotron_account_token"); refreshAccountUI();
     }
 
@@ -642,4 +1464,5 @@
     loadDownloads(); loadServers(); refreshAccountUI(); setInterval(loadServers, 5000);
   </script>
 </body>
+
 </html>
