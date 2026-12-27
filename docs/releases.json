@@ -3,7 +3,7 @@
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
   "beta_banner": "BETA ABIERTA v0.5.8-beta — Corrección física en nacimiento de salto de muro y colisiones paralelas, auditoría crítica v0.5.7 (reglas online seguras, HUD/VR/Audio AP-29, Manifolds [MUESTRA]) y Edge Redirector failover 24/7.",
-  "generated_at_utc": "2026-12-27T00:33:12Z",
+  "generated_at_utc": "2026-12-27T00:40:46Z",
   "downloads": [
     {
       "id": "win64-v0.5.8-beta",
@@ -20,7 +20,7 @@
       ],
       "filename": "Godotron_v0.5.8-beta_Win64.zip",
       "size_mb": 168.2,
-      "sha256_short": "c3afe576cfbe",
+      "sha256_short": "c769a585779d",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip"
     },
@@ -39,7 +39,7 @@
       ],
       "filename": "Godotron_v0.5.8-beta.apk",
       "size_mb": 242.8,
-      "sha256_short": "377114b4e9a4",
+      "sha256_short": "5fdbbfcab1de",
       "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk",
       "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk"
     },
