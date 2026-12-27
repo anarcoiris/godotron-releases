@@ -3,7 +3,7 @@
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
   "beta_banner": "BETA ABIERTA v0.5.8-beta — Corrección física en nacimiento de salto de muro y colisiones paralelas, auditoría crítica v0.5.7 (reglas online seguras, HUD/VR/Audio AP-29, Manifolds [MUESTRA]) y Edge Redirector failover 24/7.",
-  "generated_at_utc": "2026-12-27T01:39:59Z",
+  "generated_at_utc": "2026-12-27T01:43:48Z",
   "downloads": [
     {
       "id": "win64-v0.5.8-beta",
