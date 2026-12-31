@@ -5,8 +5,22 @@
     <link>https://godotron.com/changelog.html</link>
     <description>Official Open Beta builds, netcode updates, and milestones for GODOTRON (Windows x64 &amp; Android).</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:10:00 +0000</lastBuildDate>
     <atom:link href="https://godotron.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>GODOTRON v0.5.10-beta — Colisiones Moto-Moto Realistas, Cero Muertes Instantáneas y Pipeline PBR</title>
+      <link>https://godotron.com/changelog.html#v0.5.10-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.10-beta</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:00 GMT</pubDate>
+      <description>Compilación Open Beta v0.5.10-beta: colisiones moto-moto acotadas a 0.06/0.10 m, opción cycle_collision_cushion (0 por defecto), rubber continuo en Variedades, protección anti-desync en red 120 Hz, evasión predictiva de cruces IA y mejoras PBR (Planes 39–41).</description>
+    </item>
+    <item>
+      <title>GODOTRON v0.5.9-beta — Pipeline PBR (AgX/Planar), Biomas de Landscape, Vitrina Interactiva y Balance IA</title>
+      <link>https://godotron.com/changelog.html#v0.5.9-beta</link>
+      <guid isPermaLink="true">https://godotron.com/changelog.html#v0.5.9-beta</guid>
+      <pubDate>Thu, 31 Dec 2026 00:15:00 GMT</pubDate>
+      <description>Compilación Open Beta v0.5.9-beta: Planes 39, 40 y 41 (AO, Fresnel, sombras suaves, AgX/LUT, reflexión planar, suelo PBR modular/basalto, carteles HD, biomas de landscape elegibles y cielo 360° alternativo), selector rápido en Vitrina y reequilibrio de velocidad de bots IA.</description>
+    </item>
     <item>
       <title>GODOTRON v0.5.8-beta — Física de Salto/Paralelo Estabilizada, Auditoría Crítica v0.5.7 y Failover Edge 24/7</title>
       <link>https://godotron.com/changelog.html#v0.5.8-beta</link>

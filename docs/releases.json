@@ -1,47 +1,47 @@
 {
-  "latest_version": "0.5.8-beta",
+  "latest_version": "0.5.10-beta",
   "min_compatible_version": "0.5.3-beta",
   "channel": "open-beta",
-  "beta_banner": "BETA ABIERTA v0.5.8-beta — Corrección física en nacimiento de salto de muro y colisiones paralelas, auditoría crítica v0.5.7 (reglas online seguras, HUD/VR/Audio AP-29, Manifolds [MUESTRA]) y Edge Redirector failover 24/7.",
-  "generated_at_utc": "2026-12-27T01:43:48Z",
+  "beta_banner": "BETA ABIERTA v0.5.10-beta — Blindaje anti-muertes instantáneas (rubber/muros unificados, colisiones moto-moto por múltiplos de aproximación, amortiguación opcional 0.0 por defecto) + Pipeline PBR (AgX/LUT, AO, Fresnel, sombras suaves, reflexión planar).",
+  "generated_at_utc": "2026-12-31T18:10:21Z",
   "downloads": [
     {
-      "id": "win64-v0.5.8-beta",
-      "version": "0.5.8-beta",
-      "title": "Godotron Open Beta (v0.5.8-beta)",
+      "id": "win64-v0.5.10-beta",
+      "version": "0.5.10-beta",
+      "title": "Godotron Open Beta (v0.5.10-beta)",
       "platform": "Windows x64",
       "channel": "open-beta",
       "is_latest": true,
-      "description": "Compilación v0.5.8-beta: corrección de atascos en nacimiento de muro flotante, erradicación de colisiones fantasma paralelas, blindaje online AP-42 y failover web/API 24/7.",
+      "description": "Compilación v0.5.10-beta: blindaje anti-muertes instantáneas en colisiones con muros y moto-contra-moto, amortiguación configurable (0.0 por defecto) y pipeline PBR completo.",
       "changelog": [
-        "Sensores duales en altura de salto (0.28-0.68 m) y drenaje estacionario de rubber sin bloqueos al nacer muros flotantes",
-        "Diferenciación ciclo-ciclo paralelo vs frontal, exenciones swept #C/#C1 y guarda rubber anti-colisión fantasma instantánea",
-        "Auditoría v0.5.7: reglas online aisladas de settings.cfg (AP-42), Audio/VR/Cockpit AP-29/AP-17, Manifolds [MUESTRA] y failover Edge 24/7"
+        "Blindaje anti-muertes instantáneas: MIN_WALL_APPROACH_DIST (0.02 m) unificado, protección de rubber en muros de arena, túneles y colisiones moto-moto por múltiplos (3x paralelo / 5x frontal)",
+        "Nueva opción cycle_collision_cushion (0.0 por defecto) sincronizada en red, lobby y menú de ajustes",
+        "Pipeline PBR (Planes 39-41), vitrina interactiva, biomas elegibles y balance de bots IA"
       ],
-      "filename": "Godotron_v0.5.8-beta_Win64.zip",
-      "size_mb": 168.2,
-      "sha256_short": "7d8283fbae6e",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta_Win64.zip"
+      "filename": "Godotron_v0.5.10-beta_Win64.zip",
+      "size_mb": 195.4,
+      "sha256_short": "fb18d1a2a9ca",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.10-beta/Godotron_v0.5.10-beta_Win64.zip",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.10-beta/Godotron_v0.5.10-beta_Win64.zip"
     },
     {
       "id": "android-apk",
-      "version": "0.5.8-beta",
-      "title": "Godotron Android Crossplay (v0.5.8-beta)",
+      "version": "0.5.10-beta",
+      "title": "Godotron Android Crossplay (v0.5.10-beta)",
       "platform": "Android APK",
       "channel": "android",
       "is_latest": true,
-      "description": "APK v0.5.8-beta firmada en modo release (V2/V3, versionCode 15) con física salto/paralelo estabilizada, reglas online aisladas y failover 24/7.",
+      "description": "APK v0.5.10-beta firmada en modo release (V2/V3, versionCode 17) con blindaje anti-muertes instantáneas, colisiones moto-moto por múltiplos de aproximación y mejoras PBR.",
       "changelog": [
-        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 15)",
-        "Erradicación de atascos en nacimiento de salto de muro y muertes instantáneas fantasma en tramos paralelos",
-        "Blindaje de settings locales online (AP-42), audio/VR/HUD estabilizados y retrocompatibilidad v0.5.3-0.5.7"
+        "APK firmada con certificado release verificable (apksigner V2/V3, versionCode 17)",
+        "Blindaje anti-muertes instantáneas: rubber unificado en muros/arena y colisiones moto-moto por múltiplos (3x/5x) con amortiguación configurable (0.0 por defecto)",
+        "Retrocompatibilidad de red v0.5.3-0.5.10, suelo PBR y balance de velocidad IA"
       ],
-      "filename": "Godotron_v0.5.8-beta.apk",
-      "size_mb": 242.8,
-      "sha256_short": "58134bb1bae2",
-      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk",
-      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.8-beta/Godotron_v0.5.8-beta.apk"
+      "filename": "Godotron_v0.5.10-beta.apk",
+      "size_mb": 270.4,
+      "sha256_short": "3a67c11e04f0",
+      "url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.10-beta/Godotron_v0.5.10-beta.apk",
+      "mirror_url": "https://github.com/anarcoiris/godotron-releases/releases/download/v0.5.10-beta/Godotron_v0.5.10-beta.apk"
     },
     {
       "id": "win64-v0.49-beta",

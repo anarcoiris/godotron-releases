@@ -55,7 +55,39 @@
     <p>Registro oficial de compilaciones públicas de GODOTRON con enlaces verificados y sumas SHA-256.</p>
 
     <div class="rel-list" id="changelog-list">
-      <article class="card gt-chamfer gt-lw-frame" id="v0.5.8-beta">
+      <article class="card gt-chamfer gt-lw-frame" id="v0.5.10-beta">
+        <div class="meta">v0.5.10-beta · Windows x64 ZIP + Android APK (V2/V3) · 31 Dic 2026</div>
+        <h2>Colisiones Moto-Moto Realistas, Erradicación de Muertes Instantáneas y Pipeline PBR (Planes 39–41)</h2>
+        <p>Estabilización profunda del sistema de <em>rubber</em> y colisiones (eliminadas las muertes instantáneas impredecibles en arena plana, red reordenada y Variedades), junto con todas las mejoras visuales PBR y de IA manteniendo retrocompatibilidad online <code>v0.5.3–v0.5.9</code>.</p>
+        <ul>
+          <li><strong>Colisiones Moto-Moto y Opción Configurable:</strong> Distancia de choque moto-contra-moto acotada a pocos múltiplos de aproximación mínima a muro (<code>0.06 m</code> paralelo / <code>0.10 m</code> cruce), nueva opción <code>Empuje / Amort. Moto-Moto</code> (<code>0</code> por defecto) sincronizada en Ajustes, Lobby y Red, y evasión predictiva de cruces en bots IA.</li>
+          <li><strong>Cero Muertes Instantáneas con Rubber:</strong> Ventana de gracia ante paquetes reordenados y giros <code>180°</code> en servidor, recuperación continua de velocidad en <code>MatchSimulation</code>, <em>rubber</em> continuo en <code>ManifoldCycle</code>, sonda frontal/aérea corregida y proyección XZ en <em>canto slide</em>.</li>
+          <li><strong>Gráficos PBR y Landscape (Planes 39–41):</strong> AO ORM, Contact-AO, Fresnel, sombras suaves, <code>AgX</code>/LUT, reflexión planar, suelo modular/basalto, biomas de landscape elegibles, cielo 360° alternativo y selector rápido en Vitrina.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.10-beta_Win64.zip</code> (SHA-256 <code>fb18d1a2a9ca</code>) y <code>Godotron_v0.5.10-beta.apk</code> (SHA-256 <code>3a67c11e04f0</code>, <code>versionCode 17</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.10-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.5.9-beta">
+        <div class="meta">v0.5.9-beta · Windows x64 ZIP + Android APK (V2/V3) · 31 Dic 2026</div>
+        <h2>Evolución Gráfica PBR (Planes 39–41), Biomas de Landscape, Vitrina Interactiva y Balance IA</h2>
+        <p>Gran salto visual con pipeline PBR ampliado, dos biomas de landscape exterior seleccionables, cielo 360° alternativo y reequilibrio de velocidad de bots IA manteniendo retrocompatibilidad online <code>v0.5.3–v0.5.8</code>.</p>
+        <ul>
+          <li><strong>Calidad Gráfica (Planes 39 &amp; 40):</strong> AO en canal R (ORM) + Contact-AO, Fresnel en piloto y edificios, sombras direccionales suaves, mapeo de tonos <code>AgX</code> / LUT Cyberpunk, cáusticas Voronoi de lluvia, niebla baja animada y reflexión planar en tiempo real (con controles A/B en Ajustes).</li>
+          <li><strong>Suelo PBR, Fachadas Oscuras y Landscape (Plan 41):</strong> Suelo con textura de detalle modular/basalto y contraste entre grano de asfalto y charcos espejo, carteles holográficos HD <code>1024×576</code>, fachadas PBR oscuras y dos biomas elegibles (<em>Megastructura Urbana Continua</em> y <em>Cañón Cyber / Basalto Oscuro</em>) + nuevo panorama <code>sky_cyber_horizon_360.jpg</code>.</li>
+          <li><strong>Vitrina Interactiva y Balance IA:</strong> Selector rápido de Bioma/Suelo/Cielo 360° directo en la vitrina del menú principal, crucero de bots IA reequilibrado (<code>0.52–0.68</code>) con empuje condicional y selector <em>Relajado / Equilibrado / Competitivo</em>.</li>
+          <li>Compilaciones verificadas: <code>Godotron_v0.5.9-beta_Win64.zip</code> (SHA-256 <code>3eaa8f44f671</code>) y <code>Godotron_v0.5.9-beta.apk</code> (SHA-256 <code>6ab4b81fb6f7</code>, <code>versionCode 16</code>).</li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:6px;">
+          <a class="btn btn-primary" href="https://github.com/anarcoiris/godotron-releases/releases/tag/v0.5.9-beta" target="_blank" rel="noopener">Ver en GitHub Releases</a>
+          <a class="btn" href="index.html#descargas">Ir a Descargas</a>
+        </div>
+      </article>
+
+      <article class="card" id="v0.5.8-beta">
         <div class="meta">v0.5.8-beta · Windows x64 ZIP + Android APK (V2/V3) · 27 Dic 2026</div>
         <h2>Física de Salto y Colisiones Paralelas Estabilizada, Auditoría Crítica v0.5.7 y Failover Web/Edge 24/7</h2>
         <p>Actualización de estabilidad física, aislamiento de reglas en partidas online y alta disponibilidad de portal y descargas manteniendo retrocompatibilidad con <code>v0.5.3–v0.5.7</code>.</p>
